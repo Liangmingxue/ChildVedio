@@ -1,0 +1,115 @@
+# ActivityNet Captions Paragraph-to-Video Retrieval config for 2 x RTX 4090 (24 GB).
+seed: 42
+
+paths:
+  data_dir: data/activitynet_captions/cvr
+  frames_dir: data/activitynet_captions/cvr/frames
+  work_dir: outputs/activitynet_1k_qwen3vl8b
+
+frames:
+  n_frames: 16         # 16 uniform frames per ~2-min video (~1 frame per 7.4s)
+  max_side: 336        # ~144-169 visual tokens/frame for Qwen3-VL
+  store_side: 448
+
+retriever:
+  model: clip4clip_vit_b32_para_clause
+  batch_size: 64
+  n_frames: 12
+  topk: 16
+  stat_temp: 1.0
+  stat_k: 10
+
+vlm:
+  base_url: http://127.0.0.1:8026/v1
+  model: /media/omnisky/11D1C4300244251B1/xlm/model/Qwen3-VL-8B-Instruct-FP8
+  concurrency: 32
+  option_temp: 1.0
+  n_perm: 2
+  yes_no_token_ids:
+    - 9454
+    - 9693
+    - 14004
+    - 7414
+    - 9834
+    - 14080
+    - 2753
+    - 2152
+    - 8996
+    - 2308
+    - 902
+    - 5664
+  option_token_ids:
+    A: [32, 362]
+    B: [33, 425]
+    C: [34, 356]
+    D: [35, 422]
+    E: [36, 468]
+
+llm:
+  base_url: http://127.0.0.1:8027/v1
+  model: data/models/qwen2.5-7b-instruct
+  concurrency: 32
+  temperature: 0.7
+  max_tokens: 512
+
+cfgen:
+  base_url: http://127.0.0.1:8027/v1
+  model: data/models/qwen2.5-3b-instruct
+  concurrency: 32
+  temperature: 0.7
+  max_tokens: 512
+
+cf:
+  m: 3
+  nli_model: data/models/nli-deberta-v3-base
+  nli_thr: 0.5
+  nli_device: cuda:0
+
+rerank:
+  k_light: 5
+  k_deep: 16
+  beta: 0.7
+  empty_cf_fallback: true
+
+router:
+  base_model: data/models/qwen3-4b
+  device: cuda:0
+  lora_r: 32
+  lora_alpha: 64
+  lr: 1.0e-4
+  epochs: 3
+  batch_size: 8
+  eval_batch_size: 16
+  grad_accum: 2
+  max_len: 1024
+  fragile_weight: 0.5
+  n_train_queries: 3000
+  dev_frac: 0.1
+  calib_frac: 0.2
+  alpha: 0.05
+
+grpo:
+  policy_model: data/models/qwen2.5-3b-instruct
+  device: cuda:0
+  lora_r: 32
+  lora_alpha: 64
+  lr: 2.0e-5
+  warmup_steps: 10
+  steps: 400
+  batch_queries: 4
+  group_size: 8
+  max_new_tokens: 256
+  temperature: 1.0
+  top_p: 1.0
+  m: 3
+  m_max: 5
+  n_neg: 3
+  max_gt_rank: 16
+  eps_low: 0.2
+  eps_high: 0.28
+  beta_kl: 0.0
+  lam_count: 0.02
+  r_invalid: -1.0
+  micro_batch: 4
+  max_grad_norm: 1.0
+  save_every: 100

@@ -69,8 +69,68 @@ def _norm(text: Optional[str]) -> str:
     return re.sub(r"[^a-z0-9 ]+", "", (text or "").lower()).strip()
 
 
+def build_clause_cf_messages(clauses: Sequence[str], target_idx: int, fragile: str, m: int) -> List[dict]:
+    """Prompt to minimally rewrite ONLY the targeted fragile clause while preserving context."""
+    idx = max(0, min(int(target_idx), len(clauses) - 1))
+    numbered = "\n".join(f"[C{i + 1}] {c}" for i, c in enumerate(clauses))
+    desc = TYPE_DESC.get(fragile, TYPE_DESC["auto"])
+    target_sent = clauses[idx]
+    user = (
+        f"Multi-event video description:\n{numbered}\n\n"
+        f'Target clause to edit: [C{idx + 1}] "{target_sent}"\n'
+        f"Write {m} counterfactual replacements for [C{idx + 1}] ONLY. Each replacement sentence must:\n"
+        "1. be a single grammatical sentence replacing [C" + str(idx + 1) + "] with minimal word changes;\n"
+        "2. clearly contradict [C" + str(idx + 1) + "] so the same video segment cannot satisfy both;\n"
+        f"3. focus on this kind of distinction: {desc};\n"
+        "4. describe a visually plausible near-miss event that could occur in the same scene.\n"
+        f"Return ONLY a JSON list of {m} plain strings (the replacement sentences for [C{idx + 1}])."
+    )
+    return [
+        {"role": "system", "content": "You write minimal, visually falsifiable counterfactual clause edits."},
+        {"role": "user", "content": user},
+    ]
+
+
+def splice_clause_hypotheses(clauses: Sequence[str], target_idx: int, clause_edits: Sequence[str]) -> List[str]:
+    """Replace only ``clauses[target_idx]`` with each edited clause to form full paragraph counterfactuals."""
+    if not clauses:
+        return list(clause_edits)
+    idx = max(0, min(int(target_idx), len(clauses) - 1))
+    out = []
+    for edit in clause_edits:
+        clean = re.sub(r"\s+", " ", (edit or "").strip())
+        if not clean:
+            continue
+        if clean[-1] not in ".!?":
+            clean += "."
+        rebuilt = list(clauses)
+        rebuilt[idx] = clean
+        out.append(" ".join(rebuilt))
+    return out
+
+
+def _unwrap_item(item) -> str:
+    if isinstance(item, (str, int, float)):
+        s = str(item).strip()
+        if s.startswith("{") and s.endswith("}"):
+            try:
+                d = json.loads(s)
+                if isinstance(d, dict):
+                    for v in d.values():
+                        if isinstance(v, str) and v.strip():
+                            return v.strip()
+            except Exception:
+                pass
+        return s
+    if isinstance(item, dict):
+        for v in item.values():
+            if isinstance(v, str) and v.strip():
+                return v.strip()
+    return ""
+
+
 def parse_hypotheses(text: str, max_n: int = 5, query: Optional[str] = None) -> List[str]:
-    """Parse a JSON list (or a bullet list as fallback); dedupe and drop copies of the query."""
+    """Parse a JSON list (including dict-wrapped items or bullet list fallback); dedupe and drop copies."""
     text = text or ""
     cands: List[str] = []
     m = re.search(r"\[.*\]", text, flags=re.S)
@@ -78,19 +138,22 @@ def parse_hypotheses(text: str, max_n: int = 5, query: Optional[str] = None) -> 
         try:
             obj = json.loads(m.group(0))
             if isinstance(obj, list):
-                cands = [str(x) for x in obj if isinstance(x, (str, int, float))]
+                cands = [u for x in obj if (u := _unwrap_item(x))]
         except json.JSONDecodeError:
             cands = []
     if not cands:
         for line in text.splitlines():
-            line = re.sub(r"^\s*(?:[-*\u2022]|\d+[.)]|[A-Za-z][.)])\s*", "", line)
-            line = line.strip().strip(",").strip().strip('"').strip()
+            line = re.sub(r"^\s*(?:[-*\u2022]|\d+[.)]|[A-Za-z][.)]|\[C\d+\])\s*", "", line)
+            line = line.strip().strip(",").strip()
+            line = _unwrap_item(line)
+            line = re.sub(r'^\{?"?(?:query|hypothesis|clause|text|edit)"?\s*:\s*"?', "", line, flags=re.I)
+            line = line.rstrip('"}').strip().strip('"').strip()
             if len(line.split()) >= 3:
                 cands.append(line)
     out, seen = [], set()
     qn = _norm(query) if query else None
     for c in cands:
-        c = c.strip().strip('"').strip()
+        c = re.sub(r"^\s*\[C\d+\]\s*", "", c).strip().strip('"').strip()
         n = _norm(c)
         if not n or n in seen or n == qn:
             continue
@@ -170,7 +233,8 @@ class TextLLMClient:
 class NLIFilter:
     """Keeps hypotheses that the NLI model judges as contradicting the query."""
 
-    def __init__(self, model_name: str, device: str = "cuda:0", thr: float = 0.5, batch_size: int = 64):
+    def __init__(self, model_name: str, device: str = "cuda:0", thr: float = 0.5,
+                 batch_size: int = 64, max_length: int = 512):
         import torch
         from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
@@ -178,6 +242,7 @@ class NLIFilter:
         self.device = device
         self.thr = thr
         self.batch_size = batch_size
+        self.max_length = max_length
         self.tok = AutoTokenizer.from_pretrained(model_name)
         self.model = AutoModelForSequenceClassification.from_pretrained(model_name).to(device).eval()
         id2label = {int(k): v.lower() for k, v in self.model.config.id2label.items()}
@@ -192,7 +257,8 @@ class NLIFilter:
         with torch.no_grad():
             for i in range(0, len(premises), self.batch_size):
                 enc = self.tok(list(premises[i:i + self.batch_size]), list(hyps[i:i + self.batch_size]),
-                               padding=True, truncation=True, max_length=256, return_tensors="pt").to(self.device)
+                               padding=True, truncation=True, max_length=self.max_length,
+                               return_tensors="pt").to(self.device)
                 probs = torch.softmax(self.model(**enc).logits.float(), dim=-1)[:, self.contra_idx]
                 out.append(probs.cpu().numpy())
         return np.concatenate(out) if out else np.zeros(0)

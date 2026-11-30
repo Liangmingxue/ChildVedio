@@ -1,0 +1,10 @@
+cache/
+tmp/
+__pycache__/
+*.log
+*.part
+val_rows.json
+rule_hypotheses.json
+rule_verification*.jsonl
+clause_rescore.jsonl
+*.lock
