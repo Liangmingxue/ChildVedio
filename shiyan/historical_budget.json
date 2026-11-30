@@ -1,0 +1,101 @@
+{
+  "14751": {
+    "published_jev": 67.66320927394753,
+    "matched_random_expected": 64.94577528150954,
+    "delta_pp": 2.7174339924379893,
+    "actions": [
+      1967,
+      2950,
+      0
+    ],
+    "calls": 14750
+  },
+  "24585": {
+    "published_jev": 68.37502542200528,
+    "matched_random_expected": 65.88156151935016,
+    "delta_pp": 2.4934639026551224,
+    "actions": [
+      1367,
+      3297,
+      253
+    ],
+    "calls": 24581
+  },
+  "39336": {
+    "published_jev": 68.27333740085419,
+    "matched_random_expected": 65.88574733498591,
+    "delta_pp": 2.387590065868281,
+    "actions": [
+      1295,
+      2836,
+      786
+    ],
+    "calls": 39332
+  },
+  "49170": {
+    "published_jev": 68.17164937970307,
+    "matched_random_expected": 65.82769189203788,
+    "delta_pp": 2.343957487665193,
+    "actions": [
+      1283,
+      2486,
+      1148
+    ],
+    "calls": 49166
+  },
+  "59004": {
+    "published_jev": 67.96827333740086,
+    "matched_random_expected": 65.80680417567372,
+    "delta_pp": 2.1614691617271404,
+    "actions": [
+      1249,
+      2162,
+      1506
+    ],
+    "calls": 59002
+  },
+  "78672": {
+    "published_jev": 67.86658531624975,
+    "matched_random_expected": 65.78196226983546,
+    "delta_pp": 2.0846230464142934,
+    "actions": [
+      1171,
+      1526,
+      2220
+    ],
+    "calls": 78670
+  },
+  "98340": {
+    "published_jev": 67.58185885702665,
+    "matched_random_expected": 66.0123434408786,
+    "delta_pp": 1.5695154161480502,
+    "actions": [
+      942,
+      1069,
+      2906
+    ],
+    "calls": 98337
+  },
+  "122925": {
+    "published_jev": 67.01240593858043,
+    "matched_random_expected": 67.38326010430869,
+    "delta_pp": -0.3708541657282609,
+    "actions": [
+      15,
+      1257,
+      3645
+    ],
+    "calls": 122925
+  },
+  "157344": {
+    "published_jev": 67.13443156396175,
+    "matched_random_expected": 67.13443156396175,
+    "delta_pp": 0.0,
+    "actions": [
+      0,
+      0,
+      4917
+    ],
+    "calls": 157344
+  }
+}

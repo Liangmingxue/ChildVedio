@@ -1,0 +1,33 @@
+{
+  "n": 4917,
+  "changed_clause": 2936,
+  "rescored_tuples": 93808,
+  "same_server": {
+    "jev_r1": 68.4767134431564,
+    "rule_r1": 68.53772625584706,
+    "paired": {
+      "delta_R@1": -0.06101281269066504,
+      "ci95": [
+        -0.6101281269066504,
+        0.4881025015253203
+      ],
+      "p_one_sided": 0.6104
+    }
+  },
+  "changed_subset_r1": {
+    "jev_historical": 69.31198910081744,
+    "jev_rescored": 68.93732970027247,
+    "rule_previous_run": 68.97138964577657,
+    "rule_rescored": 69.03950953678473
+  },
+  "drift": {
+    "jev_historical_vs_rescored": {
+      "mean_abs_logit": 0.21987902089913056,
+      "p95_abs_logit": 1.0564189502789745
+    },
+    "rule_previous_vs_rescored": {
+      "mean_abs_logit": 0.0559312399120377,
+      "p95_abs_logit": 0.3699126387318629
+    }
+  }
+}

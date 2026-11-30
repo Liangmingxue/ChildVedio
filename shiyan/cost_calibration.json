@@ -1,0 +1,5034 @@
+{
+  "n_calib": 500,
+  "n_val": 4917,
+  "label_changes": 210,
+  "historical_counts": [
+    1367,
+    3297,
+    253
+  ],
+  "reproduced_counts": true,
+  "calibration": {
+    "inherited": {
+      "temp": 2.1346830782443744,
+      "counts": [
+        0,
+        4917,
+        0
+      ],
+      "calls": 24585
+    },
+    "recomputed": {
+      "temp": 0.5956756540883588,
+      "counts": [
+        1367,
+        3297,
+        253
+      ],
+      "calls": 24581
+    }
+  },
+  "adapter_sha256": "a08de115a142fe9488cd099782c3a4976a56d86df7a21d5435db5ca8cdc6dc51",
+  "rows": [
+    {
+      "qid": "train_05348",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05353",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05354",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05362",
+      "inherited": "deep",
+      "recomputed": "deep",
+      "ranks": [
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "qid": "train_05373",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05391",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05408",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05412",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05424",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05440",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05462",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05470",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05474",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05487",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        4,
+        2
+      ]
+    },
+    {
+      "qid": "train_05499",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05500",
+      "inherited": "deep",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05505",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05518",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "qid": "train_05521",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05524",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "qid": "train_05536",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05542",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05560",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05572",
+      "inherited": "deep",
+      "recomputed": "light",
+      "ranks": [
+        5,
+        2,
+        3
+      ]
+    },
+    {
+      "qid": "train_05580",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05592",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05603",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "qid": "train_05606",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05610",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05614",
+      "inherited": "deep",
+      "recomputed": "light",
+      "ranks": [
+        4,
+        3,
+        7
+      ]
+    },
+    {
+      "qid": "train_05620",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05646",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05656",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05671",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05675",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05679",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05693",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05695",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05698",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05703",
+      "inherited": "accept",
+      "recomputed": "deep",
+      "ranks": [
+        3,
+        4,
+        1
+      ]
+    },
+    {
+      "qid": "train_05704",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05711",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05716",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05737",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05738",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05750",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05757",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05765",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05774",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05775",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05781",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05796",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "qid": "train_05830",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05838",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "qid": "train_05841",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05872",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05886",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05890",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05898",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05900",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05905",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05911",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05916",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05918",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05921",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05923",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05932",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05935",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05937",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05939",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_05958",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        5
+      ]
+    },
+    {
+      "qid": "train_05989",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06002",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06020",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06027",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06034",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06051",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06058",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06059",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06066",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06069",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06072",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06074",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06106",
+      "inherited": "deep",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06109",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06122",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "qid": "train_06125",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "qid": "train_06135",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        4,
+        1
+      ]
+    },
+    {
+      "qid": "train_06162",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "qid": "train_06174",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06179",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06182",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06189",
+      "inherited": "light",
+      "recomputed": "deep",
+      "ranks": [
+        5,
+        5,
+        4
+      ]
+    },
+    {
+      "qid": "train_06192",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06194",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06203",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06204",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06222",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06236",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "qid": "train_06239",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "qid": "train_06241",
+      "inherited": "deep",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06253",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06270",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06273",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06297",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06306",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06314",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06317",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06324",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "qid": "train_06328",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06332",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06336",
+      "inherited": "deep",
+      "recomputed": "light",
+      "ranks": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06348",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06353",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06357",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06382",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06405",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "qid": "train_06411",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06418",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06425",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06426",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06437",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06450",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06454",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06477",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06515",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06569",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06576",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06583",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06591",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06600",
+      "inherited": "deep",
+      "recomputed": "light",
+      "ranks": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06604",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06610",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06631",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06661",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06680",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06688",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06701",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06704",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06723",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06724",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06746",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06763",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06774",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06782",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06783",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06789",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06794",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06826",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06837",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06838",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06850",
+      "inherited": "deep",
+      "recomputed": "deep",
+      "ranks": [
+        6,
+        6,
+        1
+      ]
+    },
+    {
+      "qid": "train_06861",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "qid": "train_06870",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06879",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06894",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06936",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06945",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06949",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06957",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06958",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06966",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_06999",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07013",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07024",
+      "inherited": "deep",
+      "recomputed": "deep",
+      "ranks": [
+        6,
+        6,
+        5
+      ]
+    },
+    {
+      "qid": "train_07028",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07047",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07107",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07111",
+      "inherited": "light",
+      "recomputed": "deep",
+      "ranks": [
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "qid": "train_07122",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07124",
+      "inherited": "accept",
+      "recomputed": "deep",
+      "ranks": [
+        8,
+        8,
+        2
+      ]
+    },
+    {
+      "qid": "train_07145",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "qid": "train_07150",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07152",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07156",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07164",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07169",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07173",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        4,
+        1,
+        8
+      ]
+    },
+    {
+      "qid": "train_07182",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07187",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07188",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07214",
+      "inherited": "light",
+      "recomputed": "deep",
+      "ranks": [
+        11,
+        11,
+        1
+      ]
+    },
+    {
+      "qid": "train_07227",
+      "inherited": "deep",
+      "recomputed": "deep",
+      "ranks": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "qid": "train_07231",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07283",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07284",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07289",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07301",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07329",
+      "inherited": "deep",
+      "recomputed": "light",
+      "ranks": [
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07332",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07338",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07348",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07363",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07365",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07393",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07396",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07399",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07415",
+      "inherited": "accept",
+      "recomputed": "deep",
+      "ranks": [
+        5,
+        3,
+        2
+      ]
+    },
+    {
+      "qid": "train_07423",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07437",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07443",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07465",
+      "inherited": "deep",
+      "recomputed": "light",
+      "ranks": [
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "qid": "train_07467",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07472",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07477",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07481",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07497",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07506",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07507",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07513",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07514",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07523",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07524",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        5,
+        2,
+        2
+      ]
+    },
+    {
+      "qid": "train_07533",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07540",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07545",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07548",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07551",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07562",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07586",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "qid": "train_07599",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07605",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07610",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07614",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07640",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07641",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07643",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07648",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07650",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07655",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07659",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07666",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07672",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07678",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        4,
+        2
+      ]
+    },
+    {
+      "qid": "train_07688",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07712",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "qid": "train_07716",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07721",
+      "inherited": "accept",
+      "recomputed": "deep",
+      "ranks": [
+        12,
+        12,
+        10
+      ]
+    },
+    {
+      "qid": "train_07722",
+      "inherited": "deep",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07737",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07746",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07750",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07757",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07765",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07767",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07775",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07796",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "qid": "train_07799",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "qid": "train_07809",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07815",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07820",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "qid": "train_07825",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07830",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07837",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07846",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "qid": "train_07853",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07863",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07864",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07870",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07882",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07897",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07904",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07911",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07915",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07949",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_07970",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "qid": "train_07975",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08001",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08040",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08044",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08049",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08059",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08060",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        5,
+        7
+      ]
+    },
+    {
+      "qid": "train_08062",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08063",
+      "inherited": "deep",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "qid": "train_08064",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08068",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "qid": "train_08077",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08082",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08089",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08097",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08104",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "qid": "train_08110",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08112",
+      "inherited": "accept",
+      "recomputed": "deep",
+      "ranks": [
+        12,
+        12,
+        4
+      ]
+    },
+    {
+      "qid": "train_08114",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08116",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "qid": "train_08132",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08136",
+      "inherited": "deep",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08139",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "qid": "train_08147",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08154",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08204",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08206",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08207",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08213",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08225",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08226",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08227",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08231",
+      "inherited": "deep",
+      "recomputed": "deep",
+      "ranks": [
+        6,
+        6,
+        1
+      ]
+    },
+    {
+      "qid": "train_08232",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08261",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08265",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08268",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08275",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "qid": "train_08298",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "qid": "train_08304",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08306",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "qid": "train_08321",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08324",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08332",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08341",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08342",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08344",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08354",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08357",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "qid": "train_08364",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08382",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "qid": "train_08388",
+      "inherited": "deep",
+      "recomputed": "deep",
+      "ranks": [
+        2,
+        4,
+        1
+      ]
+    },
+    {
+      "qid": "train_08392",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08397",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "qid": "train_08402",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08406",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        4,
+        1,
+        4
+      ]
+    },
+    {
+      "qid": "train_08429",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08455",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08469",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08481",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08497",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08504",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08511",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08512",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08520",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08524",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08545",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08547",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "qid": "train_08553",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08560",
+      "inherited": "accept",
+      "recomputed": "deep",
+      "ranks": [
+        9,
+        9,
+        1
+      ]
+    },
+    {
+      "qid": "train_08567",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "qid": "train_08574",
+      "inherited": "deep",
+      "recomputed": "deep",
+      "ranks": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "qid": "train_08575",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08587",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "qid": "train_08589",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08593",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08610",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08616",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08620",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08625",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08628",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08630",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08682",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08683",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08685",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08686",
+      "inherited": "deep",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08711",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08716",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08732",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08737",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "qid": "train_08740",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08741",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08744",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08749",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        5,
+        4,
+        8
+      ]
+    },
+    {
+      "qid": "train_08750",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "qid": "train_08755",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08758",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08762",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08763",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08767",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08772",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "qid": "train_08795",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08809",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08810",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08812",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08829",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08845",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08848",
+      "inherited": "accept",
+      "recomputed": "deep",
+      "ranks": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "qid": "train_08863",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08868",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08873",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08886",
+      "inherited": "deep",
+      "recomputed": "light",
+      "ranks": [
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08888",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "qid": "train_08891",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "qid": "train_08896",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08907",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08912",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08916",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "qid": "train_08921",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08933",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08944",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08956",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_08997",
+      "inherited": "deep",
+      "recomputed": "deep",
+      "ranks": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "qid": "train_09003",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "qid": "train_09009",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09014",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09026",
+      "inherited": "deep",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09037",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09046",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09058",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09062",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09063",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09070",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09073",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "qid": "train_09079",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09081",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09099",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09103",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09108",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "qid": "train_09109",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "qid": "train_09117",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09122",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09138",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09140",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09159",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09162",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09164",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09170",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09171",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        4
+      ]
+    },
+    {
+      "qid": "train_09174",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09176",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09188",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "qid": "train_09196",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09198",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09208",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09225",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "qid": "train_09230",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09268",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09276",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "qid": "train_09286",
+      "inherited": "deep",
+      "recomputed": "deep",
+      "ranks": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "qid": "train_09288",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09294",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09311",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09314",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09323",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09330",
+      "inherited": "light",
+      "recomputed": "deep",
+      "ranks": [
+        7,
+        7,
+        3
+      ]
+    },
+    {
+      "qid": "train_09339",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09363",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09386",
+      "inherited": "deep",
+      "recomputed": "light",
+      "ranks": [
+        3,
+        1,
+        3
+      ]
+    },
+    {
+      "qid": "train_09394",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09401",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09406",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "qid": "train_09407",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09421",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09425",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09428",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09436",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "qid": "train_09449",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09450",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09455",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09467",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09468",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09479",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09493",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09506",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09515",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09523",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09534",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09558",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09568",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09580",
+      "inherited": "accept",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09591",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09609",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09617",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09628",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09631",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09643",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09646",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09657",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09659",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09675",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09683",
+      "inherited": "accept",
+      "recomputed": "deep",
+      "ranks": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "qid": "train_09734",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09740",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09743",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "qid": "train_09773",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09778",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09803",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09804",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09819",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09823",
+      "inherited": "light",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09828",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09829",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09831",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09832",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09833",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "qid": "train_09837",
+      "inherited": "deep",
+      "recomputed": "light",
+      "ranks": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09845",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09850",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09855",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "qid": "train_09856",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09875",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09876",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09907",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09945",
+      "inherited": "light",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09957",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09975",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09976",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "qid": "train_09979",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09983",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09986",
+      "inherited": "accept",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_09995",
+      "inherited": "light",
+      "recomputed": "deep",
+      "ranks": [
+        6,
+        6,
+        3
+      ]
+    },
+    {
+      "qid": "train_10004",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "qid": "train_10008",
+      "inherited": "deep",
+      "recomputed": "accept",
+      "ranks": [
+        3,
+        3,
+        3
+      ]
+    }
+  ]
+}

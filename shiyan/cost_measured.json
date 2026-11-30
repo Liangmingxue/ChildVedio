@@ -1,0 +1,3650 @@
+{
+  "light": {
+    "n": 128,
+    "r1": 71.875,
+    "calls": 640,
+    "calls_per_query": 5.0,
+    "wall_s": 74.21442650198878,
+    "queries_per_s": 1.7247320505342703,
+    "p95_response_s": 70.88803159464368,
+    "action_counts": [
+      0,
+      128,
+      0
+    ],
+    "records": [
+      {
+        "qid": "val1_2362",
+        "action": 1,
+        "rank": 1,
+        "response_s": 2.0159778489905875,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3768",
+        "action": 1,
+        "rank": 1,
+        "response_s": 2.7062402899900917,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0090",
+        "action": 1,
+        "rank": 6,
+        "response_s": 2.706185971997911,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3366",
+        "action": 1,
+        "rank": 3,
+        "response_s": 2.7062842000013916,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3180",
+        "action": 1,
+        "rank": 1,
+        "response_s": 3.293202275992371,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2467",
+        "action": 1,
+        "rank": 2,
+        "response_s": 5.5615082799922675,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0792",
+        "action": 1,
+        "rank": 1,
+        "response_s": 4.809341233994928,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3676",
+        "action": 1,
+        "rank": 3,
+        "response_s": 5.561575615996844,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2945",
+        "action": 1,
+        "rank": 1,
+        "response_s": 5.73168019199511,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4024",
+        "action": 1,
+        "rank": 19,
+        "response_s": 6.142979314987315,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0735",
+        "action": 1,
+        "rank": 1,
+        "response_s": 8.442108864997863,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2349",
+        "action": 1,
+        "rank": 8,
+        "response_s": 8.442033775994787,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4184",
+        "action": 1,
+        "rank": 1,
+        "response_s": 7.687625462000142,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0880",
+        "action": 1,
+        "rank": 1,
+        "response_s": 8.4420783079986,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2244",
+        "action": 1,
+        "rank": 4,
+        "response_s": 9.02703666499292,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0954",
+        "action": 1,
+        "rank": 39,
+        "response_s": 11.301499873996363,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4693",
+        "action": 1,
+        "rank": 1,
+        "response_s": 10.556960728994454,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3127",
+        "action": 1,
+        "rank": 1,
+        "response_s": 11.3015391289955,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1972",
+        "action": 1,
+        "rank": 2,
+        "response_s": 11.301570108000305,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3952",
+        "action": 1,
+        "rank": 33,
+        "response_s": 11.861199917999329,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2652",
+        "action": 1,
+        "rank": 1,
+        "response_s": 13.386902576996363,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3352",
+        "action": 1,
+        "rank": 1,
+        "response_s": 14.138570105991676,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3395",
+        "action": 1,
+        "rank": 1,
+        "response_s": 14.138541056992835,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1291",
+        "action": 1,
+        "rank": 1,
+        "response_s": 14.286418552990654,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0433",
+        "action": 1,
+        "rank": 1,
+        "response_s": 14.733473374988534,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1966",
+        "action": 1,
+        "rank": 5,
+        "response_s": 17.022289222994004,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3716",
+        "action": 1,
+        "rank": 1,
+        "response_s": 16.268005945996265,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4446",
+        "action": 1,
+        "rank": 1,
+        "response_s": 17.02218753899797,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2802",
+        "action": 1,
+        "rank": 1,
+        "response_s": 17.129852065991145,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0951",
+        "action": 1,
+        "rank": 1,
+        "response_s": 17.620003013988025,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0455",
+        "action": 1,
+        "rank": 1,
+        "response_s": 18.96831617099815,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1914",
+        "action": 1,
+        "rank": 1,
+        "response_s": 18.968290771998,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3201",
+        "action": 1,
+        "rank": 9,
+        "response_s": 18.96833607699955,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2167",
+        "action": 1,
+        "rank": 1,
+        "response_s": 19.557170672997017,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4437",
+        "action": 1,
+        "rank": 1,
+        "response_s": 21.864296574989567,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4139",
+        "action": 1,
+        "rank": 2,
+        "response_s": 21.099245538993273,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2825",
+        "action": 1,
+        "rank": 1,
+        "response_s": 21.864338816987583,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3743",
+        "action": 1,
+        "rank": 1,
+        "response_s": 22.036683747995994,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1148",
+        "action": 1,
+        "rank": 1,
+        "response_s": 22.467921917996136,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4913",
+        "action": 1,
+        "rank": 1,
+        "response_s": 24.749135395992198,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3256",
+        "action": 1,
+        "rank": 1,
+        "response_s": 24.74911623999651,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1494",
+        "action": 1,
+        "rank": 1,
+        "response_s": 24.749088734999532,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1174",
+        "action": 1,
+        "rank": 1,
+        "response_s": 24.96824411599664,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2996",
+        "action": 1,
+        "rank": 13,
+        "response_s": 27.31769442500081,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1451",
+        "action": 1,
+        "rank": 3,
+        "response_s": 26.952462954999646,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0585",
+        "action": 1,
+        "rank": 1,
+        "response_s": 27.317825159989297,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3885",
+        "action": 1,
+        "rank": 1,
+        "response_s": 27.317791523993947,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3831",
+        "action": 1,
+        "rank": 1,
+        "response_s": 27.885659323001164,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0265",
+        "action": 1,
+        "rank": 1,
+        "response_s": 29.420139846988604,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1633",
+        "action": 1,
+        "rank": 5,
+        "response_s": 30.183322051991127,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3163",
+        "action": 1,
+        "rank": 1,
+        "response_s": 30.183283195001422,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0580",
+        "action": 1,
+        "rank": 1,
+        "response_s": 30.35702407998906,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2640",
+        "action": 1,
+        "rank": 1,
+        "response_s": 30.765761997987283,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2390",
+        "action": 1,
+        "rank": 1,
+        "response_s": 33.066833977994975,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3177",
+        "action": 1,
+        "rank": 1,
+        "response_s": 33.06677079699875,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0008",
+        "action": 1,
+        "rank": 4,
+        "response_s": 32.304683629001374,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3396",
+        "action": 1,
+        "rank": 1,
+        "response_s": 33.212609207999776,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1103",
+        "action": 1,
+        "rank": 12,
+        "response_s": 33.695096810988616,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3859",
+        "action": 1,
+        "rank": 1,
+        "response_s": 35.970913703000406,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0122",
+        "action": 1,
+        "rank": 1,
+        "response_s": 35.97086359899549,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3107",
+        "action": 1,
+        "rank": 1,
+        "response_s": 35.23768619999464,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2854",
+        "action": 1,
+        "rank": 1,
+        "response_s": 35.97102615899348,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1000",
+        "action": 1,
+        "rank": 2,
+        "response_s": 36.539914618988405,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0245",
+        "action": 1,
+        "rank": 15,
+        "response_s": 38.08682375198987,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2900",
+        "action": 1,
+        "rank": 1,
+        "response_s": 38.85673484898871,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0531",
+        "action": 1,
+        "rank": 1,
+        "response_s": 38.85667860299873,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3217",
+        "action": 1,
+        "rank": 1,
+        "response_s": 38.93938404499204,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3997",
+        "action": 1,
+        "rank": 4,
+        "response_s": 39.4401238749997,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1312",
+        "action": 1,
+        "rank": 1,
+        "response_s": 40.97464452699933,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2422",
+        "action": 1,
+        "rank": 1,
+        "response_s": 41.73939702799544,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4471",
+        "action": 1,
+        "rank": 6,
+        "response_s": 41.73936911099008,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2433",
+        "action": 1,
+        "rank": 1,
+        "response_s": 41.86159278699779,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0871",
+        "action": 1,
+        "rank": 2,
+        "response_s": 42.40815338298853,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2144",
+        "action": 1,
+        "rank": 1,
+        "response_s": 43.96081933499954,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2821",
+        "action": 1,
+        "rank": 5,
+        "response_s": 44.70758499400108,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4199",
+        "action": 1,
+        "rank": 1,
+        "response_s": 44.707535178997205,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0398",
+        "action": 1,
+        "rank": 2,
+        "response_s": 44.70761770599347,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4734",
+        "action": 1,
+        "rank": 1,
+        "response_s": 45.29701459099306,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0665",
+        "action": 1,
+        "rank": 1,
+        "response_s": 46.852468842000235,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3666",
+        "action": 1,
+        "rank": 1,
+        "response_s": 47.58193799399305,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3932",
+        "action": 1,
+        "rank": 1,
+        "response_s": 47.5818687449937,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0047",
+        "action": 1,
+        "rank": 1,
+        "response_s": 47.5819599039969,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3819",
+        "action": 1,
+        "rank": 1,
+        "response_s": 48.17553091100126,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1225",
+        "action": 1,
+        "rank": 1,
+        "response_s": 49.72020273699309,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4442",
+        "action": 1,
+        "rank": 1,
+        "response_s": 50.48570443599601,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2096",
+        "action": 1,
+        "rank": 1,
+        "response_s": 50.48567682199064,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2676",
+        "action": 1,
+        "rank": 1,
+        "response_s": 50.636569151989534,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1930",
+        "action": 1,
+        "rank": 1,
+        "response_s": 51.09374389599543,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2611",
+        "action": 1,
+        "rank": 2,
+        "response_s": 53.37645948700083,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2579",
+        "action": 1,
+        "rank": 1,
+        "response_s": 53.37641053299012,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4015",
+        "action": 1,
+        "rank": 1,
+        "response_s": 52.625231414989685,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0330",
+        "action": 1,
+        "rank": 1,
+        "response_s": 53.376484331995016,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2716",
+        "action": 1,
+        "rank": 6,
+        "response_s": 53.95244259099127,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0195",
+        "action": 1,
+        "rank": 1,
+        "response_s": 55.50708167398989,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1743",
+        "action": 1,
+        "rank": 1,
+        "response_s": 56.281700330000604,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1119",
+        "action": 1,
+        "rank": 1,
+        "response_s": 56.28164964099415,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3329",
+        "action": 1,
+        "rank": 84,
+        "response_s": 56.44612205099838,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0285",
+        "action": 1,
+        "rank": 10,
+        "response_s": 56.884444808994886,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0381",
+        "action": 1,
+        "rank": 7,
+        "response_s": 59.205508531988016,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4741",
+        "action": 1,
+        "rank": 1,
+        "response_s": 59.20544002199313,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1307",
+        "action": 1,
+        "rank": 1,
+        "response_s": 58.436835493994295,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1409",
+        "action": 1,
+        "rank": 1,
+        "response_s": 59.32222463400103,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0592",
+        "action": 1,
+        "rank": 1,
+        "response_s": 59.7068430819927,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4369",
+        "action": 1,
+        "rank": 9,
+        "response_s": 62.031770713991136,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3602",
+        "action": 1,
+        "rank": 17,
+        "response_s": 61.26556450600037,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3812",
+        "action": 1,
+        "rank": 1,
+        "response_s": 62.03172247999464,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2159",
+        "action": 1,
+        "rank": 1,
+        "response_s": 62.03180349699687,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3274",
+        "action": 1,
+        "rank": 1,
+        "response_s": 62.6489271879982,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1945",
+        "action": 1,
+        "rank": 1,
+        "response_s": 64.19963127699157,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0416",
+        "action": 1,
+        "rank": 1,
+        "response_s": 64.97148497699527,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1218",
+        "action": 1,
+        "rank": 1,
+        "response_s": 64.97145450799144,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0456",
+        "action": 1,
+        "rank": 1,
+        "response_s": 65.14344640199852,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3745",
+        "action": 1,
+        "rank": 1,
+        "response_s": 65.58160386199597,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3965",
+        "action": 1,
+        "rank": 1,
+        "response_s": 67.77866889699362,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0986",
+        "action": 1,
+        "rank": 1,
+        "response_s": 67.12251117199776,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4052",
+        "action": 1,
+        "rank": 1,
+        "response_s": 67.12256184699072,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4827",
+        "action": 1,
+        "rank": 1,
+        "response_s": 67.77870877098758,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3470",
+        "action": 1,
+        "rank": 2,
+        "response_s": 68.97444232799171,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4289",
+        "action": 1,
+        "rank": 1,
+        "response_s": 68.97441353999602,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4296",
+        "action": 1,
+        "rank": 1,
+        "response_s": 70.1418114729895,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0864",
+        "action": 1,
+        "rank": 1,
+        "response_s": 70.1418418379908,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2475",
+        "action": 1,
+        "rank": 1,
+        "response_s": 71.28982607899525,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0453",
+        "action": 1,
+        "rank": 1,
+        "response_s": 71.28985687499517,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0983",
+        "action": 1,
+        "rank": 7,
+        "response_s": 72.48941668399493,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1604",
+        "action": 1,
+        "rank": 1,
+        "response_s": 72.48944656799722,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2889",
+        "action": 1,
+        "rank": 1,
+        "response_s": 73.63867779698921,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1889",
+        "action": 1,
+        "rank": 2,
+        "response_s": 73.6387044669973,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4907",
+        "action": 1,
+        "rank": 60,
+        "response_s": 74.21439413599728,
+        "expected_calls": 5
+      }
+    ]
+  },
+  "margin": {
+    "n": 128,
+    "r1": 71.875,
+    "calls": 637,
+    "calls_per_query": 4.9765625,
+    "wall_s": 73.89439452299848,
+    "queries_per_s": 1.7322017566591197,
+    "p95_response_s": 70.81952715519436,
+    "action_counts": [
+      6,
+      121,
+      1
+    ],
+    "records": [
+      {
+        "qid": "val1_2362",
+        "action": 1,
+        "rank": 1,
+        "response_s": 2.882153978003771,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3768",
+        "action": 1,
+        "rank": 1,
+        "response_s": 3.8076446289924206,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0090",
+        "action": 1,
+        "rank": 6,
+        "response_s": 3.6416857919975882,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3366",
+        "action": 1,
+        "rank": 3,
+        "response_s": 3.641714483994292,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3180",
+        "action": 1,
+        "rank": 1,
+        "response_s": 4.287586716003716,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2467",
+        "action": 1,
+        "rank": 2,
+        "response_s": 6.581662305005011,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0792",
+        "action": 1,
+        "rank": 1,
+        "response_s": 6.581596392992651,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3676",
+        "action": 1,
+        "rank": 3,
+        "response_s": 5.818748088000575,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2945",
+        "action": 1,
+        "rank": 1,
+        "response_s": 6.758708459994523,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4024",
+        "action": 1,
+        "rank": 19,
+        "response_s": 7.168046855003922,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0735",
+        "action": 1,
+        "rank": 1,
+        "response_s": 9.494044368999312,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2349",
+        "action": 1,
+        "rank": 8,
+        "response_s": 9.494000000995584,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4184",
+        "action": 1,
+        "rank": 1,
+        "response_s": 8.730808537991834,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0880",
+        "action": 0,
+        "rank": 1,
+        "response_s": 7.168069974999526,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_2244",
+        "action": 1,
+        "rank": 4,
+        "response_s": 9.625701103999745,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0954",
+        "action": 1,
+        "rank": 39,
+        "response_s": 10.08837343599589,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4693",
+        "action": 1,
+        "rank": 1,
+        "response_s": 12.369126887002494,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3127",
+        "action": 1,
+        "rank": 1,
+        "response_s": 12.369025909996708,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1972",
+        "action": 1,
+        "rank": 2,
+        "response_s": 11.635994604002917,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3952",
+        "action": 1,
+        "rank": 33,
+        "response_s": 12.369162592993234,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2652",
+        "action": 1,
+        "rank": 1,
+        "response_s": 12.94608685899584,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3352",
+        "action": 1,
+        "rank": 1,
+        "response_s": 15.239779192997958,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3395",
+        "action": 1,
+        "rank": 1,
+        "response_s": 15.239710178997484,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1291",
+        "action": 1,
+        "rank": 1,
+        "response_s": 14.474340779997874,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0433",
+        "action": 1,
+        "rank": 1,
+        "response_s": 15.389399135994609,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1966",
+        "action": 1,
+        "rank": 5,
+        "response_s": 15.85326935199555,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3716",
+        "action": 1,
+        "rank": 1,
+        "response_s": 18.162132704994292,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4446",
+        "action": 1,
+        "rank": 1,
+        "response_s": 17.38972247300262,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2802",
+        "action": 1,
+        "rank": 1,
+        "response_s": 18.162163186992984,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0951",
+        "action": 1,
+        "rank": 1,
+        "response_s": 18.32395668400568,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0455",
+        "action": 1,
+        "rank": 1,
+        "response_s": 18.43168148100085,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1914",
+        "action": 1,
+        "rank": 1,
+        "response_s": 20.143581116004498,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3201",
+        "action": 1,
+        "rank": 9,
+        "response_s": 20.143549946995336,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2167",
+        "action": 1,
+        "rank": 1,
+        "response_s": 20.143601054995088,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4437",
+        "action": 1,
+        "rank": 1,
+        "response_s": 20.74422728200443,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4139",
+        "action": 1,
+        "rank": 2,
+        "response_s": 22.30493151200062,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2825",
+        "action": 1,
+        "rank": 1,
+        "response_s": 23.07119831199816,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3743",
+        "action": 1,
+        "rank": 1,
+        "response_s": 23.07111334000365,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1148",
+        "action": 1,
+        "rank": 1,
+        "response_s": 23.071227006003028,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4913",
+        "action": 1,
+        "rank": 1,
+        "response_s": 23.661147830003756,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3256",
+        "action": 1,
+        "rank": 1,
+        "response_s": 25.968915378005477,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1494",
+        "action": 1,
+        "rank": 1,
+        "response_s": 25.96889641600137,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1174",
+        "action": 1,
+        "rank": 1,
+        "response_s": 25.968869353004266,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2996",
+        "action": 1,
+        "rank": 13,
+        "response_s": 26.21256005000032,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1451",
+        "action": 1,
+        "rank": 3,
+        "response_s": 28.081108847996802,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0585",
+        "action": 1,
+        "rank": 1,
+        "response_s": 28.56678808599827,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3885",
+        "action": 1,
+        "rank": 1,
+        "response_s": 28.56684838500223,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3831",
+        "action": 1,
+        "rank": 1,
+        "response_s": 28.56683093200263,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0265",
+        "action": 1,
+        "rank": 1,
+        "response_s": 29.129872176999925,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1633",
+        "action": 1,
+        "rank": 5,
+        "response_s": 30.68053119900287,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3163",
+        "action": 1,
+        "rank": 1,
+        "response_s": 31.45474001900584,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0580",
+        "action": 1,
+        "rank": 1,
+        "response_s": 31.454688818004797,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2640",
+        "action": 1,
+        "rank": 1,
+        "response_s": 31.64272263699968,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2390",
+        "action": 1,
+        "rank": 1,
+        "response_s": 32.05454022900085,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3177",
+        "action": 1,
+        "rank": 1,
+        "response_s": 34.36875332999625,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0008",
+        "action": 1,
+        "rank": 4,
+        "response_s": 34.36868173799303,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3396",
+        "action": 1,
+        "rank": 1,
+        "response_s": 34.368776399001945,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1103",
+        "action": 1,
+        "rank": 12,
+        "response_s": 34.6261168159981,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3859",
+        "action": 1,
+        "rank": 1,
+        "response_s": 36.47670157799439,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0122",
+        "action": 1,
+        "rank": 1,
+        "response_s": 36.95676141200238,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3107",
+        "action": 1,
+        "rank": 1,
+        "response_s": 36.95682017999934,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2854",
+        "action": 1,
+        "rank": 1,
+        "response_s": 36.956797021004604,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1000",
+        "action": 1,
+        "rank": 2,
+        "response_s": 37.53162272600457,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0245",
+        "action": 1,
+        "rank": 15,
+        "response_s": 39.09034115199756,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2900",
+        "action": 1,
+        "rank": 1,
+        "response_s": 39.86194513599912,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0531",
+        "action": 1,
+        "rank": 1,
+        "response_s": 39.86187234299723,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3217",
+        "action": 1,
+        "rank": 1,
+        "response_s": 39.95027801400283,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3997",
+        "action": 1,
+        "rank": 4,
+        "response_s": 40.449455419002334,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1312",
+        "action": 1,
+        "rank": 1,
+        "response_s": 42.78058160300134,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2422",
+        "action": 0,
+        "rank": 1,
+        "response_s": 39.87764849299856,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_4471",
+        "action": 1,
+        "rank": 6,
+        "response_s": 42.00680408900371,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2433",
+        "action": 1,
+        "rank": 1,
+        "response_s": 42.780652720000944,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0871",
+        "action": 1,
+        "rank": 2,
+        "response_s": 42.88058170799923,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2144",
+        "action": 1,
+        "rank": 1,
+        "response_s": 43.38182786499965,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2821",
+        "action": 1,
+        "rank": 5,
+        "response_s": 45.71032618600293,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4199",
+        "action": 1,
+        "rank": 1,
+        "response_s": 45.71027397099533,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0398",
+        "action": 1,
+        "rank": 2,
+        "response_s": 44.93630880099954,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4734",
+        "action": 1,
+        "rank": 1,
+        "response_s": 45.8889370370016,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0665",
+        "action": 1,
+        "rank": 1,
+        "response_s": 46.28814512799727,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3666",
+        "action": 1,
+        "rank": 1,
+        "response_s": 48.617026901993086,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3932",
+        "action": 1,
+        "rank": 1,
+        "response_s": 47.84441106299346,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0047",
+        "action": 1,
+        "rank": 1,
+        "response_s": 48.61712720799551,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3819",
+        "action": 0,
+        "rank": 1,
+        "response_s": 46.28816579100385,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_1225",
+        "action": 1,
+        "rank": 1,
+        "response_s": 48.74375416699331,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4442",
+        "action": 1,
+        "rank": 1,
+        "response_s": 49.22136656299699,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2096",
+        "action": 1,
+        "rank": 1,
+        "response_s": 51.51605462000589,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2676",
+        "action": 1,
+        "rank": 1,
+        "response_s": 51.51593463700556,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1930",
+        "action": 1,
+        "rank": 1,
+        "response_s": 50.766251798995654,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2611",
+        "action": 1,
+        "rank": 2,
+        "response_s": 51.51608336200297,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2579",
+        "action": 1,
+        "rank": 1,
+        "response_s": 52.10660126899893,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4015",
+        "action": 1,
+        "rank": 1,
+        "response_s": 54.408855818997836,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0330",
+        "action": 1,
+        "rank": 1,
+        "response_s": 53.65909938099503,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2716",
+        "action": 1,
+        "rank": 6,
+        "response_s": 54.408787848005886,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0195",
+        "action": 1,
+        "rank": 1,
+        "response_s": 54.40888076700503,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1743",
+        "action": 1,
+        "rank": 1,
+        "response_s": 55.00541368499398,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1119",
+        "action": 1,
+        "rank": 1,
+        "response_s": 56.56745612100349,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3329",
+        "action": 1,
+        "rank": 84,
+        "response_s": 57.34511038499477,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0285",
+        "action": 1,
+        "rank": 10,
+        "response_s": 57.34500878499239,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0381",
+        "action": 1,
+        "rank": 7,
+        "response_s": 57.41844039899297,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4741",
+        "action": 1,
+        "rank": 1,
+        "response_s": 57.94949973899929,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1307",
+        "action": 1,
+        "rank": 1,
+        "response_s": 60.185288060994935,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1409",
+        "action": 1,
+        "rank": 1,
+        "response_s": 59.50263290699513,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0592",
+        "action": 1,
+        "rank": 1,
+        "response_s": 59.50266236999596,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4369",
+        "action": 1,
+        "rank": 9,
+        "response_s": 60.18531808600528,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3602",
+        "action": 2,
+        "rank": 17,
+        "response_s": 63.007410512000206,
+        "expected_calls": 32
+      },
+      {
+        "qid": "val1_3812",
+        "action": 1,
+        "rank": 1,
+        "response_s": 61.7174275819998,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2159",
+        "action": 1,
+        "rank": 1,
+        "response_s": 63.77972003999457,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3274",
+        "action": 1,
+        "rank": 1,
+        "response_s": 64.55018270399887,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1945",
+        "action": 1,
+        "rank": 1,
+        "response_s": 65.25661051500356,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0416",
+        "action": 1,
+        "rank": 1,
+        "response_s": 65.25664045299345,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1218",
+        "action": 0,
+        "rank": 1,
+        "response_s": 63.77974103100132,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_0456",
+        "action": 1,
+        "rank": 1,
+        "response_s": 65.8337685049919,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3745",
+        "action": 1,
+        "rank": 1,
+        "response_s": 66.42220077599632,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3965",
+        "action": 1,
+        "rank": 1,
+        "response_s": 68.02639837500465,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0986",
+        "action": 1,
+        "rank": 1,
+        "response_s": 67.95720051099488,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4052",
+        "action": 0,
+        "rank": 1,
+        "response_s": 65.83381659600127,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_4827",
+        "action": 0,
+        "rank": 1,
+        "response_s": 65.83383717900142,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_3470",
+        "action": 1,
+        "rank": 2,
+        "response_s": 68.63840105199779,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4289",
+        "action": 1,
+        "rank": 1,
+        "response_s": 68.63843062300293,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4296",
+        "action": 1,
+        "rank": 1,
+        "response_s": 69.4157771159953,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0864",
+        "action": 1,
+        "rank": 1,
+        "response_s": 69.8189761179965,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2475",
+        "action": 1,
+        "rank": 1,
+        "response_s": 71.35828540599323,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0453",
+        "action": 1,
+        "rank": 1,
+        "response_s": 71.358356850993,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0983",
+        "action": 1,
+        "rank": 7,
+        "response_s": 72.12571655199281,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1604",
+        "action": 1,
+        "rank": 1,
+        "response_s": 72.17646776599577,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2889",
+        "action": 1,
+        "rank": 1,
+        "response_s": 73.3193034559954,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1889",
+        "action": 1,
+        "rank": 2,
+        "response_s": 73.31933076599671,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4907",
+        "action": 1,
+        "rank": 60,
+        "response_s": 73.89435982199211,
+        "expected_calls": 5
+      }
+    ]
+  },
+  "jev": {
+    "n": 128,
+    "r1": 71.09375,
+    "calls": 637,
+    "calls_per_query": 4.9765625,
+    "wall_s": 74.54787800100166,
+    "queries_per_s": 1.717017350893343,
+    "p95_response_s": 70.10692774435229,
+    "action_counts": [
+      33,
+      89,
+      6
+    ],
+    "records": [
+      {
+        "qid": "val1_2362",
+        "action": 1,
+        "rank": 1,
+        "response_s": 12.57702697100467,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3768",
+        "action": 0,
+        "rank": 1,
+        "response_s": 9.828744414000539,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_0090",
+        "action": 1,
+        "rank": 6,
+        "response_s": 12.052919131994713,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3366",
+        "action": 1,
+        "rank": 3,
+        "response_s": 12.5770591860055,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3180",
+        "action": 1,
+        "rank": 1,
+        "response_s": 12.052949378994526,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2467",
+        "action": 1,
+        "rank": 2,
+        "response_s": 15.283128519004094,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0792",
+        "action": 0,
+        "rank": 1,
+        "response_s": 12.052985814996646,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_3676",
+        "action": 2,
+        "rank": 3,
+        "response_s": 15.995335329993395,
+        "expected_calls": 32
+      },
+      {
+        "qid": "val1_2945",
+        "action": 1,
+        "rank": 1,
+        "response_s": 16.459191635993193,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4024",
+        "action": 1,
+        "rank": 19,
+        "response_s": 16.459254760993645,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0735",
+        "action": 1,
+        "rank": 1,
+        "response_s": 17.00164052899345,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2349",
+        "action": 1,
+        "rank": 8,
+        "response_s": 17.562610954002594,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4184",
+        "action": 0,
+        "rank": 1,
+        "response_s": 16.45929499299382,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_0880",
+        "action": 0,
+        "rank": 1,
+        "response_s": 16.459308359000715,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_2244",
+        "action": 1,
+        "rank": 4,
+        "response_s": 19.092681207999703,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0954",
+        "action": 1,
+        "rank": 39,
+        "response_s": 19.092711335004424,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4693",
+        "action": 0,
+        "rank": 1,
+        "response_s": 17.001687262993073,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_3127",
+        "action": 1,
+        "rank": 1,
+        "response_s": 19.87268843500351,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1972",
+        "action": 1,
+        "rank": 2,
+        "response_s": 19.8759875419928,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3952",
+        "action": 2,
+        "rank": 33,
+        "response_s": 22.60730529599823,
+        "expected_calls": 32
+      },
+      {
+        "qid": "val1_2652",
+        "action": 1,
+        "rank": 1,
+        "response_s": 22.111777166006505,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3352",
+        "action": 0,
+        "rank": 1,
+        "response_s": 19.875935960997595,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_3395",
+        "action": 1,
+        "rank": 1,
+        "response_s": 23.386045492996345,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1291",
+        "action": 1,
+        "rank": 1,
+        "response_s": 24.810463073998108,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0433",
+        "action": 1,
+        "rank": 1,
+        "response_s": 24.148359019003692,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1966",
+        "action": 1,
+        "rank": 5,
+        "response_s": 24.810534413001733,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3716",
+        "action": 1,
+        "rank": 1,
+        "response_s": 25.369863985994016,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4446",
+        "action": 1,
+        "rank": 1,
+        "response_s": 25.962861363994307,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2802",
+        "action": 1,
+        "rank": 1,
+        "response_s": 27.494017777004046,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0951",
+        "action": 1,
+        "rank": 1,
+        "response_s": 27.49410739800078,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0455",
+        "action": 1,
+        "rank": 1,
+        "response_s": 28.24410856400209,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1914",
+        "action": 0,
+        "rank": 1,
+        "response_s": 25.962915972995688,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_3201",
+        "action": 1,
+        "rank": 9,
+        "response_s": 28.2441526610055,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2167",
+        "action": 1,
+        "rank": 1,
+        "response_s": 29.45514420499967,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4437",
+        "action": 0,
+        "rank": 1,
+        "response_s": 27.564106104997336,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_4139",
+        "action": 1,
+        "rank": 2,
+        "response_s": 29.455091144001926,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2825",
+        "action": 1,
+        "rank": 1,
+        "response_s": 30.600393714004895,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3743",
+        "action": 1,
+        "rank": 1,
+        "response_s": 30.600428550998913,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1148",
+        "action": 1,
+        "rank": 1,
+        "response_s": 31.78063538200513,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4913",
+        "action": 0,
+        "rank": 1,
+        "response_s": 29.45519849199627,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_3256",
+        "action": 0,
+        "rank": 1,
+        "response_s": 29.526414855004987,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_1494",
+        "action": 0,
+        "rank": 1,
+        "response_s": 29.526440642002854,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_1174",
+        "action": 1,
+        "rank": 1,
+        "response_s": 31.780664835998323,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2996",
+        "action": 1,
+        "rank": 13,
+        "response_s": 32.920684066994,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1451",
+        "action": 1,
+        "rank": 3,
+        "response_s": 32.92075131100137,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0585",
+        "action": 1,
+        "rank": 1,
+        "response_s": 34.05612512800144,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3885",
+        "action": 0,
+        "rank": 1,
+        "response_s": 31.780699748996994,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_3831",
+        "action": 0,
+        "rank": 1,
+        "response_s": 31.85696965700481,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_0265",
+        "action": 1,
+        "rank": 1,
+        "response_s": 34.056094453000696,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1633",
+        "action": 1,
+        "rank": 5,
+        "response_s": 35.223241418992984,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3163",
+        "action": 0,
+        "rank": 1,
+        "response_s": 33.01328745900537,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_0580",
+        "action": 1,
+        "rank": 1,
+        "response_s": 35.22327112899802,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2640",
+        "action": 1,
+        "rank": 1,
+        "response_s": 36.37488160999783,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2390",
+        "action": 0,
+        "rank": 1,
+        "response_s": 34.05616903399641,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_3177",
+        "action": 1,
+        "rank": 1,
+        "response_s": 36.374813767994056,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0008",
+        "action": 1,
+        "rank": 5,
+        "response_s": 37.565536840003915,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3396",
+        "action": 1,
+        "rank": 1,
+        "response_s": 37.565567104000365,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1103",
+        "action": 1,
+        "rank": 12,
+        "response_s": 38.72116618399741,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3859",
+        "action": 0,
+        "rank": 1,
+        "response_s": 36.440870278995135,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_0122",
+        "action": 1,
+        "rank": 1,
+        "response_s": 38.72113529400667,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3107",
+        "action": 1,
+        "rank": 1,
+        "response_s": 39.50068643900158,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2854",
+        "action": 0,
+        "rank": 1,
+        "response_s": 37.565608535005595,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_1000",
+        "action": 1,
+        "rank": 2,
+        "response_s": 39.86523218000366,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0245",
+        "action": 1,
+        "rank": 15,
+        "response_s": 41.029532968997955,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2900",
+        "action": 1,
+        "rank": 1,
+        "response_s": 41.029502004996175,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0531",
+        "action": 2,
+        "rank": 1,
+        "response_s": 43.13587774299958,
+        "expected_calls": 32
+      },
+      {
+        "qid": "val1_3217",
+        "action": 0,
+        "rank": 1,
+        "response_s": 39.865383935000864,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_3997",
+        "action": 1,
+        "rank": 5,
+        "response_s": 44.67537240199454,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1312",
+        "action": 1,
+        "rank": 1,
+        "response_s": 44.675401518004946,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2422",
+        "action": 0,
+        "rank": 1,
+        "response_s": 41.029719086000114,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_4471",
+        "action": 1,
+        "rank": 6,
+        "response_s": 45.44781121700362,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2433",
+        "action": 0,
+        "rank": 1,
+        "response_s": 43.13589573500212,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_0871",
+        "action": 1,
+        "rank": 2,
+        "response_s": 45.54445207900426,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2144",
+        "action": 0,
+        "rank": 1,
+        "response_s": 44.675418425002135,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_2821",
+        "action": 1,
+        "rank": 5,
+        "response_s": 46.66051169599814,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4199",
+        "action": 1,
+        "rank": 1,
+        "response_s": 46.66056483000284,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0398",
+        "action": 1,
+        "rank": 3,
+        "response_s": 47.81853498700366,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4734",
+        "action": 1,
+        "rank": 1,
+        "response_s": 47.90101006599434,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0665",
+        "action": 0,
+        "rank": 1,
+        "response_s": 46.66054033600085,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_3666",
+        "action": 0,
+        "rank": 1,
+        "response_s": 46.66057801399438,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_3932",
+        "action": 1,
+        "rank": 1,
+        "response_s": 48.964160812000046,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0047",
+        "action": 1,
+        "rank": 1,
+        "response_s": 48.96422721000272,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3819",
+        "action": 0,
+        "rank": 1,
+        "response_s": 47.818580327002564,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_1225",
+        "action": 1,
+        "rank": 1,
+        "response_s": 50.15997595200315,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4442",
+        "action": 1,
+        "rank": 1,
+        "response_s": 50.16002824000316,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2096",
+        "action": 1,
+        "rank": 1,
+        "response_s": 51.31282628700137,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2676",
+        "action": 1,
+        "rank": 1,
+        "response_s": 51.31290781199641,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1930",
+        "action": 1,
+        "rank": 1,
+        "response_s": 52.450243604005664,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2611",
+        "action": 1,
+        "rank": 2,
+        "response_s": 52.45031143100641,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2579",
+        "action": 0,
+        "rank": 1,
+        "response_s": 51.312861722995876,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_4015",
+        "action": 1,
+        "rank": 1,
+        "response_s": 53.5917960509978,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0330",
+        "action": 1,
+        "rank": 1,
+        "response_s": 53.59186486399267,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2716",
+        "action": 1,
+        "rank": 6,
+        "response_s": 54.74405593199481,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0195",
+        "action": 1,
+        "rank": 1,
+        "response_s": 54.74409337800171,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1743",
+        "action": 1,
+        "rank": 1,
+        "response_s": 55.90662911199615,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1119",
+        "action": 0,
+        "rank": 1,
+        "response_s": 53.641034915999626,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_3329",
+        "action": 1,
+        "rank": 84,
+        "response_s": 55.9066605400003,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0285",
+        "action": 1,
+        "rank": 10,
+        "response_s": 57.08672839999781,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0381",
+        "action": 1,
+        "rank": 7,
+        "response_s": 57.08679757200298,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4741",
+        "action": 1,
+        "rank": 1,
+        "response_s": 58.26404255400121,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1307",
+        "action": 0,
+        "rank": 2,
+        "response_s": 55.906702580992715,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_1409",
+        "action": 1,
+        "rank": 1,
+        "response_s": 58.26407389399537,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0592",
+        "action": 1,
+        "rank": 1,
+        "response_s": 60.460686513004475,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4369",
+        "action": 2,
+        "rank": 5,
+        "response_s": 61.09962175099645,
+        "expected_calls": 32
+      },
+      {
+        "qid": "val1_3602",
+        "action": 1,
+        "rank": 17,
+        "response_s": 61.88302434500656,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3812",
+        "action": 1,
+        "rank": 1,
+        "response_s": 62.66385938100575,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2159",
+        "action": 1,
+        "rank": 1,
+        "response_s": 63.41823913299595,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3274",
+        "action": 0,
+        "rank": 1,
+        "response_s": 61.09963935999258,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_1945",
+        "action": 2,
+        "rank": 1,
+        "response_s": 65.61294597100641,
+        "expected_calls": 32
+      },
+      {
+        "qid": "val1_0416",
+        "action": 1,
+        "rank": 1,
+        "response_s": 65.61288042999513,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1218",
+        "action": 0,
+        "rank": 1,
+        "response_s": 62.665564718001406,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_0456",
+        "action": 1,
+        "rank": 1,
+        "response_s": 66.38716113800183,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3745",
+        "action": 1,
+        "rank": 1,
+        "response_s": 66.65151785200578,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_3965",
+        "action": 1,
+        "rank": 1,
+        "response_s": 68.18740744200477,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0986",
+        "action": 1,
+        "rank": 1,
+        "response_s": 68.18747136399907,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4052",
+        "action": 0,
+        "rank": 1,
+        "response_s": 66.38721078399976,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_4827",
+        "action": 0,
+        "rank": 1,
+        "response_s": 66.38722501099983,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_3470",
+        "action": 1,
+        "rank": 2,
+        "response_s": 68.87761156400666,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4289",
+        "action": 1,
+        "rank": 1,
+        "response_s": 68.87765043899708,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_4296",
+        "action": 1,
+        "rank": 1,
+        "response_s": 70.05733470800624,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0864",
+        "action": 1,
+        "rank": 1,
+        "response_s": 70.05726343099377,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_2475",
+        "action": 1,
+        "rank": 1,
+        "response_s": 71.21348149700498,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0453",
+        "action": 1,
+        "rank": 1,
+        "response_s": 71.21351262400276,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_0983",
+        "action": 1,
+        "rank": 7,
+        "response_s": 73.44410949500161,
+        "expected_calls": 5
+      },
+      {
+        "qid": "val1_1604",
+        "action": 0,
+        "rank": 1,
+        "response_s": 70.13363168700016,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_2889",
+        "action": 0,
+        "rank": 1,
+        "response_s": 70.13365533300384,
+        "expected_calls": 0
+      },
+      {
+        "qid": "val1_1889",
+        "action": 2,
+        "rank": 2,
+        "response_s": 74.09669839500566,
+        "expected_calls": 32
+      },
+      {
+        "qid": "val1_4907",
+        "action": 1,
+        "rank": 60,
+        "response_s": 74.54784591900534,
+        "expected_calls": 5
+      }
+    ]
+  },
+  "v5": {
+    "n": 128,
+    "r1": 70.3125,
+    "calls": 6144,
+    "calls_per_query": 48.0,
+    "wall_s": 566.4884041970072,
+    "queries_per_s": 0.2259534335595783,
+    "p95_response_s": 544.7087141365031,
+    "action_counts": [
+      0,
+      0,
+      128
+    ],
+    "records": [
+      {
+        "qid": "val1_2362",
+        "action": 2,
+        "rank": 1,
+        "response_s": 48.44279660799657,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3768",
+        "action": 2,
+        "rank": 1,
+        "response_s": 47.34023215000343,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0090",
+        "action": 2,
+        "rank": 5,
+        "response_s": 50.57680755900219,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3366",
+        "action": 2,
+        "rank": 2,
+        "response_s": 53.40887567799655,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3180",
+        "action": 2,
+        "rank": 1,
+        "response_s": 62.32653458999994,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2467",
+        "action": 2,
+        "rank": 3,
+        "response_s": 65.07946703699417,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0792",
+        "action": 2,
+        "rank": 1,
+        "response_s": 67.93561180699908,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3676",
+        "action": 2,
+        "rank": 3,
+        "response_s": 70.08743659799802,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2945",
+        "action": 2,
+        "rank": 1,
+        "response_s": 79.05925221700454,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4024",
+        "action": 2,
+        "rank": 19,
+        "response_s": 81.14768296900729,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0735",
+        "action": 2,
+        "rank": 1,
+        "response_s": 83.27601200299978,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2349",
+        "action": 2,
+        "rank": 4,
+        "response_s": 86.18155327800196,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4184",
+        "action": 2,
+        "rank": 1,
+        "response_s": 95.87220441299723,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0880",
+        "action": 2,
+        "rank": 1,
+        "response_s": 97.98975047400745,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2244",
+        "action": 2,
+        "rank": 6,
+        "response_s": 100.15348187999916,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0954",
+        "action": 2,
+        "rank": 39,
+        "response_s": 102.22247191800852,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4693",
+        "action": 2,
+        "rank": 1,
+        "response_s": 112.00187588299741,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3127",
+        "action": 2,
+        "rank": 1,
+        "response_s": 114.18944542700774,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1972",
+        "action": 2,
+        "rank": 1,
+        "response_s": 116.18836887300131,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3952",
+        "action": 2,
+        "rank": 33,
+        "response_s": 119.15104312299809,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2652",
+        "action": 2,
+        "rank": 1,
+        "response_s": 128.16279536699585,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3352",
+        "action": 2,
+        "rank": 1,
+        "response_s": 130.98334508099651,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3395",
+        "action": 2,
+        "rank": 1,
+        "response_s": 132.3173601909948,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1291",
+        "action": 2,
+        "rank": 1,
+        "response_s": 135.80210281499603,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0433",
+        "action": 2,
+        "rank": 1,
+        "response_s": 145.635619527995,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1966",
+        "action": 2,
+        "rank": 5,
+        "response_s": 147.80827174600563,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3716",
+        "action": 2,
+        "rank": 1,
+        "response_s": 150.6330092499993,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4446",
+        "action": 2,
+        "rank": 1,
+        "response_s": 152.06621025200002,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2802",
+        "action": 2,
+        "rank": 1,
+        "response_s": 162.60652647199458,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0951",
+        "action": 2,
+        "rank": 1,
+        "response_s": 164.54980720300227,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0455",
+        "action": 2,
+        "rank": 1,
+        "response_s": 166.60784769200836,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1914",
+        "action": 2,
+        "rank": 1,
+        "response_s": 168.75935069299885,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3201",
+        "action": 2,
+        "rank": 4,
+        "response_s": 177.72978156800673,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2167",
+        "action": 2,
+        "rank": 1,
+        "response_s": 179.93891035299748,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4437",
+        "action": 2,
+        "rank": 1,
+        "response_s": 182.8158954709943,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4139",
+        "action": 2,
+        "rank": 1,
+        "response_s": 184.25050052200095,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2825",
+        "action": 2,
+        "rank": 1,
+        "response_s": 193.9268737079983,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3743",
+        "action": 2,
+        "rank": 1,
+        "response_s": 196.05545713000174,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1148",
+        "action": 2,
+        "rank": 1,
+        "response_s": 198.87726563999604,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4913",
+        "action": 2,
+        "rank": 1,
+        "response_s": 200.9170004720072,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3256",
+        "action": 2,
+        "rank": 1,
+        "response_s": 211.39828223800578,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1494",
+        "action": 2,
+        "rank": 1,
+        "response_s": 214.1785671300022,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1174",
+        "action": 2,
+        "rank": 1,
+        "response_s": 216.32435953599634,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2996",
+        "action": 2,
+        "rank": 4,
+        "response_s": 218.52452914899914,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1451",
+        "action": 2,
+        "rank": 2,
+        "response_s": 228.34859307999432,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0585",
+        "action": 2,
+        "rank": 1,
+        "response_s": 230.49838621799427,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3885",
+        "action": 2,
+        "rank": 1,
+        "response_s": 233.26453509900603,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3831",
+        "action": 2,
+        "rank": 1,
+        "response_s": 235.30964357900666,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0265",
+        "action": 2,
+        "rank": 1,
+        "response_s": 244.40562407899415,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1633",
+        "action": 2,
+        "rank": 6,
+        "response_s": 247.21926750600687,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3163",
+        "action": 2,
+        "rank": 1,
+        "response_s": 250.09660328899918,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0580",
+        "action": 2,
+        "rank": 3,
+        "response_s": 251.5270410259982,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2640",
+        "action": 2,
+        "rank": 1,
+        "response_s": 261.14566041799844,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2390",
+        "action": 2,
+        "rank": 1,
+        "response_s": 264.02261849500064,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3177",
+        "action": 2,
+        "rank": 3,
+        "response_s": 266.17357302199525,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0008",
+        "action": 2,
+        "rank": 2,
+        "response_s": 268.3277887519944,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3396",
+        "action": 2,
+        "rank": 2,
+        "response_s": 278.0912950310012,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1103",
+        "action": 2,
+        "rank": 8,
+        "response_s": 280.16531620900787,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3859",
+        "action": 2,
+        "rank": 1,
+        "response_s": 282.253641917996,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0122",
+        "action": 2,
+        "rank": 1,
+        "response_s": 285.1377902749955,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3107",
+        "action": 2,
+        "rank": 1,
+        "response_s": 294.2550969629956,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2854",
+        "action": 2,
+        "rank": 1,
+        "response_s": 296.35491397800797,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1000",
+        "action": 2,
+        "rank": 1,
+        "response_s": 298.32035213400377,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0245",
+        "action": 2,
+        "rank": 4,
+        "response_s": 300.4539318510069,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2900",
+        "action": 2,
+        "rank": 1,
+        "response_s": 310.89901381300297,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0531",
+        "action": 2,
+        "rank": 1,
+        "response_s": 313.0227532220015,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3217",
+        "action": 2,
+        "rank": 1,
+        "response_s": 315.9030997020018,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3997",
+        "action": 2,
+        "rank": 3,
+        "response_s": 317.9467649480066,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1312",
+        "action": 2,
+        "rank": 1,
+        "response_s": 327.00099647000025,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2422",
+        "action": 2,
+        "rank": 1,
+        "response_s": 330.34944756000186,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4471",
+        "action": 2,
+        "rank": 1,
+        "response_s": 333.21878647300764,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2433",
+        "action": 2,
+        "rank": 1,
+        "response_s": 335.2314051870053,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0871",
+        "action": 2,
+        "rank": 3,
+        "response_s": 345.04512411300675,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2144",
+        "action": 2,
+        "rank": 1,
+        "response_s": 347.1201761859993,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2821",
+        "action": 2,
+        "rank": 2,
+        "response_s": 349.2826991119946,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4199",
+        "action": 2,
+        "rank": 1,
+        "response_s": 352.13172849400144,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0398",
+        "action": 2,
+        "rank": 1,
+        "response_s": 361.2370982739958,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4734",
+        "action": 2,
+        "rank": 1,
+        "response_s": 363.3988699190086,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0665",
+        "action": 2,
+        "rank": 1,
+        "response_s": 365.4471295130061,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3666",
+        "action": 2,
+        "rank": 1,
+        "response_s": 368.3603486909997,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3932",
+        "action": 2,
+        "rank": 2,
+        "response_s": 377.4400665239955,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0047",
+        "action": 2,
+        "rank": 1,
+        "response_s": 380.3170550579962,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3819",
+        "action": 2,
+        "rank": 1,
+        "response_s": 382.435959274997,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1225",
+        "action": 2,
+        "rank": 1,
+        "response_s": 384.5191691759974,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4442",
+        "action": 2,
+        "rank": 1,
+        "response_s": 394.35318382100377,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2096",
+        "action": 2,
+        "rank": 1,
+        "response_s": 396.4552118660067,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2676",
+        "action": 2,
+        "rank": 2,
+        "response_s": 399.36086372399586,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1930",
+        "action": 2,
+        "rank": 1,
+        "response_s": 401.49471795000136,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2611",
+        "action": 2,
+        "rank": 2,
+        "response_s": 411.3059361630003,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2579",
+        "action": 2,
+        "rank": 1,
+        "response_s": 413.45171507399937,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4015",
+        "action": 2,
+        "rank": 1,
+        "response_s": 415.5623725140031,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0330",
+        "action": 2,
+        "rank": 1,
+        "response_s": 417.74352493000333,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2716",
+        "action": 2,
+        "rank": 2,
+        "response_s": 427.5910896620044,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0195",
+        "action": 2,
+        "rank": 1,
+        "response_s": 429.7404030549951,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1743",
+        "action": 2,
+        "rank": 1,
+        "response_s": 431.6950922380056,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1119",
+        "action": 2,
+        "rank": 1,
+        "response_s": 433.8886100020027,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3329",
+        "action": 2,
+        "rank": 84,
+        "response_s": 443.7119837759965,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0285",
+        "action": 2,
+        "rank": 3,
+        "response_s": 446.5738859639969,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0381",
+        "action": 2,
+        "rank": 4,
+        "response_s": 448.6948469189956,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4741",
+        "action": 2,
+        "rank": 1,
+        "response_s": 450.8370729580056,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1307",
+        "action": 2,
+        "rank": 2,
+        "response_s": 459.8722973230033,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1409",
+        "action": 2,
+        "rank": 1,
+        "response_s": 462.7091062350082,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0592",
+        "action": 2,
+        "rank": 1,
+        "response_s": 464.849178702003,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4369",
+        "action": 2,
+        "rank": 2,
+        "response_s": 466.9950639370072,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3602",
+        "action": 2,
+        "rank": 17,
+        "response_s": 476.75513866500114,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3812",
+        "action": 2,
+        "rank": 1,
+        "response_s": 478.9305741349963,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2159",
+        "action": 2,
+        "rank": 1,
+        "response_s": 481.68884985400655,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3274",
+        "action": 2,
+        "rank": 1,
+        "response_s": 483.80046995500743,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1945",
+        "action": 2,
+        "rank": 1,
+        "response_s": 492.88463880900235,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0416",
+        "action": 2,
+        "rank": 1,
+        "response_s": 495.7517343930085,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1218",
+        "action": 2,
+        "rank": 1,
+        "response_s": 497.8905726630037,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0456",
+        "action": 2,
+        "rank": 1,
+        "response_s": 500.05175489500107,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3745",
+        "action": 2,
+        "rank": 1,
+        "response_s": 509.81991706299596,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3965",
+        "action": 2,
+        "rank": 1,
+        "response_s": 512.6021445630031,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0986",
+        "action": 2,
+        "rank": 1,
+        "response_s": 514.7661676319985,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4052",
+        "action": 2,
+        "rank": 1,
+        "response_s": 516.8981913349999,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4827",
+        "action": 2,
+        "rank": 1,
+        "response_s": 526.751250885005,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_3470",
+        "action": 2,
+        "rank": 3,
+        "response_s": 529.5337234990002,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4289",
+        "action": 2,
+        "rank": 1,
+        "response_s": 531.6243099310086,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4296",
+        "action": 2,
+        "rank": 1,
+        "response_s": 533.6904796159943,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0864",
+        "action": 2,
+        "rank": 2,
+        "response_s": 543.3979977489944,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2475",
+        "action": 2,
+        "rank": 1,
+        "response_s": 545.4144844990078,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0453",
+        "action": 2,
+        "rank": 2,
+        "response_s": 548.2093201520038,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_0983",
+        "action": 2,
+        "rank": 1,
+        "response_s": 550.924368566004,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1604",
+        "action": 2,
+        "rank": 1,
+        "response_s": 560.7148523270007,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_2889",
+        "action": 2,
+        "rank": 1,
+        "response_s": 562.7826867760014,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_1889",
+        "action": 2,
+        "rank": 3,
+        "response_s": 564.7062249390001,
+        "expected_calls": 48
+      },
+      {
+        "qid": "val1_4907",
+        "action": 2,
+        "rank": 60,
+        "response_s": 566.4883753610047,
+        "expected_calls": 48
+      }
+    ]
+  }
+}

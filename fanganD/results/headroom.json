@@ -1,0 +1,101 @@
+{
+  "correct_patterns": {
+    "accept=False,light=False,deep=False": 439,
+    "accept=True,light=True,deep=True": 352,
+    "accept=True,light=True,deep=False": 24,
+    "accept=False,light=True,deep=True": 50,
+    "accept=False,light=False,deep=True": 84,
+    "accept=False,light=True,deep=False": 31,
+    "accept=True,light=False,deep=True": 17,
+    "accept=True,light=False,deep=False": 3
+  },
+  "single_path_R@1": {
+    "accept": 39.6,
+    "light": 45.7,
+    "deep": 50.3
+  },
+  "margin_accept_set": {
+    "n": 124,
+    "accept_correct": 115,
+    "deep_would_fix": 0,
+    "deep_would_harm": 3
+  },
+  "margin_deep_set": {
+    "n": 876,
+    "helpful": 134,
+    "harmful": 24
+  },
+  "oracle_R@1": {
+    "accept_or_deep": 53.0,
+    "any_of_three": 56.10000000000001
+  },
+  "light_right_deep_wrong": 55,
+  "deep_right_light_wrong": 101,
+  "auc": {
+    "neg_margin_for_helpful": 0.6643083657922857,
+    "margin_for_harmful": 0.567964675878345,
+    "margin_for_harmful_in_deep_set": 0.5969776995305164,
+    "text_only_fix_for_helpful": 0.7209592913032987,
+    "text_only_harm_for_harmful": 0.6127288645274257,
+    "text_only_harm_for_harmful_in_deep_set": 0.6091060250391236,
+    "candidate_fix_for_helpful": 0.7141256764675468,
+    "candidate_harm_for_harmful": 0.6342354687678429,
+    "candidate_harm_for_harmful_in_deep_set": 0.6354166666666666
+  },
+  "budget_curve_query_count": {
+    "0.1": {
+      "margin": 42.4,
+      "text_only": 42.8,
+      "candidate": 42.8,
+      "oracle": 49.6
+    },
+    "0.2": {
+      "margin": 43.4,
+      "text_only": 44.6,
+      "candidate": 44.4,
+      "oracle": 53.0
+    },
+    "0.3": {
+      "margin": 44.9,
+      "text_only": 46.6,
+      "candidate": 46.300000000000004,
+      "oracle": 53.0
+    },
+    "0.4": {
+      "margin": 47.099999999999994,
+      "text_only": 48.1,
+      "candidate": 47.099999999999994,
+      "oracle": 53.0
+    },
+    "0.5": {
+      "margin": 47.699999999999996,
+      "text_only": 49.0,
+      "candidate": 48.0,
+      "oracle": 53.0
+    },
+    "0.6": {
+      "margin": 48.8,
+      "text_only": 49.5,
+      "candidate": 48.8,
+      "oracle": 53.0
+    },
+    "0.7": {
+      "margin": 50.1,
+      "text_only": 50.3,
+      "candidate": 49.5,
+      "oracle": 53.0
+    },
+    "0.8": {
+      "margin": 50.4,
+      "text_only": 50.1,
+      "candidate": 49.8,
+      "oracle": 53.0
+    },
+    "0.876": {
+      "margin": 50.6,
+      "text_only": 50.0,
+      "candidate": 49.9,
+      "oracle": 53.0
+    }
+  }
+}

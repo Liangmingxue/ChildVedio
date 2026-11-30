@@ -1,0 +1,48 @@
+{
+  "n": 1000,
+  "protocol": "cached prompt deep scorer, cost-stratified allocation replay",
+  "learned": {
+    "r1": 48.699999999999996,
+    "calls": 27824,
+    "harmful": 26,
+    "helpful": 117
+  },
+  "margin": {
+    "r1": 50.6,
+    "calls": 27824,
+    "harmful": 24,
+    "helpful": 134
+  },
+  "random_expected_r1": 48.96828774062816,
+  "learned_minus_margin_ci95": [
+    -2.8000000000000003,
+    -1.0999999999999999
+  ],
+  "actions": [
+    124,
+    0,
+    876
+  ],
+  "fixed_D3_routes_generator": {
+    "untrained_3B": {
+      "calls": 25912,
+      "metrics": {
+        "R@1": 53.5,
+        "R@5": 73.9,
+        "R@10": 80.60000000000001,
+        "MdR": 1.0,
+        "MnR": 16.707
+      }
+    },
+    "GRPO_3B": {
+      "calls": 27944,
+      "metrics": {
+        "R@1": 53.5,
+        "R@5": 73.5,
+        "R@10": 80.80000000000001,
+        "MdR": 1.0,
+        "MnR": 16.709
+      }
+    }
+  }
+}
