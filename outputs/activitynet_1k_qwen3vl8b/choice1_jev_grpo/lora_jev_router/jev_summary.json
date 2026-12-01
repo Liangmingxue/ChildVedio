@@ -1,0 +1,41 @@
+{
+  "zeroshot_dev": {
+    "action": {
+      "accuracy": 0.252,
+      "macro_f1": 0.13571151071151072,
+      "balanced_nll": 2.449835385704152,
+      "prediction_counts": {
+        "accept": 1,
+        "light": 499,
+        "deep": 0
+      },
+      "recall": {
+        "accept": 0.003257328990228013,
+        "light": 1.0,
+        "deep": 0.0
+      }
+    },
+    "clause_acc": 0.294,
+    "fragile_acc": 0.142
+  },
+  "best_lora_dev": {
+    "epoch": 3,
+    "action": {
+      "accuracy": 0.576,
+      "macro_f1": 0.4665909349608676,
+      "balanced_nll": 1.0127959116703387,
+      "prediction_counts": {
+        "accept": 252,
+        "light": 209,
+        "deep": 39
+      },
+      "recall": {
+        "accept": 0.6449511400651465,
+        "light": 0.624,
+        "deep": 0.17647058823529413
+      }
+    },
+    "clause_acc": 0.482,
+    "fragile_acc": 0.666
+  }
+}

@@ -1,0 +1,37 @@
+{"epoch": 0, "step": 15, "loss": 2.0507757663726807}
+{"epoch": 0, "step": 30, "loss": 2.032536506652832}
+{"epoch": 0, "step": 45, "loss": 2.09773850440979}
+{"epoch": 0, "step": 60, "loss": 2.41245698928833}
+{"epoch": 0, "step": 75, "loss": 2.4060215950012207}
+{"epoch": 0, "step": 90, "loss": 2.2156505584716797}
+{"epoch": 0, "step": 105, "loss": 2.216240406036377}
+{"epoch": 0, "step": 120, "loss": 2.2734932899475098}
+{"epoch": 0, "action": {"accuracy": 0.614, "macro_f1": 0.25361420900454357, "balanced_nll": 1.0557523441395138, "prediction_counts": {"accept": 500, "light": 0, "deep": 0}, "recall": {"accept": 1.0, "light": 0.0, "deep": 0.0}}, "clause_acc": 0.42, "fragile_acc": 0.662}
+{"epoch": 1, "step": 135, "loss": 2.212122917175293}
+{"epoch": 1, "step": 150, "loss": 2.022244930267334}
+{"epoch": 1, "step": 165, "loss": 1.6805593967437744}
+{"epoch": 1, "step": 180, "loss": 1.8225114345550537}
+{"epoch": 1, "step": 195, "loss": 2.311084747314453}
+{"epoch": 1, "step": 210, "loss": 2.3401761054992676}
+{"epoch": 1, "step": 225, "loss": 2.1338140964508057}
+{"epoch": 1, "step": 240, "loss": 1.9546905755996704}
+{"epoch": 1, "action": {"accuracy": 0.588, "macro_f1": 0.3833808246731478, "balanced_nll": 1.0341269383602036, "prediction_counts": {"accept": 321, "light": 179, "deep": 0}, "recall": {"accept": 0.752442996742671, "light": 0.504, "deep": 0.0}}, "clause_acc": 0.502, "fragile_acc": 0.668}
+{"epoch": 2, "step": 255, "loss": 1.6368813514709473}
+{"epoch": 2, "step": 270, "loss": 2.3691070079803467}
+{"epoch": 2, "step": 285, "loss": 1.779664158821106}
+{"epoch": 2, "step": 300, "loss": 1.1319873332977295}
+{"epoch": 2, "step": 315, "loss": 1.3812296390533447}
+{"epoch": 2, "step": 330, "loss": 1.7630362510681152}
+{"epoch": 2, "step": 345, "loss": 2.4525370597839355}
+{"epoch": 2, "step": 360, "loss": 1.998255729675293}
+{"epoch": 2, "step": 375, "loss": 2.2739858627319336}
+{"epoch": 2, "action": {"accuracy": 0.56, "macro_f1": 0.4208672428128701, "balanced_nll": 1.0185773512362977, "prediction_counts": {"accept": 252, "light": 230, "deep": 18}, "recall": {"accept": 0.6384364820846905, "light": 0.632, "deep": 0.07352941176470588}}, "clause_acc": 0.488, "fragile_acc": 0.674}
+{"epoch": 3, "step": 390, "loss": 1.3497179746627808}
+{"epoch": 3, "step": 405, "loss": 1.8948134183883667}
+{"epoch": 3, "step": 420, "loss": 1.708061695098877}
+{"epoch": 3, "step": 435, "loss": 1.283411979675293}
+{"epoch": 3, "step": 450, "loss": 1.7454590797424316}
+{"epoch": 3, "step": 465, "loss": 1.368950605392456}
+{"epoch": 3, "step": 480, "loss": 2.0692763328552246}
+{"epoch": 3, "step": 495, "loss": 1.7044146060943604}
+{"epoch": 3, "action": {"accuracy": 0.576, "macro_f1": 0.4665909349608676, "balanced_nll": 1.0127959116703387, "prediction_counts": {"accept": 252, "light": 209, "deep": 39}, "recall": {"accept": 0.6449511400651465, "light": 0.624, "deep": 0.17647058823529413}}, "clause_acc": 0.482, "fragile_acc": 0.666}

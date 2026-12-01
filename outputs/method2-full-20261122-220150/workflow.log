@@ -1,0 +1,5 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 14508.50it/s]
+D3 replay verified {'n': 1000, 'metrics': {'R@1': 53.1, 'R@5': 74.0, 'R@10': 80.5, 'MdR': 1.0, 'MnR': 16.723}, 'calls': 27800, 'upgrades': 717, 'harmful': 40, 'empty_hypotheses': 13, 'fixed_original_routes': {'calls': 27800, 'metrics': {'R@1': 53.1, 'R@5': 74.0, 'R@10': 80.5, 'MdR': 1.0, 'MnR': 16.723}}}
+Waiting for complete 3B policy shards
+已终止

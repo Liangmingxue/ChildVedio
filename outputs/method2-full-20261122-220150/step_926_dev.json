@@ -1,0 +1,6775 @@
+{
+  "report": {
+    "n": 285,
+    "metrics": {
+      "R@1": 58.94736842105262,
+      "R@5": 79.64912280701755,
+      "R@10": 87.71929824561403,
+      "MdR": 1.0,
+      "MnR": 6.8
+    },
+    "calls": 7921,
+    "upgrades": 211,
+    "harmful": 17,
+    "empty_hypotheses": 22,
+    "fixed_original_routes": {
+      "calls": 7697,
+      "metrics": {
+        "R@1": 58.94736842105262,
+        "R@5": 79.64912280701755,
+        "R@10": 87.71929824561403,
+        "MdR": 1.0,
+        "MnR": 6.8
+      }
+    }
+  },
+  "queries": [
+    {
+      "qid": "train_video1679_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.08124111592769623,
+      "hyps": [
+        "two men are standing in a box",
+        "two women are standing in a box"
+      ],
+      "deep_scores": [
+        0.9999946981356302,
+        0.9999980897072593,
+        0.9999988419506483,
+        0.9999992800805775,
+        0.9999620257027158,
+        0.9999861157441736,
+        0.11180537865231714,
+        0.5617476409917614,
+        0.8392338985868752,
+        0.5081421826655033,
+        0.9762801212240889,
+        0.0008611441636731597,
+        0.005956482700598545,
+        2.0561179016250253e-06,
+        5.4707342661709184e-05,
+        0.00010218461168143277
+      ]
+    },
+    {
+      "qid": "train_video9932_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.14192438125610352,
+      "hyps": [
+        "someone rides their horse down a country road",
+        "someone rides their car down a country road",
+        "someone rides their bike down a city street"
+      ],
+      "deep_scores": [
+        0.9983329233023572,
+        0.9983115047662556,
+        0.281543284641335,
+        0.3421986841177756,
+        0.0033755413800416363,
+        8.285882788088089e-07,
+        4.727860102508273e-08,
+        5.871712627371695e-08,
+        0.6113354457047433,
+        1.354555513845976e-08,
+        0.001168043792249159,
+        0.0009654523160009946,
+        1.4903549583147264e-07,
+        7.817460148971447e-08,
+        3.438835495614759e-08,
+        5.273624076120218e-09
+      ]
+    },
+    {
+      "qid": "train_video1424_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.09178563952445984,
+      "hyps": [
+        "intense wrestling match moments intense boxing moments",
+        "intense wrestling match moments intense running moments"
+      ],
+      "deep_scores": [
+        0.9994031187086145,
+        0.9997800552552656,
+        0.9987621759071712,
+        0.9976643901831881,
+        0.9994266479576405,
+        0.9999038563862477,
+        0.9992018394497086,
+        0.9989201173896285,
+        0.000291973569932573,
+        0.9974720268446189,
+        0.4100310397856239,
+        0.267418167243848,
+        5.201832977631232e-07,
+        1.6803698621166083e-06,
+        0.001258765817918619,
+        3.8005959063963076e-07
+      ]
+    },
+    {
+      "qid": "train_video520_0",
+      "rank": 25,
+      "upgrade": false,
+      "confidence": 0.17227590084075928,
+      "hyps": [
+        "big toys are putting on a show"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8967_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9915800094604492,
+      "hyps": [
+        "a group of men are playing indoor rugby",
+        "a group of men are playing indoor basketball",
+        "a group of women are playing indoor rugby"
+      ],
+      "deep_scores": [
+        0.9999999124317815,
+        0.0010393865260587651,
+        0.006243144970841608,
+        0.00033808432280027566,
+        9.610238974093463e-05,
+        0.0001166411778649626,
+        6.941065236201686e-07,
+        1.0857436655942139e-05,
+        1.4581449868310318e-06,
+        0.03331953588916871,
+        0.28122403211186836,
+        8.368975651128366e-06,
+        7.12104436539501e-07,
+        8.352034634804152e-06,
+        0.00024689295556476725,
+        2.975326838760208e-08
+      ]
+    },
+    {
+      "qid": "train_video3257_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9964584112167358,
+      "hyps": [
+        "information about yosemite jack cartoon character",
+        "information about yosemite hawk cartoon character"
+      ],
+      "deep_scores": [
+        0.9999607422751176,
+        0.0001682715312942063,
+        0.3052943518197221,
+        2.2895019716095456e-05,
+        0.7740343973647539,
+        4.203824918417446e-07,
+        2.2791454794444532e-05,
+        4.404913285319672e-05,
+        0.0007152997174159186,
+        1.0786152209569687e-05,
+        0.0009860882915037415,
+        5.390848310020447e-07,
+        8.833460844969721e-07,
+        1.5797173963285517e-05,
+        6.216714583188287e-05,
+        3.153763461160403e-05
+      ]
+    },
+    {
+      "qid": "train_video5635_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9838614463806152,
+      "hyps": [
+        "a person is hitting powder of something",
+        "a person is hitting powder of something else"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1139_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.17976027727127075,
+      "hyps": [
+        "a guy is talking on stage and introducing a guy to come up on stage",
+        "a guy is talking on stage and choosing a girl from a bucket/hoop/lift/on a ball/",
+        "a guy is talking on stage and choosing a guy from a bucket/hoop/lift/on a ball/"
+      ],
+      "deep_scores": [
+        0.9999612712528243,
+        0.4906918665711328,
+        0.9999892973139162,
+        0.5434950096448874,
+        2.1281245907951997e-07,
+        0.3502441802731573,
+        0.8041921851508281,
+        0.032610875418437046,
+        4.5665273931125463e-07,
+        0.29080014936309273,
+        9.843887141538138e-07,
+        3.791600217315792e-07,
+        1.1112656906360134e-05,
+        0.9761544390484629,
+        0.33689116935667485,
+        2.1314589616724683e-06
+      ]
+    },
+    {
+      "qid": "train_video3814_0",
+      "rank": 17,
+      "upgrade": false,
+      "confidence": 0.07701388001441956,
+      "hyps": [
+        "scene from a tv movie"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4554_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.03696632385253906,
+      "hyps": [
+        "in a shelfs there is products",
+        "in a pile there is toys",
+        "in a pile there is cars"
+      ],
+      "deep_scores": [
+        0.9999981149064545,
+        0.454934684638208,
+        0.9999990934641274,
+        0.9999889510610972,
+        0.9995420747328874,
+        0.38018537499997246,
+        0.030793896907585015,
+        0.9999821004039038,
+        0.9999861408579109,
+        0.9999916219668723,
+        0.9999960216488377,
+        0.9999623756958289,
+        0.99998913641164,
+        0.9377884319838321,
+        0.9853399152944429,
+        0.959460789983507
+      ]
+    },
+    {
+      "qid": "train_video3598_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.0035149455070495605,
+      "hyps": [
+        "little girl is dancing of the show dance",
+        "big boy is dancing of the show dance",
+        "little boy is dancing of the show dance"
+      ],
+      "deep_scores": [
+        0.4786950563055005,
+        0.9999996820045847,
+        0.981176308439203,
+        0.9999921005021882,
+        0.9999998629327903,
+        0.9999957684526499,
+        0.9998337416663382,
+        0.9994724405693856,
+        0.9999657840201114,
+        0.9999980677762734,
+        0.9935278334917348,
+        0.2499623901852,
+        0.9999982903070712,
+        0.8069362632787631,
+        1.9694435931015824e-07,
+        0.9239106698142575
+      ]
+    },
+    {
+      "qid": "train_video916_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9941987991333008,
+      "hyps": [
+        "showing the wheel of a red car",
+        "showing the wheel of a blue car",
+        "showing the top of the yellow car"
+      ],
+      "deep_scores": [
+        0.9998982652341628,
+        1.866918163421102e-06,
+        0.037932123663290226,
+        7.279707781475309e-08,
+        1.9321897185009116e-05,
+        1.3886962706195682e-05,
+        8.03508521309035e-09,
+        1.5612545095446777e-07,
+        7.15907258328304e-09,
+        0.1613734666781593,
+        3.6277402405382865e-08,
+        3.5207829042269606e-08,
+        7.705916093835851e-09,
+        7.781770324838884e-08,
+        1.7788700642438033e-08,
+        7.090953106306171e-09
+      ]
+    },
+    {
+      "qid": "train_video5155_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.843224823474884,
+      "hyps": [
+        "a silver turbine is spinning",
+        "a black turbine is spinning",
+        "a red turbine is spinning"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8758_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.46433740854263306,
+      "hyps": [
+        "single horse is running fast to win the first place",
+        "group of cows is running fast to win the first place",
+        "single horse is running fast to win the second place"
+      ],
+      "deep_scores": [
+        0.9999991503622716,
+        0.9999997133482315,
+        2.88014348994403e-07,
+        7.155961909948879e-07,
+        4.4282960168225405e-07,
+        3.6534828768527645e-08,
+        9.03626226217005e-07,
+        1.5974052145988166e-09,
+        5.356134287580594e-09,
+        7.793124570327192e-09,
+        2.1287432015339262e-09,
+        5.528201564034268e-09,
+        5.170350681565618e-09,
+        4.985487900148328e-09,
+        2.8227666043585403e-09,
+        2.728731715461101e-07
+      ]
+    },
+    {
+      "qid": "train_video6482_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.49142664670944214,
+      "hyps": [
+        "how to paint previous panel flooring"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1796_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9865190982818604,
+      "hyps": [
+        "a person is showing a bottle of basil seeds"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video9712_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.6871902942657471,
+      "hyps": [
+        "country star dances with animal",
+        "country star dances with animal and"
+      ],
+      "deep_scores": [
+        0.9521031812960283,
+        0.0005928003504441813,
+        0.03793297334691942,
+        0.13492284072808386,
+        1.4970706993650567e-06,
+        0.030173798740086268,
+        9.992893622041617e-07,
+        0.001615484441585857,
+        0.0016407659722315004,
+        2.1275227061507985e-06,
+        0.024674626598862853,
+        1.3794494713157333e-05,
+        0.02014954991550282,
+        0.00039225670066469066,
+        4.352719082617246e-06,
+        2.640066729024099e-06
+      ]
+    },
+    {
+      "qid": "train_video53_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.07389594614505768,
+      "hyps": [
+        "the little boy could not sing",
+        "the big boy could not sing",
+        "the little boy could not run"
+      ],
+      "deep_scores": [
+        0.9762544686000689,
+        0.9944858574483113,
+        0.00038752928721648525,
+        0.13604597754567244,
+        0.44668231338960124,
+        0.9853170763856275,
+        0.908613312105892,
+        0.988488398203865,
+        0.6598247495196213,
+        0.633719858311143,
+        0.5732713919884866,
+        0.00021635782993656275,
+        7.339925285784826e-05,
+        0.5180779383180185,
+        0.9973885853482188,
+        3.545132358627143e-08
+      ]
+    },
+    {
+      "qid": "train_video8525_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.15482616424560547,
+      "hyps": [
+        "people are dancing together inside a car",
+        "people are running together inside a mall",
+        "people are dancing together inside a boat"
+      ],
+      "deep_scores": [
+        0.6058490756095161,
+        0.9999911183832824,
+        8.58617302297356e-07,
+        0.003448101505740116,
+        1.3170034119388125e-07,
+        8.58794663040645e-07,
+        1.4097050340752857e-09,
+        3.5351572040000165e-08,
+        3.371491103794566e-08,
+        0.0010114174969381886,
+        3.9380405889044126e-08,
+        0.05960635241118427,
+        2.5933270295445596e-08,
+        2.4849221739494634e-06,
+        0.00010316221598325324,
+        8.480400949919739e-08
+      ]
+    },
+    {
+      "qid": "train_video1049_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.0009582638740539551,
+      "hyps": [
+        "a group of people running with each other",
+        "a group of people running with each other with",
+        "a group of people jumping with each other"
+      ],
+      "deep_scores": [
+        0.9999991966131869,
+        0.9999951346466531,
+        0.9998872113580687,
+        0.9999979599375951,
+        0.9999955940844407,
+        0.9999610306418022,
+        0.9999760247447743,
+        0.9997858560643909,
+        0.9999981497973864,
+        0.9999702365747168,
+        0.9999802053266389,
+        0.9988007368583295,
+        0.9999044534078766,
+        0.9994649789789425,
+        0.07136849892161043,
+        0.9998316005856268
+      ]
+    },
+    {
+      "qid": "train_video3770_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9734770655632019,
+      "hyps": [
+        "a 2d dance music video with puppies dancing the lyrics",
+        "a 2d action music video with puppies dancing the lyrics",
+        "a 3d action music video with puppies dancing the lyrics"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5413_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9283197522163391,
+      "hyps": [
+        "a boy bat the ball and a boy"
+      ],
+      "deep_scores": [
+        0.9986144781062998,
+        0.0024109019872676383,
+        3.640237669727187e-05,
+        2.9500584362479435e-05,
+        6.914710690584686e-06,
+        0.0007077761279506668,
+        0.00024624390582539824,
+        1.3980616889988551e-05,
+        1.2889590060165004e-07,
+        6.976945679859436e-07,
+        4.975173630466274e-08,
+        0.0007612973196235894,
+        8.506673073082783e-05,
+        1.6508891573369611e-07,
+        1.0610974017114523e-06,
+        1.6550415634730903e-07
+      ]
+    },
+    {
+      "qid": "train_video2296_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.4379352629184723,
+      "hyps": [
+        "ricki lake retrospective on dancing with the toes",
+        "ricki lake retrospective on dancing with the bones"
+      ],
+      "deep_scores": [
+        0.5331353340976426,
+        0.9907909625739447,
+        4.932278281122875e-06,
+        0.00032441312932579417,
+        0.0005904640210126937,
+        0.0026006244495867885,
+        1.4851901745183902e-05,
+        0.2830074126703158,
+        6.11415851737424e-06,
+        1.9317872209558814e-05,
+        4.31592579576403e-05,
+        0.0001760228335698063,
+        4.127325423512626e-05,
+        0.0018015813987574485,
+        0.0026128421743803498,
+        2.7044113098771633e-07
+      ]
+    },
+    {
+      "qid": "train_video828_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9214391708374023,
+      "hyps": [
+        "cartoon characters laugh at a ping pong paddle",
+        "dwarf cartoon characters laugh at a ping pong paddle",
+        "cartoon characters laugh at a ping pong paddle in a racing track"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1528_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.33058232069015503,
+      "hyps": [
+        "a man in a kitchen kept a thin 5 inc pan on electric to cook & drizzled honey",
+        "a man in a kitchen kept a thick 5 inc pan on electric to cook & drizzled honey",
+        "a man in a kitchen kept a thick 1 inc pan on electric to cook & drizzled honey"
+      ],
+      "deep_scores": [
+        2.580721297054822e-07,
+        1.7968709138433506e-05,
+        7.77740580539942e-06,
+        0.000575061163114733,
+        1.8209358376024726e-05,
+        2.0251586574759068e-05,
+        1.0470025045383187e-06,
+        0.00031273666848317814,
+        4.1888457698830384e-05,
+        4.499580363197125e-06,
+        1.258065933853036e-07,
+        2.1684749453832814e-07,
+        5.545439620006756e-07,
+        1.6714130149655383e-07,
+        3.7125886841293637e-07,
+        7.360613194397306e-06
+      ]
+    },
+    {
+      "qid": "train_video6570_0",
+      "rank": 3,
+      "upgrade": false,
+      "confidence": 0.9064737558364868,
+      "hyps": [
+        "a mouse in a cage is jumping around in the bedding it is used to",
+        "a rat in a cage is jumping around in the bedding it is used to",
+        "a hamster in a cage is jumping around in the bedding it is not used to"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1312_0",
+      "rank": 5,
+      "upgrade": true,
+      "confidence": 0.008239984512329102,
+      "hyps": [
+        "a man is wearing glasses",
+        "a woman is wearing hats",
+        "a man is wearing hats"
+      ],
+      "deep_scores": [
+        0.4853582057178022,
+        0.5040121389910628,
+        0.008976093682071959,
+        0.5299636571786087,
+        0.4975572082044635,
+        0.49942020277344346,
+        5.781541181811191e-06,
+        1.1499265101605767e-06,
+        2.1982962768767403e-09,
+        3.2512076888772983e-07,
+        3.419388669531552e-08,
+        6.317585796772089e-09,
+        0.4867966077646538,
+        0.030043327523236716,
+        5.646532317337323e-09,
+        6.734725127522398e-08
+      ]
+    },
+    {
+      "qid": "train_video1122_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9901649951934814,
+      "hyps": [
+        "a young girl and her younger brother dance in their car",
+        "a young girl and her younger brother dance in their bed",
+        "a young girl and her older sister dance in their bed"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1343_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.02517840266227722,
+      "hyps": [
+        "a man in a tie talks on tv about matters of the month",
+        "a man in a hat talks on tv about matters of the month",
+        "a man in a shoe talks on tv about matters of the month"
+      ],
+      "deep_scores": [
+        0.940358121764016,
+        0.8111775610947477,
+        0.8112128035621797,
+        0.4095401065042429,
+        0.06267829232452017,
+        0.0008608139870014406,
+        0.9992313043108962,
+        0.008601008441076,
+        0.0005105014496258537,
+        0.5856588567345474,
+        0.8362290094245259,
+        0.00010335637328861138,
+        0.5189763968742004,
+        0.007379361979463047,
+        6.212794089622034e-08,
+        0.0009045575635507012
+      ]
+    },
+    {
+      "qid": "train_video7738_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.17570336163043976,
+      "hyps": [
+        "a green block man is being shot",
+        "a yellow block man is being hit"
+      ],
+      "deep_scores": [
+        0.00010576915937456764,
+        1.79006282338324e-05,
+        1.5008055825800537e-06,
+        0.5060517229664286,
+        0.001486655258410471,
+        0.5674741136943696,
+        0.0053551805021105695,
+        0.24131981744713502,
+        0.00013913520699945122,
+        2.284729945699734e-07,
+        5.079190251378692e-06,
+        2.2526257128182496e-05,
+        7.563316965325023e-05,
+        2.926447271093186e-05,
+        0.015373155466616079,
+        0.0009637075215068609
+      ]
+    },
+    {
+      "qid": "train_video1753_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.962234616279602,
+      "hyps": [],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3878_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.06026308238506317,
+      "hyps": [
+        "a boy is running on a track",
+        "a boy is jumping on a trampoline",
+        "a boy is rolling on a rollercoster"
+      ],
+      "deep_scores": [
+        0.9999998471708723,
+        0.9999992937701528,
+        0.9999995850592216,
+        0.9990332372806101,
+        0.9999984181301593,
+        0.9998627179979327,
+        0.9999998964564568,
+        0.9999748244680262,
+        0.7184534915634294,
+        0.9994142767287455,
+        0.13522063139607887,
+        0.9927524988030403,
+        0.9971741133285399,
+        0.03800795938538041,
+        0.9999989932078382,
+        0.9999959087018755
+      ]
+    },
+    {
+      "qid": "train_video1771_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.46061742305755615,
+      "hyps": [
+        "a collage of a white boy",
+        "a collage of a black boy"
+      ],
+      "deep_scores": [
+        0.9259747836871515,
+        0.523664851095828,
+        0.6604105758214008,
+        0.8112294649598455,
+        0.40345678049965095,
+        0.9523183633419632,
+        0.8091936129528319,
+        0.0005861205660746676,
+        0.9523197037684242,
+        0.5300395646804279,
+        0.9929681221037243,
+        5.945165583292346e-06,
+        0.0002782418104059567,
+        0.042216970182854814,
+        0.5011569899232063,
+        0.9994152216146768
+      ]
+    },
+    {
+      "qid": "train_video6267_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9462137818336487,
+      "hyps": [
+        "a tiny tiger and a tiny mouse are looming in the background",
+        "a tiny tiger and a tiny mouse are lurking in the background",
+        "a tiny tiger and a tiny mouse are rolling in the background"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3652_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.4418659806251526,
+      "hyps": [
+        "a woman being playful with a child",
+        "a woman playing with by a child",
+        "a woman being gentle with a child"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5753_0",
+      "rank": 12,
+      "upgrade": true,
+      "confidence": 0.08750426024198532,
+      "hyps": [
+        "a person doing a cooking show and pushing buttons and pulling the strings"
+      ],
+      "deep_scores": [
+        0.9999647464663879,
+        0.9999999275440081,
+        0.9999998623567528,
+        0.9999986766987681,
+        0.9999580024657642,
+        0.9999983158486538,
+        0.99991651283644,
+        0.9999982777188066,
+        0.9999976247935196,
+        0.9400566214119419,
+        0.5697338701547294,
+        0.9999989483804532,
+        0.9997767238452792,
+        0.9990655897053369,
+        0.9999977252122031,
+        0.9956058791286027
+      ]
+    },
+    {
+      "qid": "train_video626_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8789656162261963,
+      "hyps": [],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6592_0",
+      "rank": 32,
+      "upgrade": true,
+      "confidence": 0.0204884335398674,
+      "hyps": [
+        "boy and boy talking",
+        "guy and guy talking"
+      ],
+      "deep_scores": [
+        0.9999989146850304,
+        0.9999940968332164,
+        0.9054988424881945,
+        0.9999967077602367,
+        0.6661136379206224,
+        0.9992346480209588,
+        0.9999985119520148,
+        0.9956863078981109,
+        0.832516926561313,
+        0.5691741202430216,
+        0.9956302578800797,
+        0.9995439480849356,
+        0.9999997896745444,
+        0.9996306196709921,
+        0.9133542503647529,
+        0.6002077283780273
+      ]
+    },
+    {
+      "qid": "train_video8136_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.04336467385292053,
+      "hyps": [
+        "a man in  ablack shirt is interviewed by a man",
+        "a man in  a black shirt is interviewed by a woman"
+      ],
+      "deep_scores": [
+        4.843993911168363e-08,
+        0.004312899102134557,
+        0.0033466669806096606,
+        0.00011386094863894885,
+        1.5729396652727016e-08,
+        2.1404295233155106e-05,
+        0.0005232267280921087,
+        0.00707974238205935,
+        3.350902829321254e-05,
+        1.9560151940101774e-06,
+        1.3601335740372882e-05,
+        0.00031766306498689454,
+        4.419970493200072e-07,
+        0.00015954492664543908,
+        1.3102784502179628e-05,
+        0.13451283617034948
+      ]
+    },
+    {
+      "qid": "train_video5491_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.040558651089668274,
+      "hyps": [
+        "a man on stage discusses the cons of showing skills of"
+      ],
+      "deep_scores": [
+        0.11338368448756708,
+        0.42740368275056695,
+        0.7199283642871095,
+        0.0023369253588343655,
+        0.2033182945460851,
+        0.2483707654221562,
+        5.536115872213555e-06,
+        1.4539590456965018e-06,
+        0.13776909603487855,
+        0.00012441235984451558,
+        8.547423027390414e-05,
+        5.311608883486454e-05,
+        6.389728830904931e-07,
+        0.00030553362137520387,
+        1.4183599736425196e-05,
+        0.00018144180538165404
+      ]
+    },
+    {
+      "qid": "train_video1530_0",
+      "rank": 43,
+      "upgrade": true,
+      "confidence": 0.2152622938156128,
+      "hyps": [
+        "a person is doing balancing tricks on a trampoline",
+        "a person is doing spinning tricks on a trampoline"
+      ],
+      "deep_scores": [
+        0.9999975850540821,
+        0.9885099457890589,
+        0.9087580247409203,
+        0.0012367274239963434,
+        0.5003500229672561,
+        0.5114094617710434,
+        0.9999204914993374,
+        0.9990364687744981,
+        0.99450464310219,
+        0.9699549620548136,
+        0.634340022400487,
+        0.03793981092796564,
+        0.48135421592755234,
+        0.40879227785038835,
+        0.9998692539565079,
+        0.7499518788932272
+      ]
+    },
+    {
+      "qid": "train_video4011_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.016704678535461426,
+      "hyps": [
+        "a fashion show with men walking down a catwalk",
+        "a fashion show with horses walking down a catwalk"
+      ],
+      "deep_scores": [
+        0.9999999126631273,
+        0.9999808528502019,
+        0.9999998188756211,
+        0.9999999941591458,
+        0.9999996358886387,
+        0.999999886029237,
+        0.999944736039521,
+        1.596712884919806e-07,
+        3.0187097727794707e-07,
+        0.0012589943636047405,
+        0.003448124707656563,
+        0.00045946997790076276,
+        2.382910439368706e-05,
+        2.3979538919512408e-05,
+        6.820072596161345e-05,
+        0.0070692321522537295
+      ]
+    },
+    {
+      "qid": "train_video7692_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.4167420268058777,
+      "hyps": [
+        "a man with a photo camera is filming some people",
+        "a man with a photo camera is filming some animals"
+      ],
+      "deep_scores": [
+        4.533171383741574e-06,
+        4.865138078290234e-05,
+        8.836982034835784e-08,
+        0.9999962538752807,
+        0.4209202533463996,
+        0.25193500786487366,
+        1.722368245909629e-05,
+        0.33898184244714913,
+        0.9557851364518013,
+        0.000485393357593492,
+        0.0376814458835306,
+        0.46511252807803893,
+        0.00013404047822524829,
+        3.92804373302887e-05,
+        0.02972456786233671,
+        6.92815482970066e-06
+      ]
+    },
+    {
+      "qid": "train_video2881_0",
+      "rank": 10,
+      "upgrade": true,
+      "confidence": 0.02062569558620453,
+      "hyps": [
+        "there is a moving car on",
+        "there is a flying bird on",
+        "there is a rolling truck on"
+      ],
+      "deep_scores": [
+        0.999999686654744,
+        0.9999848475001831,
+        0.9999997072706492,
+        0.9999996177336004,
+        0.23750671703572232,
+        0.9236467120061269,
+        0.7997089615530844,
+        0.9999997580151221,
+        0.009123676537603286,
+        5.5101238290021964e-05,
+        0.6276603755461796,
+        0.9999975738215998,
+        0.9999947226100347,
+        0.9999992631619075,
+        0.3551099637301548,
+        0.0005886995392502377
+      ]
+    },
+    {
+      "qid": "train_video3841_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9088292121887207,
+      "hyps": [
+        "a hamster is outside of a metal ball looking thing",
+        "a hamster is inside of a metal ball looking thing",
+        "a hamster is inside of a wooden ball looking thing"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5502_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.04093633592128754,
+      "hyps": [
+        "the end of a movie is being shown",
+        "the middle of a movie is being shown",
+        "the end of a radio episode is being shown"
+      ],
+      "deep_scores": [
+        0.9999913659067422,
+        0.9999693941181995,
+        0.7348437218409392,
+        0.9999952697761046,
+        0.9999939702813937,
+        0.6869566120225951,
+        0.9973561938334536,
+        0.0002236873748585044,
+        0.46490490589615346,
+        0.008996295248386757,
+        0.4736130399318951,
+        1.8665412434575696e-06,
+        1.4718848604775322e-05,
+        0.3405624969848406,
+        0.012828625089924248,
+        0.011396267802403551
+      ]
+    },
+    {
+      "qid": "train_video6275_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.5986084938049316,
+      "hyps": [
+        "a soccer player throws the ball in and misses",
+        "a soccer player throws the ball out and hits a person",
+        "a soccer player throws the ball in and hits a ball"
+      ],
+      "deep_scores": [
+        0.01513406318345913,
+        0.2149804390895158,
+        0.4284441282787166,
+        0.9865774890888973,
+        4.753123401522492e-05,
+        0.10434087916262275,
+        0.4959006722367743,
+        1.4644601004623717e-05,
+        3.323897300474668e-06,
+        2.0557461109519725e-05,
+        3.3284639929034837e-06,
+        0.026064693587062156,
+        3.744870391117896e-05,
+        0.001587680466183625,
+        5.9211043081556e-05,
+        1.2014781704768546e-07
+      ]
+    },
+    {
+      "qid": "train_video1020_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.05119992792606354,
+      "hyps": [
+        "a man shows his curved screen television"
+      ],
+      "deep_scores": [
+        1.4140177635551883e-06,
+        0.5297315341513947,
+        0.1344773045968075,
+        0.8105552279529271,
+        0.49982208330626654,
+        3.5076925711958337e-06,
+        5.835070963573479e-07,
+        1.2704924594184096e-08,
+        0.5025302374309373,
+        7.794923203504366e-08,
+        0.9980584316587008,
+        0.09123147621865861,
+        6.4248548969847605e-06,
+        1.6888121910293651e-07,
+        4.3066984990358877e-07,
+        0.00010299409679191565
+      ]
+    },
+    {
+      "qid": "train_video6381_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.0563715398311615,
+      "hyps": [
+        "a man is showing how to use an app on his car",
+        "a man is showing how to use an app on his tablet",
+        "a man is showing how to use an app on his hand"
+      ],
+      "deep_scores": [
+        0.9998956175860483,
+        0.9999857930309775,
+        0.9999888577490053,
+        0.501136870264197,
+        0.9909832791210588,
+        0.00016835968295415247,
+        0.9999920772713766,
+        0.325159257096848,
+        1.7736903782631516e-07,
+        0.048886756673814355,
+        1.2831043068416566e-06,
+        0.18893337064763005,
+        0.12912437435451607,
+        8.215790927931103e-09,
+        0.49929573564081703,
+        6.612822695298055e-08
+      ]
+    },
+    {
+      "qid": "train_video6232_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.0765702873468399,
+      "hyps": [
+        "artists are playing in the kitchen",
+        "fighters are fighting in the kitchen",
+        "chefs are not fighting but are dancing in the kitchen"
+      ],
+      "deep_scores": [
+        0.7539511311363831,
+        0.9999887055913239,
+        0.9679213113231961,
+        0.9999933399348089,
+        0.9999979668118154,
+        0.9999945734879578,
+        0.9388113454549938,
+        0.987547312753674,
+        0.997113095967471,
+        0.3258814511356388,
+        0.9253912945215844,
+        0.432497528586134,
+        3.8715002210474054e-07,
+        8.645572402403154e-09,
+        0.7186351252075406,
+        0.9882345291379626
+      ]
+    },
+    {
+      "qid": "train_video3595_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9627857208251953,
+      "hyps": [
+        "a cartoon character is falling off the high beam",
+        "a cartoon character is closing the door",
+        "a cartoon character is falling off the low beam"
+      ],
+      "deep_scores": [
+        0.9989491520064724,
+        0.03157367761819166,
+        3.5037609512262476e-07,
+        0.01156745970284432,
+        2.9561353141595895e-05,
+        1.2173283735405473e-05,
+        0.10478642185642661,
+        1.4169899106355092e-07,
+        0.00715466019244721,
+        0.0007404443978021351,
+        0.004286160929364322,
+        0.00013329563442141814,
+        4.893872429219401e-07,
+        2.0162340303626324e-06,
+        0.00029015398457009307,
+        0.42669456080477436
+      ]
+    },
+    {
+      "qid": "train_video5507_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8855462670326233,
+      "hyps": [
+        "a woman with red hair taking selfies with her phone",
+        "a man with red hair taking selfies with his phone",
+        "a woman with red hair taking selfie with her phone"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video2091_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.860676109790802,
+      "hyps": [],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7030_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.23624840378761292,
+      "hyps": [
+        "a female instructor is teaching a dance class",
+        "instructor is teaching a single dance"
+      ],
+      "deep_scores": [
+        0.6374781551773789,
+        0.8390551514393405,
+        0.8703644798042989,
+        3.757156758098953e-05,
+        3.942808951670179e-06,
+        0.22591061457505685,
+        0.2500775598733846,
+        0.9848961303347046,
+        2.8598209958709372e-06,
+        1.3913855197167031e-05,
+        1.0532453177748608e-07,
+        5.392921935746063e-07,
+        5.8211677411060045e-06,
+        8.588615973920591e-05,
+        0.00014131748642567547,
+        4.590658476921016e-07
+      ]
+    },
+    {
+      "qid": "train_video4262_0",
+      "rank": 9,
+      "upgrade": true,
+      "confidence": 0.07001720368862152,
+      "hyps": [
+        "a man is touching another man s head",
+        "a man is sitting another man s neck"
+      ],
+      "deep_scores": [
+        0.6465498551148627,
+        0.12510871091065615,
+        0.03551165211723545,
+        0.018055605362882907,
+        0.19037730750150778,
+        0.06590685840984498,
+        0.023720446937100466,
+        0.00010177577306466216,
+        0.5314174971277056,
+        0.0004078743436169998,
+        0.009986974332904006,
+        0.2471773643349876,
+        0.107229546961696,
+        0.20667295362464203,
+        0.0009589740515219243,
+        0.0005884475083987077
+      ]
+    },
+    {
+      "qid": "train_video3908_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.7435691356658936,
+      "hyps": [
+        "a man is dancing"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3978_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9958813190460205,
+      "hyps": [
+        "a woman coloring real flowers with spray",
+        "a woman coloring real flowers with glues",
+        "a man coloring real flowers with spray"
+      ],
+      "deep_scores": [
+        0.030117379422958092,
+        5.522438699730381e-09,
+        1.6828391766718653e-06,
+        7.417460510195291e-07,
+        7.040015932261431e-08,
+        7.578805588011281e-07,
+        2.2332843766674176e-08,
+        1.0592351722458403e-07,
+        4.2548955948222684e-07,
+        2.2520000999384132e-07,
+        7.30244159140955e-07,
+        1.1953911291866408e-08,
+        2.82291496030143e-07,
+        4.520777488259999e-08,
+        4.0566609112794243e-07,
+        3.024871124691256e-05
+      ]
+    },
+    {
+      "qid": "train_video1729_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9645830988883972,
+      "hyps": [
+        "something which looks like bright lights sparks are traveling upward direction",
+        "something which looks like bright sparks sparks are traveling upward direction",
+        "something which looks like bright sparks are traveling horizontal direction"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video2506_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8937190771102905,
+      "hyps": [
+        "jeep cherokee review of drive difficulty",
+        "jeep cherokee review of off drive ability",
+        "jeep j Cherokee review of drive difficulty"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7221_0",
+      "rank": 25,
+      "upgrade": true,
+      "confidence": 0.4188035726547241,
+      "hyps": [
+        "person building something with rods",
+        "person building something with sticks",
+        "person building something with wires"
+      ],
+      "deep_scores": [
+        0.0008401236383173425,
+        0.021028083851724236,
+        0.00048419522641709263,
+        2.105597938584951e-07,
+        2.5938630472312762e-05,
+        0.00037171398651084184,
+        7.0716664411746e-07,
+        1.6233701535165228e-06,
+        0.0002814522463002154,
+        2.167104493562777e-07,
+        6.656642160392867e-05,
+        2.7434473378442267e-06,
+        6.435896105871898e-07,
+        2.1068799215710265e-08,
+        4.484577945806718e-08,
+        1.15193861424371e-05
+      ]
+    },
+    {
+      "qid": "train_video9560_0",
+      "rank": 7,
+      "upgrade": true,
+      "confidence": 0.12366533279418945,
+      "hyps": [
+        "a clip is technology is displayed",
+        "a session is software is displayed"
+      ],
+      "deep_scores": [
+        0.9959278804177595,
+        3.198780048138367e-07,
+        0.43630889257399075,
+        0.996424849756476,
+        0.32588479910121004,
+        0.009053937200411944,
+        8.571404419814634e-05,
+        0.38500185110931584,
+        0.2266971229599124,
+        0.3775079913429043,
+        0.0002460829843887537,
+        0.022951215723679783,
+        0.99998154532448,
+        0.9958974644473322,
+        0.0005035720268936181,
+        4.474636980150315e-05
+      ]
+    },
+    {
+      "qid": "train_video4820_0",
+      "rank": 10,
+      "upgrade": true,
+      "confidence": 0.014999598264694214,
+      "hyps": [
+        "on a rack a boxing player scores a goal",
+        "on a rack a boxing player touches a post",
+        "on a rack a boxing player touches a bar"
+      ],
+      "deep_scores": [
+        0.25260707754076517,
+        0.007079831799404376,
+        0.16451308819680027,
+        0.8508714866867921,
+        0.9812745407767938,
+        0.9032924949446529,
+        0.7002463805789509,
+        0.6650564881191419,
+        0.4683844024978982,
+        0.9929198365923969,
+        0.20256233666896784,
+        0.039499758884219534,
+        3.74532210289919e-05,
+        0.009743268347047708,
+        0.19035413681868524,
+        1.2834410633661538e-06
+      ]
+    },
+    {
+      "qid": "train_video5016_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.6798695921897888,
+      "hyps": [
+        "spanish woman is getting hit with snow balls outside",
+        "english woman is getting hit with snow balls outside",
+        "spanish man is getting hit with snow balls outside"
+      ],
+      "deep_scores": [
+        0.0020591807625584724,
+        1.7010172529582234e-08,
+        3.04262068308007e-05,
+        1.8922335751925428e-08,
+        1.0038078885916517e-07,
+        1.1394333566637392e-09,
+        4.484627494238495e-08,
+        6.794861071116961e-09,
+        1.0243123129635016e-07,
+        4.514454116690746e-08,
+        2.9346304222103286e-08,
+        7.302345913770992e-07,
+        3.0802078793778355e-07,
+        4.917438049729483e-07,
+        5.489308845878599e-08,
+        4.084818818054613e-08
+      ]
+    },
+    {
+      "qid": "train_video3180_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8222954273223877,
+      "hyps": [
+        "a person looks at pans on the panstandon the stowefloor",
+        "a person looks at pans on the standon the stowefloor"
+      ],
+      "deep_scores": [
+        0.8112242071916651,
+        0.018663546598441896,
+        0.28113436861438473,
+        2.5409080432652096e-07,
+        7.982028683114425e-05,
+        0.00027658547323656347,
+        0.5580097142828032,
+        1.4480368438718895e-08,
+        0.42602057007327,
+        1.2288735760462642e-07,
+        0.005494591403795293,
+        0.0002767127897677006,
+        0.0003553683978309741,
+        4.82040448847057e-05,
+        0.4999984075987713,
+        1.9873829368600594e-07
+      ]
+    },
+    {
+      "qid": "train_video4786_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9485199451446533,
+      "hyps": [
+        "a old lady with a short dress is walking together a cat in a box with lot of people",
+        "a old lady with a short dress is walking together a rat in a box with lot of people",
+        "a old old lady with a short dress is walking together a cat or rat in a box with lot of people"
+      ],
+      "deep_scores": [
+        0.9956934005434468,
+        0.11151418503148462,
+        0.11134873116007518,
+        8.352573561829925e-06,
+        3.7596189827120125e-05,
+        1.3357598316414169e-08,
+        1.3167218601648374e-07,
+        3.785095495926253e-07,
+        1.6177857205095606e-09,
+        0.5017585195565862,
+        0.07401894548585657,
+        0.008993142241149865,
+        4.673877956560461e-09,
+        1.267309903028941e-07,
+        0.00021569231918737238,
+        0.014655188691153656
+      ]
+    },
+    {
+      "qid": "train_video4658_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.13088034093379974,
+      "hyps": [
+        "there is a man in red is walking from a cage",
+        "there is a man in red is running from a cage",
+        "there is a man in blue is walking from a cage"
+      ],
+      "deep_scores": [
+        0.9996450003612181,
+        0.9998322029500899,
+        0.00428890534420028,
+        0.999249372370089,
+        0.059731854866398794,
+        0.9995379635508868,
+        3.4878511536396545e-06,
+        0.4999998293177011,
+        5.920995707843323e-06,
+        0.0009639003201296152,
+        0.030045556754504592,
+        0.018711493508250854,
+        0.8880649258559119,
+        0.32588554405157033,
+        0.001691836679252201,
+        7.100537704016094e-07
+      ]
+    },
+    {
+      "qid": "train_video841_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.005164846777915955,
+      "hyps": [
+        "a host is interviewing another animal"
+      ],
+      "deep_scores": [
+        0.9999983394025195,
+        0.9999994753761183,
+        0.9999996158108236,
+        0.07179351808269611,
+        0.999982645700247,
+        0.9998465271486572,
+        0.4131143356303252,
+        0.9883742226227309,
+        0.999995391746113,
+        0.9999967692146776,
+        0.9999996485869362,
+        0.9999922890195324,
+        0.9997415036576378,
+        0.9996364985388646,
+        0.9999988485375124,
+        0.9999999523009248
+      ]
+    },
+    {
+      "qid": "train_video2485_0",
+      "rank": 13,
+      "upgrade": true,
+      "confidence": 0.041657596826553345,
+      "hyps": [
+        "a man with a woman",
+        "a man with a car"
+      ],
+      "deep_scores": [
+        0.9873970884122496,
+        0.0005438750601318087,
+        0.012239257206539518,
+        0.9999971032561974,
+        0.013523609929871751,
+        0.1892286563926619,
+        0.33182666755437024,
+        0.00010037408279012065,
+        2.632327281883582e-05,
+        4.314914216719034e-06,
+        0.8849628253708137,
+        0.6310986199463623,
+        1.041185893465217e-06,
+        6.192929859338881e-06,
+        1.6501856360331818e-07,
+        0.0003825549171029102
+      ]
+    },
+    {
+      "qid": "train_video9269_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9655008316040039,
+      "hyps": [
+        "some boys are climbing sports equipment",
+        "some boys are climbing sports equipment while others are pulling up with ropes",
+        "some girls are climbing sports equipment while others are pulling down with ropes"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4335_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.907146692276001,
+      "hyps": [
+        "girl wakes up off of tree listening to rock music",
+        "boy wakes up off of tree listening to rock music",
+        "girl wakes up off of boat listening to electronic_music listen to electronic_music"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7660_0",
+      "rank": 38,
+      "upgrade": true,
+      "confidence": 0.03601677715778351,
+      "hyps": [
+        "someone is running"
+      ],
+      "deep_scores": [
+        0.9999714483972331,
+        0.9995071942126365,
+        0.9975643208035603,
+        0.9999958444663104,
+        0.9999912530962719,
+        0.9999980248141327,
+        0.9999822374819167,
+        0.999807336471785,
+        0.999822665683133,
+        0.9999786696338082,
+        0.9998951706774721,
+        0.9902639368883062,
+        0.9999811198572932,
+        0.9999663204605873,
+        0.999875045341355,
+        0.9997802918878752
+      ]
+    },
+    {
+      "qid": "train_video1880_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.29726511240005493,
+      "hyps": [],
+      "deep_scores": [
+        0.014063632653035537,
+        0.43782357507280656,
+        0.014063630642978208,
+        8.764248910108774e-08,
+        0.0011695104948785647,
+        6.475946170218329e-07,
+        6.475946174579154e-07,
+        0.006692852255003301,
+        0.0007096704983211554,
+        2.1444961084150117e-05,
+        0.4378235559754933,
+        0.2689414947694453,
+        4.5397857575815115e-05,
+        2.1444960117392403e-05,
+        5.315785500669366e-08,
+        1.0129988366631232e-05
+      ]
+    },
+    {
+      "qid": "train_video7270_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7606289982795715,
+      "hyps": [
+        "a large fortress is behind several animated characters and a rabbit carries a giant carrot",
+        "a large fortress is behind several animated characters and a dog carries a giant ball",
+        "a large fortress is behind several animated characters and a cat carries a giant pipe"
+      ],
+      "deep_scores": [
+        3.974564724772324e-06,
+        0.9999832170224089,
+        4.6822885878354e-05,
+        2.9172896706629974e-05,
+        1.4543279971119377e-06,
+        1.7812069306494197e-05,
+        0.2925761933652121,
+        0.0026326695587927124,
+        8.36613981574155e-06,
+        0.004311434361560018,
+        1.9677222742807408e-07,
+        1.459732819487625e-06,
+        0.0011695070857106306,
+        1.5074187786013166e-06,
+        7.399117189399753e-07,
+        1.1323436220022595e-06
+      ]
+    },
+    {
+      "qid": "train_video9619_0",
+      "rank": 24,
+      "upgrade": true,
+      "confidence": 0.01800599694252014,
+      "hyps": [
+        "kids are crawling in the tunnel",
+        "kids are running in the tunnel"
+      ],
+      "deep_scores": [
+        0.425988199015679,
+        0.9942903196954946,
+        0.9998958079016101,
+        0.9904955075801292,
+        0.3941422764254418,
+        8.432576483806612e-06,
+        8.837690483225575e-07,
+        0.0009637829241707522,
+        0.5142142533199405,
+        0.0033471099683644095,
+        0.00011548133629651746,
+        0.009054784537043654,
+        6.928313447539946e-06,
+        0.4964611830106756,
+        1.6350887792586254e-08,
+        1.0740741155005014e-05
+      ]
+    },
+    {
+      "qid": "train_video9977_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.2760809659957886,
+      "hyps": [
+        "a pile of small rocks are balanced upon each other atop a street",
+        "a pile of large rocks are balanced upon each other atop a street"
+      ],
+      "deep_scores": [
+        1.3797893012134458e-05,
+        6.562374596396781e-05,
+        1.1767664479189021e-07,
+        0.005493860351846216,
+        0.634468506741819,
+        8.332867820892657e-08,
+        8.228830902608155e-05,
+        5.3886826455538945e-06,
+        3.1158642980921648e-06,
+        8.202681076412626e-08,
+        1.8664218264399417e-06,
+        4.860263004400512e-07,
+        1.532463106948092e-07,
+        1.5229986059999493e-08,
+        2.3676839132473714e-07,
+        4.139937889719864e-08
+      ]
+    },
+    {
+      "qid": "train_video9000_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8585959672927856,
+      "hyps": [
+        "a woman with red cap and red shoe is getting ready for bathing",
+        "a man with red cap and red shoe is getting ready for bathing"
+      ],
+      "deep_scores": [
+        0.11145176060827214,
+        2.252000838750184e-07,
+        1.830267429096595e-08,
+        1.3722797299798717e-08,
+        1.6475171864634738e-06,
+        2.73279394944972e-09,
+        2.2199182482403836e-08,
+        1.8497366848653488e-08,
+        5.4942727496728835e-09,
+        2.7609506808492827e-08,
+        6.832175927412692e-10,
+        6.219808390230505e-08,
+        1.4384708897319845e-08,
+        6.878243342788649e-09,
+        6.191126241503554e-09,
+        2.4365294899442993e-08
+      ]
+    },
+    {
+      "qid": "train_video9563_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8946128487586975,
+      "hyps": [
+        "in a clip for an animated show one rabbit jumps on a cheese box as hamster encounters danger in the water",
+        "in a clip for an animated show one rabbit jumps on a cheese box as hamster encounters danger in the water as",
+        "in a clip for an animated show one rabbit jumps on a cheese box as hamster encounters danger in the"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video763_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.33788931369781494,
+      "hyps": [],
+      "deep_scores": [
+        0.8519528299663035,
+        0.9968273167181649,
+        0.8519528278110609,
+        0.0009110516075640768,
+        0.0009110515573480614,
+        2.1444963260114932e-05,
+        8.315280236886438e-07,
+        4.5397856998352714e-05,
+        0.00015843629234706293,
+        1.760343205558395e-06,
+        0.0011695106739586282,
+        2.9023122133429288e-06,
+        8.764249269783685e-08,
+        0.004070140210065577,
+        0.0001233946267708763,
+        1.3007125720529081e-05
+      ]
+    },
+    {
+      "qid": "train_video1217_0",
+      "rank": 3,
+      "upgrade": false,
+      "confidence": 0.7761564254760742,
+      "hyps": [
+        "a man narrates pictures of a car",
+        "a man narrates pictures of a boat"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3730_0",
+      "rank": 49,
+      "upgrade": true,
+      "confidence": 0.07226413488388062,
+      "hyps": [
+        "car is very very slow on road",
+        "car is slow on road"
+      ],
+      "deep_scores": [
+        0.00014239455865167565,
+        0.989110331442401,
+        0.4029845323161798,
+        0.9795142118538422,
+        0.06187098804023165,
+        0.05508876601646759,
+        0.753776804685942,
+        0.997830397727018,
+        0.08308141445722542,
+        0.9998270645194487,
+        1.2942717230265961e-05,
+        0.711936081194442,
+        6.213222460109645e-05,
+        0.025159062812084212,
+        0.002422920764497129,
+        0.43180202835654535
+      ]
+    },
+    {
+      "qid": "train_video3365_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9967289566993713,
+      "hyps": [
+        "kmonic two white horse one and another brown eating hay"
+      ],
+      "deep_scores": [
+        0.9998954685250754,
+        4.904826958147033e-05,
+        2.4191266075739634e-06,
+        1.1642899642647063e-06,
+        2.1321151455641723e-06,
+        1.5365948981849155e-07,
+        1.975609607472682e-07,
+        1.5386055410887182e-07,
+        2.4562169424683253e-05,
+        2.943791950653311e-07,
+        1.988652550529266e-07,
+        9.319913668098898e-08,
+        2.4191253917681197e-06,
+        7.943702610413398e-05,
+        0.009782140912583092,
+        8.888006977289471e-07
+      ]
+    },
+    {
+      "qid": "train_video6100_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.6228482127189636,
+      "hyps": [
+        "a dessert scenery with a lane and there are not lots of motorcycles out there on the lane and very quiet",
+        "a dessert scenery with a lane and there are lots of motorcycles out there on the lane and not very loud",
+        "a dessert scenery with a lane and there are not lots of motorcycles out there on the lane and not very loud"
+      ],
+      "deep_scores": [
+        1.0254963400202835e-05,
+        4.122597983378953e-06,
+        4.806250656017129e-05,
+        1.1602486894150798e-05,
+        1.4967737762469285e-06,
+        7.659186854111071e-05,
+        4.20201263533345e-06,
+        0.6093923199609713,
+        2.009840147128517e-07,
+        6.107818012529635e-06,
+        2.7887613443844617e-06,
+        2.0921421707002813e-07,
+        2.5806045349603035e-07,
+        5.872671021015235e-06,
+        6.675977901133502e-05,
+        6.833641320674412e-07
+      ]
+    },
+    {
+      "qid": "train_video5777_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9957494735717773,
+      "hyps": [
+        "a man on the news is reporting the marijuana cases featuring persons in hazmat suits",
+        "a man on the news is reporting the chicken cases featuring persons in hazmat suits",
+        "a man on the news is reporting the ebola cases featuring persons in chicken suits"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1264_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7063013315200806,
+      "hyps": [
+        "a man is shifting gears in a truck",
+        "a man is jumping in a car in a competition",
+        "a man is running alongside in a car"
+      ],
+      "deep_scores": [
+        0.9997000748120071,
+        0.9999903857538918,
+        6.012181853277477e-05,
+        0.009054485943367366,
+        7.696726882091139e-08,
+        0.31011546724190586,
+        4.360394191293458e-06,
+        0.0002379678342750277,
+        0.2542740541034555,
+        0.1388862817508592,
+        0.9867122099351253,
+        6.91932535986037e-06,
+        1.4853661244691858e-05,
+        0.0004662400396297811,
+        0.42247074984476385,
+        7.546497952413258e-05
+      ]
+    },
+    {
+      "qid": "train_video6982_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.5018824934959412,
+      "hyps": [
+        "a small wheeled jeep is pushed by a person and it gets pushed by a car and then pulled by a rope and it gets pulled",
+        "a big wheeled jeep is pushed by a person and it gets pushed by a car and then pulled by a rope and it gets pulled"
+      ],
+      "deep_scores": [
+        0.06294414356721814,
+        0.8699154834336293,
+        7.279918932774996e-06,
+        2.8675893798893087e-08,
+        1.326361705512128e-06,
+        0.6583727136676928,
+        0.9019542197565911,
+        4.275637900824396e-08,
+        5.5224347724002654e-09,
+        2.0269915538637055e-05,
+        2.545357971250686e-06,
+        3.49261809982979e-08,
+        2.305201256614085e-07,
+        8.402765338554685e-09,
+        5.529899131866584e-07,
+        9.523909281729733e-07
+      ]
+    },
+    {
+      "qid": "train_video7049_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7583640813827515,
+      "hyps": [],
+      "deep_scores": [
+        0.02931226228355401,
+        1.4449803218056517e-07,
+        0.0005527789606673507,
+        8.315280351550103e-07,
+        5.315785739399751e-08,
+        1.4449803537360754e-07,
+        6.144179415232241e-06,
+        4.785095524483397e-06,
+        2.3823697560643563e-07,
+        1.4449803537468997e-07,
+        5.043477216604786e-07,
+        7.889265352732763e-06,
+        6.825603920213886e-08,
+        1.1861120394299895e-08,
+        8.764254166923791e-08,
+        1.3007128946428072e-05
+      ]
+    },
+    {
+      "qid": "train_video5887_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9979484677314758,
+      "hyps": [
+        "young kids are dressed up as ghostbusters and are talking in a car",
+        "young kids are dressed up as ghostbusters and are running in a house"
+      ],
+      "deep_scores": [
+        0.999998980998617,
+        0.4852789182909714,
+        1.4753386544137697e-07,
+        1.2124262469437872e-07,
+        1.830267517564973e-08,
+        7.040015635709001e-08,
+        2.350112589101239e-08,
+        5.510123889810628e-05,
+        2.8348531985882113e-09,
+        0.009641851563852758,
+        1.773704857759315e-07,
+        3.9717080926020344e-09,
+        1.121205048319571e-08,
+        3.329912104752081e-08,
+        0.01022940984051218,
+        5.612831400303658e-09
+      ]
+    },
+    {
+      "qid": "train_video6522_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.4324336349964142,
+      "hyps": [
+        "someone is playing the video game piano",
+        "someone is playing the video game xbox",
+        "someone is playing the video game racing"
+      ],
+      "deep_scores": [
+        0.9999914727965358,
+        0.9999996819257571,
+        8.694739357264973e-09,
+        1.7797200386621304e-05,
+        6.174877791880959e-07,
+        6.267407594599156e-07,
+        5.6637558736627535e-06,
+        0.0012122332967383492,
+        2.4363644062038236e-06,
+        1.155430532615877e-06,
+        1.4676030089136136e-07,
+        4.85063127664173e-06,
+        1.6373760865746408e-07,
+        1.4949752307215819e-06,
+        5.291903789784218e-07,
+        9.562433196506479e-06
+      ]
+    },
+    {
+      "qid": "train_video2000_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9566808342933655,
+      "hyps": [
+        "spongebob squarepants walking to pluto",
+        "spongebob squarepants walking to pluto at different speeds/animation styles"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video9104_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.0529114231467247,
+      "hyps": [
+        "a person is playing pokemon",
+        "a person is playing pokemon/legend of zelda"
+      ],
+      "deep_scores": [
+        4.935399387806467e-06,
+        0.9999996042228778,
+        0.9999997800488625,
+        0.9498299451010965,
+        0.9999910160604708,
+        0.9999991030719174,
+        0.9999192942006055,
+        0.9972610878283263,
+        0.9999992098064769,
+        0.9999992030810154,
+        0.6590511347477515,
+        0.5540995984818778,
+        0.9087749913523719,
+        0.9523045411792118,
+        0.6113219859386444,
+        0.865519838780047
+      ]
+    },
+    {
+      "qid": "train_video5655_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.08559189736843109,
+      "hyps": [
+        "there are two women in a video slideshow wrestling",
+        "there are three men in a video slideshow wrestling",
+        "there are two women in a video slideshow dancing"
+      ],
+      "deep_scores": [
+        0.8878891572983885,
+        0.9620414906382362,
+        0.49249599738977007,
+        0.5113049351095279,
+        0.9698047452456208,
+        0.6887281898768146,
+        0.5236273601829412,
+        0.5025956736473847,
+        0.9966487655440164,
+        0.965061245880086,
+        0.4991880551844854,
+        0.9900747274071687,
+        1.4852789267480963e-06,
+        0.879703102761755,
+        0.21761466567427787,
+        0.0002153279618032841
+      ]
+    },
+    {
+      "qid": "train_video2940_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.28896766901016235,
+      "hyps": [
+        "a pretty brunette haired lady does a review of a beauty product"
+      ],
+      "deep_scores": [
+        0.9999998316284504,
+        0.9999996857836444,
+        0.9998977757926807,
+        0.8885875572556727,
+        0.0002372553095995346,
+        4.720127027769416e-07,
+        0.04783868715560933,
+        3.3578283951307337e-06,
+        1.028764655675331e-06,
+        1.627281682542862e-07,
+        4.182362873867558e-07,
+        0.007978624165704419,
+        1.5612549299005538e-07,
+        1.2295323704831869e-05,
+        1.9932184179271733e-06,
+        1.3815327085982196e-07
+      ]
+    },
+    {
+      "qid": "train_video66_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.013102903962135315,
+      "hyps": [
+        "a girl is dancing and judges are turning forwards and hearing the song",
+        "a boy is dancing and judges are turning forwards and hearing the song",
+        "a girl is dancing and judges are turning backwards and hearing the song"
+      ],
+      "deep_scores": [
+        0.9851718799807763,
+        0.999273869070374,
+        0.8103340966773145,
+        0.7794194599386842,
+        0.5586312711298684,
+        0.8387956392088911,
+        0.13127690044009566,
+        0.4959082461296473,
+        0.5160369729708748,
+        0.9997782003660736,
+        0.00021879693636994512,
+        0.981198740643566,
+        0.7119541284966775,
+        0.6368203643572209,
+        0.0001391352143516679,
+        0.8080400087503996
+      ]
+    },
+    {
+      "qid": "train_video401_0",
+      "rank": 7,
+      "upgrade": true,
+      "confidence": 0.45685920119285583,
+      "hyps": [
+        "a cartoon transmission from the hunger games is shown",
+        "a robot transmission from the hunger games is shown"
+      ],
+      "deep_scores": [
+        9.684014053389145e-06,
+        1.9956744751737546e-07,
+        1.3523934336166728e-07,
+        1.7855003019395307e-07,
+        1.5967138397537508e-07,
+        3.36352372578413e-07,
+        1.4360776695559787e-07,
+        1.4777352357644761e-06,
+        2.3232029060264144e-07,
+        1.3824110523468466e-05,
+        2.716338314660703e-06,
+        1.038493399571942e-07,
+        1.2435214363828185e-07,
+        2.350975055084533e-07,
+        9.495128317720973e-08,
+        7.505039350344572e-08
+      ]
+    },
+    {
+      "qid": "train_video5552_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.01959812641143799,
+      "hyps": [
+        "a couple saying sorry"
+      ],
+      "deep_scores": [
+        0.017994255211984025,
+        0.49265860772759706,
+        0.21863626691089352,
+        0.6111333742933002,
+        1.1380864910002803e-05,
+        0.5043524354170691,
+        0.4817272904893251,
+        1.3826265054767962e-05,
+        0.47248741824724927,
+        1.1019755285340815e-05,
+        1.0801071431604332e-05,
+        0.04767607373075778,
+        0.24881433675745812,
+        0.00017648884547120616,
+        0.0015858308172387499,
+        4.048054931093837e-06
+      ]
+    },
+    {
+      "qid": "train_video738_0",
+      "rank": 11,
+      "upgrade": true,
+      "confidence": 0.14731940627098083,
+      "hyps": [
+        "a down look at a bird",
+        "a up look at a bird",
+        "a look at a fish"
+      ],
+      "deep_scores": [
+        0.999990946960276,
+        0.9999968810766329,
+        0.952277115828159,
+        0.9999946055645076,
+        0.9998951707489729,
+        0.9999203562157901,
+        0.9999195768719525,
+        0.999929939464165,
+        0.9999909586811782,
+        0.9976885186133557,
+        0.9998692455518632,
+        0.9997816141973449,
+        1.640307947198717e-07,
+        0.8565360293823907,
+        0.49999975225422094,
+        0.9990073720242824
+      ]
+    },
+    {
+      "qid": "train_video2676_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9935013651847839,
+      "hyps": [
+        "aerial views of beautiful serene mountains surrounded by lush vegetation",
+        "aerial views of beautiful hectic mountaintops surrounded by lush vegetation",
+        "aerial views of ugly serene mountains surrounded by lush vegetation"
+      ],
+      "deep_scores": [
+        0.9999958501851454,
+        3.0719626954514904e-06,
+        2.365765293212114e-06,
+        1.8867411619886081e-06,
+        0.5358867334282241,
+        0.33803065433520313,
+        3.7302384459704105e-08,
+        5.127420666189545e-06,
+        8.818706066346671e-07,
+        2.8892287888870536e-07,
+        0.00021615811183506908,
+        1.8527966630635357e-08,
+        7.34167474705527e-08,
+        1.366763044401715e-07,
+        1.69070326739782e-07,
+        3.2697130758098847e-07
+      ]
+    },
+    {
+      "qid": "train_video6123_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.00383131206035614,
+      "hyps": [
+        "a woman is in a car",
+        "a man is in a car",
+        "a woman is in a boat"
+      ],
+      "deep_scores": [
+        0.999995977173302,
+        0.9992489259349786,
+        0.9998976269201502,
+        0.9999187887562178,
+        0.999999552544075,
+        0.7186963613042698,
+        0.9994133087837265,
+        1.0676848236825425e-05,
+        5.357369604721895e-08,
+        3.1197599498010626e-08,
+        1.1341541137114778e-07,
+        3.249409312589301e-08,
+        2.7333590714364156e-09,
+        3.682935428183896e-05,
+        1.4254147616976053e-08,
+        9.527629088944594e-09
+      ]
+    },
+    {
+      "qid": "train_video1082_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7810770273208618,
+      "hyps": [
+        "a man gives his opinion of a car while he drives it",
+        "a man gives his opinion of a bike while he drives it",
+        "a woman gives her opinion of a bike while she drives it"
+      ],
+      "deep_scores": [
+        0.9999998747216626,
+        0.9998308091167428,
+        3.4193650958157955e-08,
+        0.00021922316169227258,
+        0.1900160957406594,
+        5.4901020159713604e-08,
+        1.5218988893867725e-05,
+        4.407251858244803e-08,
+        1.1101145128119336e-08,
+        1.2522589558732187e-07,
+        3.609768295624842e-10,
+        8.402789533664153e-09,
+        3.8588891418147684e-10,
+        1.0317271907370705e-08,
+        1.8761009805256116e-09,
+        1.3832933717745514e-06
+      ]
+    },
+    {
+      "qid": "train_video2997_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9779561758041382,
+      "hyps": [
+        "a cartoon praising/gamestop and how they give people free stuff and",
+        "a cartoon praising/praising gamestop and how they give people free stuff and"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8105_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.382399320602417,
+      "hyps": [
+        "a snow land many person doing skiing on snow displaying on screen"
+      ],
+      "deep_scores": [
+        1.0208199559940166e-06,
+        6.282444804032585e-05,
+        3.794024842045576e-05,
+        4.283190037509329e-07,
+        0.0007570310817246844,
+        4.23378953166893e-07,
+        2.3114702884938664e-05,
+        0.07414055556775606,
+        1.1399402434194967e-06,
+        0.00014131622924034847,
+        1.4694239572728173e-06,
+        2.2771181810938476e-05,
+        7.015992895264502e-07,
+        3.2626958563473467e-07,
+        0.31326057848213795,
+        0.0001311289446489916
+      ]
+    },
+    {
+      "qid": "train_video1848_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.03653167188167572,
+      "hyps": [
+        "mulan movie trailer teaser",
+        "superman episode trailer"
+      ],
+      "deep_scores": [
+        0.9990886684489615,
+        0.9468306652119383,
+        0.9998830914486285,
+        0.9999951255818296,
+        0.9474138403336677,
+        0.6127355448695592,
+        0.9999661721057183,
+        0.5885395176876231,
+        1.8700374255186031e-06,
+        0.04767172296737301,
+        2.647287687985298e-07,
+        4.063746969866478e-06,
+        1.8898974959055757e-06,
+        0.00013091165253187968,
+        0.013075001767444593,
+        4.85219830733762e-05
+      ]
+    },
+    {
+      "qid": "train_video4565_0",
+      "rank": 14,
+      "upgrade": true,
+      "confidence": 0.015823550522327423,
+      "hyps": [
+        "two man s are running with each other",
+        "two man are running with each other"
+      ],
+      "deep_scores": [
+        0.03889082444016324,
+        0.8110078189215952,
+        0.6885534129950939,
+        0.9999794415199139,
+        0.9966787078802388,
+        0.9394096161657957,
+        0.99983860871355,
+        0.9993203431108539,
+        0.999394085707457,
+        0.9552906680923172,
+        0.5724322173397515,
+        0.7809185723850645,
+        0.6817327208361954,
+        0.996257063945212,
+        0.0007682432251234448,
+        0.6878042893869977
+      ]
+    },
+    {
+      "qid": "train_video3232_0",
+      "rank": 15,
+      "upgrade": true,
+      "confidence": 0.059200212359428406,
+      "hyps": [
+        "a person is playing video game of pokemon",
+        "a person is playing video game of racing",
+        "a person is playing video game of soccer"
+      ],
+      "deep_scores": [
+        0.9999999508455957,
+        9.99290007497233e-07,
+        0.9999999941838409,
+        0.999999033663135,
+        0.9999999186248396,
+        0.999820542276679,
+        0.9999599787332392,
+        0.9999975637842697,
+        0.9999999416222349,
+        0.9999998745092895,
+        0.9628742124546227,
+        0.9975084541413815,
+        0.9620701274020518,
+        0.9813339462004702,
+        0.9259730773944723,
+        0.9620703539227824
+      ]
+    },
+    {
+      "qid": "train_video3121_0",
+      "rank": 57,
+      "upgrade": true,
+      "confidence": 0.019057363271713257,
+      "hyps": [
+        "the video game is boring",
+        "the video is not entertaining",
+        "the video game is dull"
+      ],
+      "deep_scores": [
+        0.46838782021395364,
+        0.9594072422533269,
+        0.9699048756531413,
+        0.3121926643407007,
+        0.4949502624509078,
+        0.0008523041409462873,
+        0.4560196470773348,
+        0.990926821413029,
+        0.9996828066348451,
+        0.8110095020719055,
+        0.9087491846767586,
+        0.1790722992063452,
+        0.9619627717650372,
+        0.5669720464002266,
+        0.6603081351881881,
+        0.8394864378543283
+      ]
+    },
+    {
+      "qid": "train_video1915_0",
+      "rank": 41,
+      "upgrade": true,
+      "confidence": 0.15272840857505798,
+      "hyps": [
+        "a bunch of people run around and hit each other",
+        "a bunch of people stand stand and hit each other",
+        "a bunch of people sit stand and hit each other"
+      ],
+      "deep_scores": [
+        0.9897488709273334,
+        0.999919549877405,
+        0.9990171567805439,
+        0.2759662532820275,
+        0.9929168731886104,
+        0.5584965764514586,
+        0.04824073590674585,
+        0.5360832919562999,
+        0.005572468917977279,
+        0.4119699981119766,
+        0.9103388627015345,
+        0.9897511864670452,
+        0.9908562196107009,
+        0.08485948914220924,
+        3.42017550386578e-07,
+        0.7809131733243979
+      ]
+    },
+    {
+      "qid": "train_video7746_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.5250728130340576,
+      "hyps": [
+        "a video game character locks someone in a metal cage",
+        "a video game character locks someone in a plastic cage",
+        "a video game character locks someone in a wood cage"
+      ],
+      "deep_scores": [
+        8.818616659215505e-07,
+        0.02284131804011813,
+        3.829677742198362e-06,
+        0.9991729325043697,
+        0.00011508285214120586,
+        0.09383685048854398,
+        4.1144284431806324e-08,
+        1.2704924551546462e-08,
+        6.02937415521624e-10,
+        0.00040913062026562056,
+        1.7543538725594405e-06,
+        4.269819367590038e-08,
+        1.782002969833299e-08,
+        3.348769500604707e-07,
+        1.8449207095486037e-07,
+        2.8498173136901274e-07
+      ]
+    },
+    {
+      "qid": "train_video4035_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.789029598236084,
+      "hyps": [],
+      "deep_scores": [
+        0.037326902345306126,
+        6.475946172431791e-07,
+        6.144177824192801e-06,
+        1.0677030706645826e-06,
+        1.3007126588502536e-05,
+        5.043476879383422e-07,
+        8.31527993370854e-07,
+        0.017986219983441243,
+        2.7535690657677577e-05,
+        1.6701433873062123e-05,
+        0.008577487312150913,
+        2.1444962168485348e-05,
+        5.829127771934681e-05,
+        8.315279937114959e-07,
+        0.002472623311786063,
+        0.0015011822779238309
+      ]
+    },
+    {
+      "qid": "train_video3039_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.13493910431861877,
+      "hyps": [
+        "still frames of people on table moving interchanging",
+        "still frames of people on table together interchanging",
+        "still frames of people on table together moving interchanging"
+      ],
+      "deep_scores": [
+        0.1609953460902725,
+        0.5863859028224059,
+        0.9986814758407354,
+        4.085920933436409e-06,
+        0.9683677371325972,
+        0.3095996214089609,
+        0.865070422713512,
+        0.6155287618756025,
+        5.669673575664351e-08,
+        3.842044668026085e-05,
+        0.005795166761222232,
+        0.5160517006842116,
+        0.45661242445041256,
+        0.9513615346253512,
+        0.9808797698542611,
+        0.5998496849407863
+      ]
+    },
+    {
+      "qid": "train_video5492_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8978220820426941,
+      "hyps": [
+        "video on functioning of animal"
+      ],
+      "deep_scores": [
+        0.16033475846306156,
+        1.7796945270510897e-05,
+        8.374098871932229e-06,
+        2.3169882929471785e-05,
+        4.6622656118632155e-08,
+        4.789727803381544e-08,
+        0.00027647828616911063,
+        5.028101082539309e-08,
+        2.456301681875096e-06,
+        6.5336578792612106e-06,
+        0.00016782630812732104,
+        5.988701137276007e-09,
+        0.00010179315017654694,
+        1.2889574677277491e-08,
+        1.9956751125559865e-07,
+        5.2450199616980463e-08
+      ]
+    },
+    {
+      "qid": "train_video9125_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.07818569242954254,
+      "hyps": [],
+      "deep_scores": [
+        0.989013057762381,
+        0.014063641160583314,
+        0.7310587158345679,
+        0.9399133503992516,
+        0.18242554084280813,
+        0.9968273167258915,
+        0.022977379344963317,
+        0.5000000756725013,
+        3.535627286515897e-05,
+        0.9626731192527826,
+        0.9770226328903248,
+        0.0066928522284878745,
+        0.9706877732737261,
+        0.9914225151056079,
+        0.18242558965674358,
+        0.9959298624008333
+      ]
+    },
+    {
+      "qid": "train_video6080_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9290032982826233,
+      "hyps": [
+        "one person is busy preparing food in tray",
+        "one person is busy preparing food in kitchen"
+      ],
+      "deep_scores": [
+        0.9999812525173906,
+        0.01667896222288682,
+        0.012070315662054383,
+        2.612145268896207e-07,
+        5.3412400140675825e-06,
+        1.4257429820037153e-07,
+        0.6291863908185593,
+        0.0016290560964878145,
+        7.035564773137322e-08,
+        0.03900662207823616,
+        9.387741016983815e-08,
+        8.202691586024229e-08,
+        1.1198644479890412e-07,
+        4.107303042698861e-07,
+        0.9995596636746267,
+        7.417458523977615e-07
+      ]
+    },
+    {
+      "qid": "train_video1779_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.07830452919006348,
+      "hyps": [
+        "'it is footage of a village battle video game'"
+      ],
+      "deep_scores": [
+        0.9999216705189822,
+        0.9994867103056824,
+        0.00015973303056431267,
+        0.9797361837680959,
+        0.5283391084000886,
+        8.701940428729398e-05,
+        5.22852388173256e-06,
+        0.0013949135557043278,
+        0.4100230845640608,
+        0.0002750415487519611,
+        0.0003351708005674548,
+        2.2084138141267374e-05,
+        0.008311343991960023,
+        0.9970672059206049,
+        2.686633745285346e-05,
+        1.2495376706931236e-06
+      ]
+    },
+    {
+      "qid": "train_video2971_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9781306982040405,
+      "hyps": [
+        "child soldiers used as rebels stand with swords in the castle walls",
+        "reinforced metal rebels stand with child soldiers as they stand in the castle walls"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1737_0",
+      "rank": 6,
+      "upgrade": false,
+      "confidence": 0.052934423089027405,
+      "hyps": [
+        "a plane review video clip",
+        "a boat review video clip",
+        "a truck review video clip"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video414_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.5769975781440735,
+      "hyps": [
+        "a white man offers to suck another white man's dick"
+      ],
+      "deep_scores": [
+        3.8608177417287046e-05,
+        6.596174377599988e-06,
+        1.290410981232149e-06,
+        1.3585583649117538e-08,
+        1.0007795427816862e-08,
+        9.296992296622887e-07,
+        7.443071397307656e-08,
+        2.1709288189811384e-07,
+        3.851777234787933e-07,
+        1.436078192928098e-07,
+        7.049426606378429e-08,
+        7.23884863430595e-08,
+        7.453502759988049e-08,
+        3.272707796826634e-06,
+        1.0038458442846873e-07,
+        2.6896329335584085e-08
+      ]
+    },
+    {
+      "qid": "train_video1995_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.031673625111579895,
+      "hyps": [],
+      "deep_scores": [
+        0.005220127722153142,
+        0.0009110514909893606,
+        4.785095284659384e-06,
+        0.04742588020333768,
+        0.022977386953333852,
+        2.144495978947277e-05,
+        0.7772998813232582,
+        0.017986216722286126,
+        3.535625900480198e-05,
+        2.902312184010516e-06,
+        0.07585824000171804,
+        0.6791788815581619,
+        0.0005527785960851144,
+        0.14804721886632036,
+        0.00026119036571688626,
+        4.5397866421880726e-05
+      ]
+    },
+    {
+      "qid": "train_video562_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.12720465660095215,
+      "hyps": [
+        "a second person shooter is shown",
+        "a first person shooter is not shown"
+      ],
+      "deep_scores": [
+        0.9999889829766948,
+        0.9999983983427967,
+        0.9997801054091388,
+        0.9999931504506894,
+        0.0022918893292792745,
+        0.0006194173580924235,
+        1.8129449094765202e-06,
+        0.21888731438331802,
+        8.040684578555652e-06,
+        0.9999812024130041,
+        0.6975775886394598,
+        0.28812534748606733,
+        0.009314135541294254,
+        0.00040539681700896675,
+        9.681744625769352e-06,
+        1.4438423698586676e-05
+      ]
+    },
+    {
+      "qid": "train_video6660_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.46125680208206177,
+      "hyps": [
+        "a new black and white movie plays",
+        "a old color movie plays"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4882_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.3031657040119171,
+      "hyps": [],
+      "deep_scores": [
+        8.315280123704564e-07,
+        6.475946244026313e-07,
+        1.6373772824752118e-07,
+        1.5229980145897506e-08,
+        6.475947042263194e-07,
+        1.4449805788488587e-07,
+        0.004070138656088738,
+        3.0590235306621237e-07,
+        8.764248841128353e-08,
+        8.764248719553379e-08,
+        5.315785962344109e-08,
+        7.194133242472535e-09,
+        1.4449803735987728e-07,
+        3.22418676824155e-08,
+        1.3007124306490498e-05,
+        1.4449804202097767e-07
+      ]
+    },
+    {
+      "qid": "train_video8154_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.6499290466308594,
+      "hyps": [
+        "man with short hair has black jacket and inner is blue shirt",
+        "woman with short hair has black jacket and inner is blue shirt"
+      ],
+      "deep_scores": [
+        0.00013171695354583906,
+        0.32317458943846017,
+        0.9999995700246349,
+        9.238483572066868e-05,
+        0.0003729682638702186,
+        6.926979022940413e-06,
+        0.4368435962036184,
+        4.6812795748129e-06,
+        0.0002744281106263821,
+        8.143706027901842e-06,
+        1.869505951665456e-06,
+        0.0006024059072690268,
+        0.0007746915921954623,
+        5.028095387471537e-08,
+        0.9085012158078873,
+        0.9992281454671272
+      ]
+    },
+    {
+      "qid": "train_video1079_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.6966683268547058,
+      "hyps": [
+        "the three men sang on stage",
+        "the two men sang on stage",
+        "the five men sang on stage"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video121_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9719334840774536,
+      "hyps": [
+        "wild cows fight with a lion that is attacking a smaller lion in the wilderness",
+        "sea cows fight with a shark that is attacking a smaller sea cow in the sea",
+        "wild cats fight with a wild boar that is attacking a cat that is smaller in size in the woods"
+      ],
+      "deep_scores": [
+        1.1008065566020441e-05,
+        0.8517508162923297,
+        1.134690888490145e-07,
+        4.299897627398751e-07,
+        0.12999765754315354,
+        4.7301017570693534e-08,
+        3.874671216689277e-08,
+        3.3241883965329545e-06,
+        9.420879176251498e-10,
+        6.3984640653811186e-09,
+        1.3878274507430224e-08,
+        2.5306394564372294e-08,
+        3.212308527279261e-09,
+        3.913387614341966e-08,
+        0.05653164143316558,
+        4.574662132873451e-08
+      ]
+    },
+    {
+      "qid": "train_video129_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9737771153450012,
+      "hyps": [
+        "a man speaks with another man while they stand in a car on the road",
+        "a man speaks with another animal while they stand in a car on the road"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6076_0",
+      "rank": 82,
+      "upgrade": true,
+      "confidence": 0.18824365735054016,
+      "hyps": [],
+      "deep_scores": [
+        0.9706877705125465,
+        0.8175744968492124,
+        0.9706877689042188,
+        0.3775407108644825,
+        0.9241418270704241,
+        0.06008665889898104,
+        0.008577492504785721,
+        0.001501182591092357,
+        0.0474258926768848,
+        2.7535695386907866e-05,
+        0.0007096704801689641,
+        0.00020342712764842322,
+        5.8291284853613694e-05,
+        0.5000000721727346,
+        0.6224593745859506,
+        0.8519528161518667
+      ]
+    },
+    {
+      "qid": "train_video6373_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9981697201728821,
+      "hyps": [
+        "a young girl talks while standing on a mattress in the back yard",
+        "a young boy talks while standing on a mattress in the back yard"
+      ],
+      "deep_scores": [
+        0.895932993321757,
+        3.314506519076011e-06,
+        3.225037079004563e-06,
+        4.6682980863856354e-08,
+        6.208864075140496e-08,
+        4.2269212437071225e-08,
+        4.520772074019925e-08,
+        2.0722746122153383e-07,
+        3.683807241557293e-08,
+        8.480053555538047e-08,
+        8.480400590585331e-08,
+        1.2673327318251086e-07,
+        1.200268993622963e-07,
+        1.4812739262878675e-06,
+        1.1091891140453976e-07,
+        6.877410276630357e-09
+      ]
+    },
+    {
+      "qid": "train_video2638_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.08715206384658813,
+      "hyps": [
+        "there seems to be an happy argument here",
+        "there seems to be an gentle argument here",
+        "there seems to be an mild argument here"
+      ],
+      "deep_scores": [
+        1.130002271930489e-05,
+        1.4443433778995708e-05,
+        0.0002901079882761248,
+        0.00020777516837338007,
+        2.8630099037582567e-07,
+        0.0006700084574682619,
+        0.022620723473537375,
+        0.0023073507955568484,
+        0.908078250562512,
+        0.014911570140538864,
+        0.0030386775304320902,
+        0.4860757340751407,
+        7.915858524410986e-05,
+        0.004193353448269504,
+        0.9949384171736644,
+        0.0032747749235918916
+      ]
+    },
+    {
+      "qid": "train_video538_0",
+      "rank": 16,
+      "upgrade": true,
+      "confidence": 0.03945373743772507,
+      "hyps": [
+        "someone eating a game",
+        "someone eating a"
+      ],
+      "deep_scores": [
+        0.9990131928061092,
+        0.9997548927871762,
+        0.9999759712550385,
+        0.9750482234834228,
+        0.6274119592614784,
+        0.9565588915984191,
+        0.8069305230245134,
+        0.999029373528469,
+        0.7810700550026959,
+        0.9400380649048711,
+        0.9996390597372917,
+        0.8645566344953874,
+        0.9991462474157493,
+        0.8882926817871669,
+        0.7808702373126646,
+        0.9988155999642268
+      ]
+    },
+    {
+      "qid": "train_video5186_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9244020581245422,
+      "hyps": [
+        "people climb into a small pool filled with sand",
+        "people crawl into a small pool filled with sand",
+        "people climb into a large pool filled with sand"
+      ],
+      "deep_scores": [
+        0.3069005210786976,
+        5.103667868693077e-06,
+        0.01465670746309452,
+        8.877868770783014e-07,
+        7.878283037038207e-07,
+        9.446865076354888e-08,
+        0.0016154868235117548,
+        2.7746727512569318e-08,
+        2.5497506443681734e-07,
+        7.505036925149306e-08,
+        1.164290189177701e-06,
+        1.2815566064938715e-08,
+        1.8840180508041059e-06,
+        0.6759756602206695,
+        3.503747912655858e-08,
+        3.53562409842199e-05
+      ]
+    },
+    {
+      "qid": "train_video2663_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.5817521810531616,
+      "hyps": [
+        "a man is talking about rolling"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4141_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.15117673575878143,
+      "hyps": [
+        "a couple runs down the track"
+      ],
+      "deep_scores": [
+        8.546123364321433e-06,
+        6.783555322270348e-08,
+        1.0180645404393233e-06,
+        0.00957786058415815,
+        0.00029015710241858114,
+        0.0006312242909545527,
+        2.1251318060301425e-08,
+        1.21103243113122e-08,
+        4.975187020455867e-08,
+        2.8074547535168336e-08,
+        1.4569737989457067e-07,
+        2.5608591356641034e-09,
+        9.115725963204757e-09,
+        5.3157879505863154e-08,
+        6.980777130615477e-09,
+        2.787526604675029e-07
+      ]
+    },
+    {
+      "qid": "train_video5748_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8244574666023254,
+      "hyps": [
+        "dwarfs are dancing in a movie",
+        "animals are jumping in a movie",
+        "cats are running in a movie"
+      ],
+      "deep_scores": [
+        0.04770258281140104,
+        5.2395393241408556e-08,
+        0.00016770890864557,
+        0.0020480330572909137,
+        4.300878515468006e-09,
+        2.413243212487518e-06,
+        1.8943686474863235e-07,
+        1.959704891336965e-09,
+        2.1709117228022233e-07,
+        3.1876072029092952e-06,
+        6.48750831429011e-07,
+        6.085296817648338e-07,
+        2.2780714769547253e-05,
+        1.569847478593839e-08,
+        1.2778884207422157e-08,
+        6.1057574717527205e-06
+      ]
+    },
+    {
+      "qid": "train_video7103_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9526864290237427,
+      "hyps": [
+        "mino acid strands are spinning on screen"
+      ],
+      "deep_scores": [
+        0.9996141337032423,
+        0.005708747523780099,
+        4.04975262664636e-06,
+        0.9563160911857294,
+        4.2999087305454987e-07,
+        1.0329468360383996e-08,
+        2.2881431347445123e-08,
+        2.4485208584863337e-06,
+        2.8162304670029044e-06,
+        1.133759052327566e-06,
+        2.0046913364968457e-07,
+        5.729816442582751e-08,
+        0.030143392638859335,
+        8.87786256859113e-07,
+        4.514450815303064e-08,
+        1.5575256524926447e-07
+      ]
+    },
+    {
+      "qid": "train_video3389_0",
+      "rank": 15,
+      "upgrade": true,
+      "confidence": 0.02157379686832428,
+      "hyps": [
+        "a man is playing a violent video game is easy to succeed"
+      ],
+      "deep_scores": [
+        0.9707136344001661,
+        0.9511514754465279,
+        0.053754990350779075,
+        0.9986770327023571,
+        0.9990786006060858,
+        0.9896211215842836,
+        0.9998963911336519,
+        0.8105294683769646,
+        0.9882915077303731,
+        0.904505725975356,
+        0.9974791959279413,
+        0.9354082685418806,
+        0.9313536251906103,
+        0.9979234432763948,
+        0.9927514108083824,
+        0.9999668036079801
+      ]
+    },
+    {
+      "qid": "train_video9169_0",
+      "rank": 40,
+      "upgrade": true,
+      "confidence": 0.02504374086856842,
+      "hyps": [
+        "people playing poker",
+        "people playing a card game"
+      ],
+      "deep_scores": [
+        1.8758737482667378e-06,
+        1.3831600869267494e-05,
+        0.002072479156545161,
+        0.0015928439252696949,
+        0.309926464909073,
+        0.40905707394267316,
+        0.30853114881481686,
+        0.00010186083479663428,
+        3.0831648950377796e-06,
+        0.00012979808497901567,
+        0.4285808154571259,
+        0.00010199878534626475,
+        0.00207207554827991,
+        8.364882012081737e-06,
+        0.00027856543560307215,
+        2.9341993799720965e-05
+      ]
+    },
+    {
+      "qid": "train_video2700_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9810845851898193,
+      "hyps": [
+        "a girl talking on the news about medals",
+        "a girl talking on the news about trophies",
+        "a boy talking on the news about bombs being dropped on home town"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1001_0",
+      "rank": 25,
+      "upgrade": true,
+      "confidence": 0.3034072518348694,
+      "hyps": [
+        "cat dog are dancing"
+      ],
+      "deep_scores": [
+        0.9999333899684213,
+        0.999992393271752,
+        0.05976853494181671,
+        0.5176112145404341,
+        0.49998989148555933,
+        0.00010299376117582259,
+        0.41426121594637993,
+        0.16075501827197483,
+        0.13540498312611424,
+        0.39404207575969047,
+        2.959942078420669e-07,
+        0.4886687559701854,
+        0.9998210444248088,
+        6.19083768520062e-07,
+        0.00011243497729758275,
+        0.0002274250117249452
+      ]
+    },
+    {
+      "qid": "train_video8627_0",
+      "rank": 34,
+      "upgrade": true,
+      "confidence": 0.41815510392189026,
+      "hyps": [
+        "random still images flash on the screen with random relation",
+        "stills random images flash on the screen with relation flash random"
+      ],
+      "deep_scores": [
+        0.001941095421128956,
+        0.0004581185006059605,
+        6.269286571253007e-05,
+        0.02022863692849197,
+        0.0409930920722771,
+        0.07405181997326868,
+        0.002624172749678543,
+        0.0075664801261249096,
+        0.00047306642980185954,
+        0.0034450789416229123,
+        0.0020619508523017777,
+        0.03934579972144925,
+        0.00035595206489140256,
+        0.0015766506299978282,
+        0.0588222002257095,
+        0.1646133935336093
+      ]
+    },
+    {
+      "qid": "train_video5906_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.29170018434524536,
+      "hyps": [
+        "a video game character teleporting to a brightly colored location without its pet",
+        "a video game character teleporting to a brightly colored location without pet in video game characters"
+      ],
+      "deep_scores": [
+        0.4965163589572962,
+        0.4252445920634799,
+        0.00021621619953795067,
+        0.0015433679290286436,
+        3.792972709632018e-05,
+        0.0002765056528866969,
+        0.0002734213770142903,
+        0.40874547987869103,
+        7.529795389687011e-05,
+        0.0005851658526615873,
+        6.699388339419204e-06,
+        0.009787090019604388,
+        0.0025389331226491913,
+        2.1858340120823937e-05,
+        0.1433949614078803,
+        0.3961985541479602
+      ]
+    },
+    {
+      "qid": "train_video5379_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9928069114685059,
+      "hyps": [
+        "a monkey runs around a race track",
+        "a cat runs around a race track",
+        "a dog runs around a race track"
+      ],
+      "deep_scores": [
+        0.9999501700264954,
+        1.6717062203152693e-05,
+        3.1591358028725724e-07,
+        2.8770939031537176e-10,
+        3.017599319011698e-08,
+        3.0313512921341996e-09,
+        5.399297878488368e-09,
+        1.3778030105717328e-07,
+        3.2739396898018866e-07,
+        1.5394470626856298e-08,
+        9.260240913689592e-10,
+        8.408100790727015e-09,
+        1.2099332392597938e-05,
+        4.5906389886686515e-07,
+        4.342198928265573e-09,
+        4.727856647608704e-08
+      ]
+    },
+    {
+      "qid": "train_video3515_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.3421722948551178,
+      "hyps": [
+        "joined into two parts contains four different types of parts/parts combinations blue beads red beads",
+        "joined into two parts contains four different types of parts/parts combinations blue red yellow beads",
+        "merged into one part contains four types of parts/parts combinations blue red yellow red beads"
+      ],
+      "deep_scores": [
+        0.42610070151845947,
+        0.32987411118016824,
+        0.00019009866382252845,
+        2.476566225038757e-05,
+        0.0026148124161893454,
+        6.545661536139065e-07,
+        2.1153674804174927e-06,
+        0.0004376686286928728,
+        0.00025795851042586225,
+        7.988468871379522e-05,
+        1.364248041923017e-06,
+        2.4197982696723864e-08,
+        0.00011933787963366472,
+        1.3915949381195268e-05,
+        4.231766809356916e-07,
+        5.2381758333561596e-06
+      ]
+    },
+    {
+      "qid": "train_video5093_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.724138081073761,
+      "hyps": [
+        "a video is shown of people pulling a person down a road",
+        "a video is shown of people pulling a person down a track",
+        "a video is shown of people pushing a person down a track"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5680_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.3068976402282715,
+      "hyps": [
+        "a man and a woman are talking in a bathroom",
+        "a man are talking and a man are talking in a bathroom",
+        "a man and a man are talking in a bedroom"
+      ],
+      "deep_scores": [
+        0.9714458752100983,
+        0.9998683168484703,
+        0.0004558912771614187,
+        0.05963556273604277,
+        0.00010677152347747256,
+        0.0004555342345874833,
+        0.28114394358138106,
+        0.09121229810552539,
+        6.611040898629915e-05,
+        0.0009703907078448545,
+        1.6546064945220403e-09,
+        7.492336445166478e-07,
+        0.9061467743015498,
+        0.4742436251248052,
+        6.387872294689311e-07,
+        9.800319393900714e-08
+      ]
+    },
+    {
+      "qid": "train_video4639_0",
+      "rank": 7,
+      "upgrade": true,
+      "confidence": 0.32255038619041443,
+      "hyps": [
+        "there is a slim woman talking from her bed",
+        "there is a slim man talking from his bed"
+      ],
+      "deep_scores": [
+        1.2251813153822517e-05,
+        1.3266879313969585e-06,
+        6.677873886926932e-07,
+        2.4900728375121353e-06,
+        2.54091702605674e-07,
+        1.4626409002521049e-06,
+        1.0826510512143097e-05,
+        6.840826993600051e-07,
+        1.7796936439798775e-05,
+        9.512617425793065e-06,
+        9.104875040785172e-09,
+        2.5861960746900666e-06,
+        9.164183656739955e-10,
+        9.294388200266859e-07,
+        3.325459965693121e-08,
+        7.696722359332774e-08
+      ]
+    },
+    {
+      "qid": "train_video751_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8603889346122742,
+      "hyps": [
+        "elephant running in field",
+        "dog running in field",
+        "giraffe walking in field"
+      ],
+      "deep_scores": [
+        3.76314140348059e-05,
+        4.3905814136975144e-08,
+        0.06716472596158875,
+        1.712177970131391e-07,
+        1.3878283434635053e-08,
+        1.2650770472369039e-08,
+        0.9999908931388712,
+        4.397596142566774e-09,
+        4.673882091668041e-09,
+        2.1984872491118476e-07,
+        1.1346921318829212e-07,
+        2.491083567978192e-09,
+        1.3034766495860835e-06,
+        4.222142810328879e-09,
+        5.099771214198091e-09,
+        2.566704577161179e-07
+      ]
+    },
+    {
+      "qid": "train_video3081_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.04125721752643585,
+      "hyps": [
+        "on the fashion show ramb the beautiful girls running on regular dress they are very appealing",
+        "on the fashion show ramb the beautiful girls running on regular dress they are very athletic",
+        "on the fashion show ramb the beautiful boys running on regular pants they are very sexually appealing"
+      ],
+      "deep_scores": [
+        0.38017982491305713,
+        0.18876365307992354,
+        0.3991071900860435,
+        0.28657064808996435,
+        0.002035386271705518,
+        0.009003557677735533,
+        0.0020385186096822045,
+        0.002610130646437468,
+        0.0020352196732425676,
+        0.0005847788994345017,
+        3.014295019041955e-05,
+        0.05960080618424048,
+        0.03800689104853152,
+        2.2707538889830672e-05,
+        0.00021527561076634946,
+        0.40662039617134504
+      ]
+    },
+    {
+      "qid": "train_video2552_0",
+      "rank": 10,
+      "upgrade": true,
+      "confidence": 0.10265927016735077,
+      "hyps": [
+        "a man is jumping into a hoop",
+        "a man is rolling into a hoop"
+      ],
+      "deep_scores": [
+        0.9989573254131814,
+        0.9999972203909969,
+        0.3710219689320599,
+        7.351342511002296e-07,
+        0.29574300775585133,
+        0.835300321010914,
+        1.2651404378783624e-06,
+        0.999996708276216,
+        0.9614856912755338,
+        1.3034784163973285e-06,
+        0.99995418187534,
+        0.6198142776347277,
+        0.9999998481130163,
+        0.9999993413217418,
+        3.4878516557527075e-06,
+        0.3912596956211258
+      ]
+    },
+    {
+      "qid": "train_video6363_0",
+      "rank": 31,
+      "upgrade": true,
+      "confidence": 0.19384413957595825,
+      "hyps": [
+        "a person running together with a horse",
+        "a person running together with a dog",
+        "a person running together with a car"
+      ],
+      "deep_scores": [
+        0.007034024151828693,
+        0.7891796492522387,
+        3.0726074747954595e-05,
+        1.7736908865933373e-07,
+        9.48077399430339e-06,
+        0.9999891125254712,
+        1.1387621086118392e-06,
+        0.004291099801055569,
+        0.16375361037627162,
+        0.00014130933327343437,
+        0.9926869220063826,
+        0.34120486330398625,
+        1.1106916190208544e-05,
+        0.9999517641297555,
+        0.0001759228071740673,
+        3.262656249550347e-07
+      ]
+    },
+    {
+      "qid": "train_video5061_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9906921982765198,
+      "hyps": [
+        "b men are shaking"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video9147_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8869398236274719,
+      "hyps": [
+        "the two people  are hanging  are hanging very slow and they are talking some matter in serious",
+        "the two people  are hanging  are hanging very slow and they are talking some matters in serious",
+        "the two people  are hanging  are hanging very slow and they are talking some matters in light"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7072_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.410862535238266,
+      "hyps": [
+        "a young woman talks into a webcam",
+        "a young woman talks into a microphone",
+        "a young man talks into a webcam"
+      ],
+      "deep_scores": [
+        0.9999971510077034,
+        0.9999999304217966,
+        0.06107523738284857,
+        1.4611090117422306e-09,
+        0.9607104683257472,
+        7.090953568817414e-09,
+        0.3337422644364857,
+        0.00011540347003047741,
+        0.0016114830014808206,
+        4.107103744220691e-09,
+        5.477887512247454e-06,
+        0.0012255178918995791,
+        0.000390594494987353,
+        0.0015881472065299334,
+        0.03553498230403345,
+        0.8098388695483446
+      ]
+    },
+    {
+      "qid": "train_video6078_0",
+      "rank": 265,
+      "upgrade": true,
+      "confidence": 0.037167325615882874,
+      "hyps": [
+        "a man talking about a talking animal",
+        "a woman talking about a talking animal",
+        "a man talking about x animals"
+      ],
+      "deep_scores": [
+        4.925632125880416e-06,
+        4.037465817402519e-05,
+        8.779732667711973e-08,
+        2.0232132650681194e-07,
+        0.0016090384022397525,
+        0.003846373453086429,
+        1.3630211145728416e-07,
+        9.287294562352295e-07,
+        0.0006864671814479545,
+        3.276610269653256e-07,
+        9.164249898369955e-10,
+        3.2489833868331176e-07,
+        2.553413623825325e-07,
+        9.992814934451495e-07,
+        1.3722773893199716e-08,
+        3.535158505255989e-08
+      ]
+    },
+    {
+      "qid": "train_video346_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.8466079831123352,
+      "hyps": [
+        "a man woman are walking near a tree",
+        "a man woman are sitting near a tree",
+        "a man man are walking near a tree"
+      ],
+      "deep_scores": [
+        0.8109672252268119,
+        5.497384341498851e-06,
+        0.3656429765684393,
+        0.003886427399800843,
+        8.458361616948968e-06,
+        0.47633313078231965,
+        2.122746605712853e-06,
+        2.190961933062232e-06,
+        2.178185296655817e-06,
+        0.005498761178571005,
+        0.01154863968451588,
+        9.569020302988092e-06,
+        0.0015916655696330028,
+        5.568300615434861e-08,
+        8.963492877981536e-09,
+        6.217955192046792e-07
+      ]
+    },
+    {
+      "qid": "train_video3766_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.909863293170929,
+      "hyps": [
+        "an arab a advertisement buying b"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3421_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.20531496405601501,
+      "hyps": [
+        "a cartoon character bouncing at the top of a trampoline",
+        "a cartoon character bouncing at the bottom of a trampoline",
+        "a cartoon character rolling"
+      ],
+      "deep_scores": [
+        0.047949420861694014,
+        0.7002391626513347,
+        3.37149049712707e-08,
+        7.059528946595916e-05,
+        0.36578886435030267,
+        9.575587033729846e-06,
+        0.07429706690087384,
+        6.878991185264621e-08,
+        5.427450876716764e-08,
+        0.0001682782049076522,
+        1.8707875915257075e-07,
+        5.359894313111493e-08,
+        2.3509516974126368e-07,
+        1.8707814085844019e-07,
+        0.4446320824098515,
+        1.522996969665697e-08
+      ]
+    },
+    {
+      "qid": "train_video7644_0",
+      "rank": 28,
+      "upgrade": true,
+      "confidence": 0.1343679428100586,
+      "hyps": [],
+      "deep_scores": [
+        1.7603434281062682e-06,
+        2.382369813291607e-07,
+        0.00015843631711242914,
+        3.927863853763113e-07,
+        3.059023716059372e-07,
+        0.00247262383195609,
+        1.4738993696189916e-05,
+        0.0001233946626179002,
+        4.5397871016268123e-05,
+        2.7535693750851267e-05,
+        1.9555682225103206e-08,
+        3.726640014449269e-06,
+        7.734422703379396e-08,
+        1.44498065286619e-07,
+        1.955568190550578e-08,
+        1.3007129062840985e-05
+      ]
+    },
+    {
+      "qid": "train_video3318_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9128850102424622,
+      "hyps": [
+        "2 models with short black hair walk down a wide runway wearting long black trousers",
+        "1 model with short black hair walk down a wide runway wearting long black trousers",
+        "1 model with short black hair walk down a narrow runway wearting long black trousers"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1377_0",
+      "rank": 2,
+      "upgrade": false,
+      "confidence": 0.9786602854728699,
+      "hyps": [
+        "woman running paper at desk",
+        "woman running paper at chair",
+        "animal running paper at desk"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6676_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.048718392848968506,
+      "hyps": [
+        "story about a cat who ran away",
+        "story about a dog who ran away",
+        "story about a mouse who ran away"
+      ],
+      "deep_scores": [
+        1.717372265581084e-08,
+        1.4648005333827582e-05,
+        4.716390052697055e-06,
+        3.730239983362449e-08,
+        1.886766572691179e-06,
+        4.9502319574175785e-05,
+        1.8943716255784588e-07,
+        3.653481798783839e-08,
+        5.828482816894491e-08,
+        1.0945637003757939e-08,
+        1.1323447741995016e-06,
+        8.380309481522049e-07,
+        4.080560555461424e-08,
+        1.0549291234785374e-08,
+        8.202690643908548e-08,
+        2.729710990506186e-09
+      ]
+    },
+    {
+      "qid": "train_video1421_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9813638925552368,
+      "hyps": [],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3800_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.527538001537323,
+      "hyps": [
+        "a man describes a pan of a hotel room while the camera describes a pan of a hotel room",
+        "a man describes a hotel room while the camera pans while a pan describes a hotel room"
+      ],
+      "deep_scores": [
+        0.4495919843006042,
+        0.0740330046617107,
+        0.008993102871780347,
+        0.25001596239503865,
+        0.00010192948691671765,
+        0.00016770142136519203,
+        1.978809025897958e-05,
+        8.818677093820868e-07,
+        3.0920567542969657e-07,
+        0.007032520804312824,
+        1.6650505941268132e-06,
+        1.7121846081904078e-07,
+        0.03004175891148371,
+        2.1154830879976236e-06,
+        1.9355619642834344e-06,
+        5.095099895881771e-06
+      ]
+    },
+    {
+      "qid": "train_video9292_0",
+      "rank": 10,
+      "upgrade": true,
+      "confidence": 0.15197409689426422,
+      "hyps": [
+        "a man is discussing the features of a computer in a phone game",
+        "a man is discussing the features of a car in a phone game"
+      ],
+      "deep_scores": [
+        0.5008626184404521,
+        0.059618693561243274,
+        0.0033468404590606318,
+        0.07402460375817256,
+        0.16042724713661569,
+        0.02371531263620368,
+        0.005493665263068485,
+        0.030044391518486216,
+        0.6887489883358859,
+        0.0012381734578724053,
+        0.3664756386613922,
+        0.014658489528238314,
+        0.005555113228775531,
+        0.03793738062749823,
+        0.018668491846482442,
+        0.5032387246018912
+      ]
+    },
+    {
+      "qid": "train_video8001_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.10231050848960876,
+      "hyps": [
+        "a video game character is in an environment surrounded by not spongebob squarepants"
+      ],
+      "deep_scores": [
+        0.7711679627194812,
+        0.9799821202605399,
+        1.980653060766018e-05,
+        0.0005112937841275456,
+        0.0001082282964653085,
+        0.8849351376355495,
+        3.24563269713167e-05,
+        7.381867518896263e-06,
+        4.1189721191933736e-05,
+        2.1363579913930938e-05,
+        0.2202243729933528,
+        5.684202743456066e-06,
+        1.545543955096219e-05,
+        0.003900472847150219,
+        0.31807720841308934,
+        4.923811531129441e-06
+      ]
+    },
+    {
+      "qid": "train_video628_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7412458062171936,
+      "hyps": [
+        "a boy is sitting in front of two girls they are touching",
+        "a boy is sitting in front of two girls they touch each other",
+        "a boy is sitting in front of two girls they are touching each other"
+      ],
+      "deep_scores": [
+        0.0005560384026184231,
+        0.774315571518922,
+        0.0029984146503448505,
+        1.0874329118680883e-09,
+        3.341784673074148e-07,
+        1.9708648333886724e-08,
+        7.074789795539647e-05,
+        4.0512368684453324e-07,
+        6.911019174872639e-10,
+        3.495055347085197e-07,
+        2.0365329260310363e-06,
+        0.0012391516257232629,
+        1.219723739060663e-06,
+        1.1118868107571346e-09,
+        2.048454474339462e-09,
+        4.300879277947735e-09
+      ]
+    },
+    {
+      "qid": "train_video4153_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.16175112128257751,
+      "hyps": [
+        "a man going into a ball",
+        "a man going into a hole",
+        "a man going into a car"
+      ],
+      "deep_scores": [
+        7.384317453877936e-06,
+        0.9075435156414557,
+        0.9966090947809472,
+        0.009156034988979263,
+        2.4343193741831342e-05,
+        0.47255497496714777,
+        2.0750147569489197e-05,
+        4.9181206311574164e-05,
+        0.005525021718763045,
+        0.0033465456705244557,
+        0.026405113975529082,
+        0.09242777482497337,
+        2.481029432420579e-05,
+        0.34121861293904326,
+        0.473300255769738,
+        0.01466166414399832
+      ]
+    },
+    {
+      "qid": "train_video6486_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.922641396522522,
+      "hyps": [
+        "a cartoon boy and boy fight each other",
+        "a cartoon boy and boy hit each other",
+        "a cartoon boy and boys run together"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4683_0",
+      "rank": 6,
+      "upgrade": false,
+      "confidence": 0.5347364544868469,
+      "hyps": [
+        "sports players are blocking each other",
+        "cars are racing closely together",
+        "animals are jumping over bars"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6643_0",
+      "rank": 9,
+      "upgrade": true,
+      "confidence": 0.025749921798706055,
+      "hyps": [
+        "a guy is jumping in front of an audience",
+        "a girl is jumping in front of an audience",
+        "a guy is running in front of an audience"
+      ],
+      "deep_scores": [
+        0.9999684395733296,
+        0.9999992721091822,
+        0.9999991645233376,
+        0.22669706160263228,
+        0.9999860409179403,
+        0.9927522276999949,
+        0.43882789013303836,
+        0.28130234033143436,
+        0.9999954984476969,
+        0.9999989690458699,
+        0.2865473768160159,
+        0.5034972881112153,
+        0.9999997971715917,
+        0.9999997471354245,
+        0.9999998209600345,
+        0.9999994250404605
+      ]
+    },
+    {
+      "qid": "train_video5851_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.07134139537811279,
+      "hyps": [
+        "a model is boring her managers",
+        "a model is fascinating her agents",
+        "a model is boring her agents"
+      ],
+      "deep_scores": [
+        0.8704687726173372,
+        0.998849717871271,
+        0.10405609376284407,
+        0.8090316744736118,
+        0.9993480591098153,
+        3.342047867121378e-05,
+        0.011317235817017941,
+        0.00021571524278817274,
+        0.005874898651227124,
+        0.9999593077318724,
+        0.9886695143103144,
+        0.9716386661411132,
+        0.2205661553947765,
+        0.9859416920467434,
+        0.15544412523871617,
+        0.7912923844288309
+      ]
+    },
+    {
+      "qid": "train_video4282_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8960191011428833,
+      "hyps": [
+        "a flag hangs off a windsheild and bounces around as the vehicle travels trhough the cliffside"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6344_0",
+      "rank": 7,
+      "upgrade": false,
+      "confidence": 0.3874307870864868,
+      "hyps": [
+        "toyota vehicle check test",
+        "honda vehicle safety test crash"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5561_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.3006778359413147,
+      "hyps": [
+        "a young cat is jumping on a ladder",
+        "a young cat is crawling on a ladder",
+        "a young dog is jumping on a ladder"
+      ],
+      "deep_scores": [
+        0.9999944782429997,
+        2.664356717221551e-05,
+        0.9999852600188008,
+        0.7313336406919154,
+        0.13506284940297972,
+        6.0122036244849574e-05,
+        7.238844981707982e-08,
+        2.8645846691284956e-07,
+        1.2713045268355286e-08,
+        1.130970000725084e-08,
+        3.0347837080803144e-08,
+        1.8497336437691644e-08,
+        4.532067914659375e-08,
+        7.799226738103889e-07,
+        1.295224540051549e-08,
+        5.858778861938465e-09
+      ]
+    },
+    {
+      "qid": "train_video4897_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7566893100738525,
+      "hyps": [
+        "a lady walk on the roome in the room",
+        "a lady walk on the roome in the lonely",
+        "a lady walk on the roome in the"
+      ],
+      "deep_scores": [
+        0.01470302723953363,
+        4.340311176210058e-07,
+        6.135568981711851e-07,
+        8.721532048123272e-08,
+        0.0033463456058278975,
+        1.9069083362869033e-06,
+        1.5465012976474795e-07,
+        1.5008101614790266e-06,
+        4.5746585345468114e-08,
+        1.6907175341754518e-07,
+        3.488337951186898e-06,
+        3.7575613117917206e-06,
+        4.097506324358442e-06,
+        1.929086713399064e-09,
+        4.662263919818827e-08,
+        3.755289399242262e-07
+      ]
+    },
+    {
+      "qid": "train_video4937_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.2760958671569824,
+      "hyps": [
+        "one judges on a tv talent show reviewing a contestant",
+        "three judges on a tv talent show reviewing a contestant",
+        "two judges on a tv talent show reviewing a contestant"
+      ],
+      "deep_scores": [
+        0.9925718967560735,
+        0.4178298505065726,
+        0.0008201192665651746,
+        0.00019731453671218015,
+        0.003588845406877469,
+        0.5082136151036901,
+        0.0030932804773988985,
+        0.08293553749067581,
+        0.21340322982374754,
+        1.091363672684948e-05,
+        2.0146697803201943e-05,
+        0.49463903840701734,
+        0.005508382793998071,
+        7.824738652825414e-05,
+        1.0092616824745775e-06,
+        0.0008993713045244047
+      ]
+    },
+    {
+      "qid": "train_video1231_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.3783668279647827,
+      "hyps": [
+        "various videos of crowds of people",
+        "various videos of crowds of people of",
+        "various videos of crowds of animals of"
+      ],
+      "deep_scores": [
+        2.963737009079762e-06,
+        0.9094378263716203,
+        4.013797614209044e-05,
+        3.822873174689555e-06,
+        1.5246772104439365e-05,
+        0.00035386259280351893,
+        3.216802728020444e-05,
+        6.043358886770813e-05,
+        6.608323443192993e-06,
+        2.9544804167242196e-05,
+        1.015859417257071e-05,
+        0.00054552996839002,
+        0.000617555393105583,
+        4.897221223523445e-06,
+        1.5733041433107653e-05,
+        0.015547956559465887
+      ]
+    },
+    {
+      "qid": "train_video4874_0",
+      "rank": 2,
+      "upgrade": false,
+      "confidence": 0.6232315301895142,
+      "hyps": [
+        "a man is jumping by the wall",
+        "a man is jumping by the wall and climbing",
+        "a man is standing by the wall and climbing"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video694_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.04357396066188812,
+      "hyps": [
+        "a man films the interior of a car",
+        "a man films the interior of a bike",
+        "a man films the exterior of a bike"
+      ],
+      "deep_scores": [
+        0.9999560689757908,
+        0.9999733359117484,
+        0.9383571856807218,
+        0.6491028589838768,
+        1.1767617898659604e-07,
+        0.99428400899501,
+        0.9996199009724811,
+        0.9996076995791283,
+        0.9999785387057742,
+        0.6492018668780958,
+        0.9941218040181259,
+        0.5584952279964954,
+        0.9896215924261395,
+        0.9980125271107341,
+        0.9999518444068836,
+        0.00434765445781441
+      ]
+    },
+    {
+      "qid": "train_video4158_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.02887086570262909,
+      "hyps": [
+        "bizarre goal shots of football matches",
+        "ordinary goal shots of football matches",
+        "superb goal shots of rugby matches"
+      ],
+      "deep_scores": [
+        0.03869437720278733,
+        0.5028850141695568,
+        0.9995774756544791,
+        0.6111204402444113,
+        0.9956983704336607,
+        0.01646280620516217,
+        0.44928807927341635,
+        0.1636991609631519,
+        0.0017844961669591496,
+        0.5826988570230761,
+        0.0397982877567965,
+        0.7128047744377827,
+        0.0016882990200018664,
+        4.0103768332058276e-07,
+        0.15800809324091397,
+        1.5222150192211964e-05
+      ]
+    },
+    {
+      "qid": "train_video6277_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.996245265007019,
+      "hyps": [
+        "single women in suits support a bare chested woman through a door and to a car",
+        "multiple women in dresses support a naked chested woman through a door and to a car",
+        "single girls in dresses support a naked chested girl through a door and to a car"
+      ],
+      "deep_scores": [
+        0.9984105580808658,
+        1.5818485674833356e-07,
+        0.00035492769063979145,
+        1.4570862084290357e-06,
+        7.931067345723345e-05,
+        0.00016770484299291803,
+        1.0889045698096309e-07,
+        6.212789760917292e-08,
+        2.6781669511636707e-08,
+        5.669678324695745e-08,
+        2.3634720093104687e-08,
+        1.2788980071874874e-06,
+        6.899317643272942e-08,
+        6.792335696654212e-08,
+        3.08224198979113e-08,
+        2.3634742743357292e-08
+      ]
+    },
+    {
+      "qid": "train_video1073_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.022569388151168823,
+      "hyps": [
+        "ellen has two guests"
+      ],
+      "deep_scores": [
+        0.7476538222100378,
+        0.36707405969845686,
+        0.9993804632343763,
+        0.3656153959251423,
+        0.17047980462523582,
+        0.50039326093845,
+        0.4428039182543954,
+        0.4094801927158058,
+        0.5737750066196535,
+        0.49173907837436603,
+        0.04729460864338856,
+        0.005668648215576159,
+        0.47151937642867564,
+        0.0031546899741238706,
+        0.573910821531489,
+        0.0007626986609545104
+      ]
+    },
+    {
+      "qid": "train_video2334_0",
+      "rank": 5,
+      "upgrade": false,
+      "confidence": 0.6290371417999268,
+      "hyps": [
+        "a game player talks about coding",
+        "a game player talks about programming",
+        "a game player talks about programming languages"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4320_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.5050551891326904,
+      "hyps": [
+        "two young women speak in a box where there is a bar",
+        "three young women speak in a box where there is a bar",
+        "two young women speak in a box where there is a prize"
+      ],
+      "deep_scores": [
+        0.8500227978196039,
+        0.9999813615430788,
+        0.9692172645367267,
+        0.0090547313121136,
+        3.7507393375801536e-05,
+        0.030048678735637227,
+        0.07831072098166696,
+        6.559711372779569e-06,
+        1.760342854711647e-06,
+        3.562983690785321e-06,
+        0.3842301794781258,
+        0.035087913637636796,
+        2.4036234457465727e-06,
+        0.022976086839320987,
+        0.9241333449297351,
+        0.0007318657568575278
+      ]
+    },
+    {
+      "qid": "train_video1635_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9801602363586426,
+      "hyps": [
+        "kids dancing and touch next a brick wall and a guy running and jumping and a guy climbing and a cat running next to them",
+        "adults dancing and touch next a bamboo wall and a guy running and jumping and a guy climbing and a cat running next to them"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3936_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9813439846038818,
+      "hyps": [
+        "the asian girl looks through her purse slowly",
+        "the asian boy looks through his purse slowly",
+        "the asian girl looks through her purse gently"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5827_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7708207368850708,
+      "hyps": [
+        "a man is adding diced carrots into a skillet and starts stiring with a spatula",
+        "a man is adding diced carrots into a frying pan and starts stiring with a spatula"
+      ],
+      "deep_scores": [
+        0.9999619614622706,
+        0.9993777196087734,
+        0.005956428331566582,
+        0.023806042955007253,
+        0.013281648098388818,
+        6.055982245163748e-06,
+        0.19305841999994336,
+        0.006456782631087669,
+        2.5889379973702406e-06,
+        1.0402922619117033e-08,
+        2.6893559587320483e-05,
+        2.1154924301022375e-06,
+        8.779942671064803e-08,
+        2.2651091812046865e-07,
+        4.595850737382956e-07,
+        2.1020722545831446e-07
+      ]
+    },
+    {
+      "qid": "train_video687_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.1665191799402237,
+      "hyps": [
+        "women at b conference talking"
+      ],
+      "deep_scores": [
+        0.9999999461150528,
+        0.9999998363520199,
+        0.9998007210492266,
+        0.9996793566549393,
+        0.038322618180640027,
+        0.9999979332894285,
+        0.9999986836313977,
+        3.6119500248708916e-05,
+        0.9985683193833133,
+        0.9899251238827644,
+        0.11555992498841398,
+        0.6986094895973058,
+        0.26865407456787344,
+        0.9999239288324002,
+        0.9999984851388702,
+        0.07034903936930528
+      ]
+    },
+    {
+      "qid": "train_video8147_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9815870523452759,
+      "hyps": [
+        "a person is teaching about what a pilot do and explains them by first they receive training follows car type follows simulator etc",
+        "a person is teaching about what a pilot do and explains them by first they receive training follows flight type follows simulator etc",
+        "a person is teaching about what a musician do and explains them by first they receive training follows song type follows repertoire etc"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3163_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9558679461479187,
+      "hyps": [
+        "a bird s eye view of a pan that cheese is being cooked in",
+        "a bird s eye view of a _, pan that cheese is being cooked in"
+      ],
+      "deep_scores": [
+        0.9999969394719159,
+        0.25260978734320905,
+        1.3147348497192809e-05,
+        0.0010111200555698858,
+        4.872541452720203e-05,
+        0.7925334746905927,
+        0.008965131413532364,
+        0.9762318161721799,
+        0.04643085795249002,
+        0.5266940715887698,
+        0.07398780240495131,
+        0.6700057006987395,
+        1.0875293381684408e-05,
+        0.0001726848907316837,
+        0.00044405322117934917,
+        0.0026205100842765193
+      ]
+    },
+    {
+      "qid": "train_video5854_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9814947247505188,
+      "hyps": [
+        "a man puts on a chicken hat",
+        "a man puts on a rabbit hat",
+        "a man puts on a cow hat"
+      ],
+      "deep_scores": [
+        0.9999198224661152,
+        0.030043202425082308,
+        0.2509257301504885,
+        5.873983489728338e-08,
+        2.2159484356820704e-08,
+        0.0026130383152854113,
+        1.6157916285083827e-07,
+        0.007036537937008997,
+        4.977006074350631e-07,
+        0.007035215718889396,
+        1.6569099883449578e-06,
+        1.1329634274104798e-06,
+        8.417604065822309e-09,
+        0.018663394196216935,
+        0.1345344138263437,
+        2.27329943045232e-05
+      ]
+    },
+    {
+      "qid": "train_video1196_0",
+      "rank": 7,
+      "upgrade": true,
+      "confidence": 0.0747530460357666,
+      "hyps": [
+        "sponge bob is fighting his enemies and unable to move on"
+      ],
+      "deep_scores": [
+        0.43012612629685987,
+        0.0005225041090893877,
+        0.5065159748902834,
+        0.016033722365203958,
+        0.005948925906809714,
+        0.5921847602337769,
+        5.103599829360615e-06,
+        0.5603260433955367,
+        1.3881150515930933e-08,
+        0.00010478241827932902,
+        0.00021734301367294965,
+        2.891624455267845e-07,
+        5.9441988778633634e-08,
+        6.869508572734809e-06,
+        1.0624965095387218e-06,
+        0.0004340338199099726
+      ]
+    },
+    {
+      "qid": "train_video1766_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.6822877526283264,
+      "hyps": [
+        "students in a fourth world country attending school",
+        "students in a first world country attending school"
+      ],
+      "deep_scores": [
+        0.970575991239429,
+        0.9187353718291795,
+        1.679701080167736e-05,
+        2.0921852756439782e-07,
+        2.155435236027563e-05,
+        5.003473920227998e-08,
+        9.851330738871843e-07,
+        0.002005512757441698,
+        0.11134544708693746,
+        9.029878898611571e-07,
+        0.0007566365837347168,
+        0.008744397480814337,
+        6.184913325958812e-05,
+        0.00012782497950136192,
+        2.1773853514231422e-05,
+        0.00035517800090274803
+      ]
+    },
+    {
+      "qid": "train_video2467_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.035391658544540405,
+      "hyps": [
+        "a lady athlete teach about someone athlete",
+        "a lady teach chef about someone athlete"
+      ],
+      "deep_scores": [
+        0.9999922190494841,
+        0.9997159345821591,
+        0.9997722548431622,
+        0.9998288866626938,
+        0.996548677115686,
+        0.004299445756945673,
+        0.04890220254775767,
+        0.5594990639927362,
+        0.9966291006009815,
+        0.9999700116276671,
+        0.4776375579790755,
+        2.98307772511785e-05,
+        0.5146183379006057,
+        0.8111798752568338,
+        0.4260122876681519,
+        0.004293200957477542
+      ]
+    },
+    {
+      "qid": "train_video9645_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.25991183519363403,
+      "hyps": [
+        "a rugby player running a tight line around a rugby player",
+        "a football player hitting each other headfirst"
+      ],
+      "deep_scores": [
+        0.9760665825495879,
+        0.9996529933252756,
+        0.9990130932126116,
+        0.8628239197777509,
+        6.526812146299091e-06,
+        1.3886799982086208e-05,
+        0.45924317111250945,
+        0.0595165993277316,
+        0.0012372138266649652,
+        0.0015865284558583797,
+        1.8743980221831955e-06,
+        0.07394523203796426,
+        0.3396294096548126,
+        1.8934290049104684e-06,
+        1.384964316199445e-05,
+        0.023622307985659695
+      ]
+    },
+    {
+      "qid": "train_video8593_0",
+      "rank": 8,
+      "upgrade": true,
+      "confidence": 0.022685423493385315,
+      "hyps": [
+        "a man is jumping and running",
+        "a man is rolling and running",
+        "a man is jumping and rolling"
+      ],
+      "deep_scores": [
+        0.9999998628043887,
+        0.9999999673819674,
+        0.6867332286872991,
+        0.9971133338133973,
+        0.99999987695915,
+        0.9999736066641641,
+        0.9999810535838237,
+        0.002199661486349258,
+        0.9999963012117828,
+        0.9779845511577092,
+        1.9136681007141824e-07,
+        4.4846244679558746e-08,
+        0.9997708699865823,
+        1.3545503155567939e-08,
+        1.3542425752381148e-09,
+        5.0443674669210694e-05
+      ]
+    },
+    {
+      "qid": "train_video4539_0",
+      "rank": 15,
+      "upgrade": true,
+      "confidence": 0.012877993285655975,
+      "hyps": [
+        "large kid is crying",
+        "small kid is crying around"
+      ],
+      "deep_scores": [
+        0.9999909132285775,
+        0.9519542337734461,
+        0.8395088931035847,
+        0.9850666317743804,
+        0.06859438975869968,
+        0.9999380946359105,
+        0.9926820761254742,
+        0.9803728311621797,
+        0.9795157631756866,
+        0.6097611248782813,
+        0.9998844041873567,
+        0.3658837813584583,
+        0.5553125983788783,
+        0.9907304301079836,
+        2.270871746364528e-05,
+        0.5965193000916613
+      ]
+    },
+    {
+      "qid": "train_video553_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.04597438871860504,
+      "hyps": [
+        "someone wins a racing game",
+        "someone wins a climbing game"
+      ],
+      "deep_scores": [
+        0.9977730633694158,
+        0.8041949810254951,
+        0.7499934819106353,
+        0.9929618046160245,
+        0.523110785916652,
+        0.9999981002203362,
+        0.6583699925291391,
+        0.68096591832858,
+        0.07825485105934299,
+        0.07579805097866217,
+        0.6577992201560925,
+        0.9999738741087052,
+        0.9999621934057705,
+        0.15081247730305217,
+        0.0009182645142825244,
+        0.9820068924667842
+      ]
+    },
+    {
+      "qid": "train_video6022_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.3026700019836426,
+      "hyps": [],
+      "deep_scores": [
+        0.37754072633804464,
+        0.9820137875878937,
+        0.320821347687257,
+        0.00522012689161675,
+        0.5621765464074374,
+        1.444980286535149e-07,
+        0.022977376242107852,
+        1.6701432561202086e-05,
+        0.0002611904803453713,
+        0.014063639323330279,
+        0.06008666390426016,
+        0.0031726835569197507,
+        0.2689415589737891,
+        0.09534951063091311,
+        0.0011695110648060555,
+        8.315279524458651e-07
+      ]
+    },
+    {
+      "qid": "train_video516_0",
+      "rank": 9,
+      "upgrade": true,
+      "confidence": 0.7383028268814087,
+      "hyps": [
+        "two boys showing their skill"
+      ],
+      "deep_scores": [
+        0.9999996777305341,
+        0.9999876151719123,
+        0.006243816001743155,
+        0.5604454303338212,
+        2.480902122532602e-05,
+        0.9997616646030912,
+        0.999991965981986,
+        2.863529393987312e-06,
+        0.0021706829351109645,
+        0.9999951822030102,
+        0.002617182526771879,
+        0.00552175692836485,
+        0.9794766390690031,
+        0.009572172110156298,
+        0.9999990320855909,
+        0.04924661330979108
+      ]
+    },
+    {
+      "qid": "train_video8518_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.014227703213691711,
+      "hyps": [
+        "a woman preforms a dance on stage",
+        "a man preforms a dance on stage"
+      ],
+      "deep_scores": [
+        0.9999999885741642,
+        0.9997076260282685,
+        0.9999993848285772,
+        0.9999497259311967,
+        0.999891959185806,
+        0.9852624496899043,
+        0.9966406838272263,
+        0.2818384046856026,
+        0.9999947279407833,
+        0.0006310877990208456,
+        0.9999973101472905,
+        0.011840221739314264,
+        0.981309164460227,
+        0.9999076121754442,
+        0.999607035829368,
+        0.04787076420139169
+      ]
+    },
+    {
+      "qid": "train_video3579_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9997438192367554,
+      "hyps": [
+        "a little boy plays hockey inside the tent",
+        "a little boy plays hockey outside the tent",
+        "a big boy plays hockey inside the tent"
+      ],
+      "deep_scores": [
+        0.9981372237007214,
+        2.089476160084632e-07,
+        4.172627011769881e-07,
+        8.856462253898966e-10,
+        1.0658404511284167e-09,
+        1.252391799503518e-09,
+        5.690819363713213e-10,
+        3.860719742509436e-10,
+        4.160607355768398e-09,
+        3.6114794818408193e-10,
+        7.596140377374739e-10,
+        4.783642202875421e-09,
+        1.1151708498875415e-09,
+        2.128303039541119e-09,
+        2.8480746541031627e-10,
+        7.296929240457905e-10
+      ]
+    },
+    {
+      "qid": "train_video6089_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.6376999616622925,
+      "hyps": [
+        "a man running over information on different slides on a treadmill"
+      ],
+      "deep_scores": [
+        7.719685195523438e-05,
+        0.3406888505955691,
+        1.0677031589845851e-06,
+        0.9999996832654878,
+        9.882793511592429e-08,
+        0.06509491823013902,
+        3.535158042691618e-08,
+        1.5324643871627885e-07,
+        9.689624147055319e-05,
+        2.5898779151026244e-08,
+        0.00010186645011092992,
+        1.946037844221837e-08,
+        7.037412498777051e-06,
+        1.0331228395244204e-06,
+        6.211305459281224e-05,
+        1.485284485143264e-06
+      ]
+    },
+    {
+      "qid": "train_video3167_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.015536829829216003,
+      "hyps": [
+        "comics are performing on stage for an audience",
+        "dogs are performing on stage for an audience"
+      ],
+      "deep_scores": [
+        0.9907489286391158,
+        0.9999370093220896,
+        0.9125388838775308,
+        0.9993666610692078,
+        0.9974415514994359,
+        2.7826184600814595e-07,
+        2.2885825086061993e-08,
+        0.9988929297506348,
+        0.9999843218668805,
+        0.023988832044600217,
+        0.09382078687212554,
+        5.8047759621086965e-08,
+        3.7658670383591854e-08,
+        0.9999924365221511,
+        0.9901966792679946,
+        1.3440384152995478e-08
+      ]
+    },
+    {
+      "qid": "train_video7638_0",
+      "rank": 7,
+      "upgrade": true,
+      "confidence": 0.5045128464698792,
+      "hyps": [
+        "a man doing makeup on mirror and doing makeup on himself"
+      ],
+      "deep_scores": [
+        0.9999340571975512,
+        0.9999308805055318,
+        0.044960880839676906,
+        0.00013709864632785934,
+        0.9742502462535798,
+        0.9992674796880076,
+        0.00023797739930608874,
+        1.998297924001298e-06,
+        5.669924340340148e-06,
+        8.71754758088564e-06,
+        0.0004929486474542087,
+        4.268429165097212e-06,
+        9.00762143935462e-07,
+        0.9933043033273216,
+        1.2229284456030998e-07,
+        0.9993722505547722
+      ]
+    },
+    {
+      "qid": "train_video4935_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9954348802566528,
+      "hyps": [
+        "a man is talking to another man with another man",
+        "a man is talking to another man by a man",
+        "a man is talking to another man about a spider with a man"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3490_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.941650927066803,
+      "hyps": [
+        "a girl explains about the baking some sauce items was kept in front of her",
+        "a girl explains about the baking some cheese items was kept in front of her",
+        "a boy explains about the baking some cheese items was kept in front of him"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8353_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.3946325182914734,
+      "hyps": [
+        "a person wearing white dress is closing the car door",
+        "a person wearing white dress is opening the car door",
+        "a person wearing red dress is opening the car door"
+      ],
+      "deep_scores": [
+        0.00035877907507519225,
+        3.419391410418522e-08,
+        0.007032930935961272,
+        4.005857848985638e-08,
+        2.908447578377037e-07,
+        2.9599497562304825e-07,
+        3.335752772584367e-07,
+        0.97623833449007,
+        0.5324343508100565,
+        6.555640055259302e-09,
+        3.389863801265898e-06,
+        0.9757015413521537,
+        3.0224208425772177e-09,
+        5.5586514227528816e-08,
+        9.852427143304523e-09,
+        0.015111627781808206
+      ]
+    },
+    {
+      "qid": "train_video6483_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9153757691383362,
+      "hyps": [],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7987_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8892432451248169,
+      "hyps": [
+        "man sleeping in car with women guys sleeping on guys lap in park",
+        "woman driving car with men sleeping on guys lap guys in car with in park",
+        "man sleeping in car with men guys sleeping on guys lap guys in car with"
+      ],
+      "deep_scores": [
+        5.5586448609858543e-08,
+        1.3959744087463927e-07,
+        6.932835198694462e-09,
+        3.1436806027138783e-06,
+        6.56315068893167e-05,
+        0.9949655175513592,
+        5.637567334885809e-08,
+        3.5037433065099127e-07,
+        1.7749105112623221e-06,
+        1.0628845997276714e-07,
+        0.007778268890040137,
+        6.034341492334925e-08,
+        4.0133485571706e-06,
+        3.467955134003232e-08,
+        8.694730767069731e-09,
+        3.106463720686977e-08
+      ]
+    },
+    {
+      "qid": "train_video285_0",
+      "rank": 24,
+      "upgrade": false,
+      "confidence": 0.23901282250881195,
+      "hyps": [
+        "the bachelor part was boring",
+        "the broncos part was boring",
+        "the broncos part was hype"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3136_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9931254982948303,
+      "hyps": [
+        "recipe of a cake that is to be fried",
+        "recipe of a sandwich that is to be fried",
+        "recipe of a pie that is to be fried"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video9506_0",
+      "rank": 96,
+      "upgrade": true,
+      "confidence": 0.01727752387523651,
+      "hyps": [
+        "a bunch of cartoon characters running together on screen",
+        "a bunch of cartoon characters hitting each other on screen",
+        "a bunch of cartoon characters jumping together on screen"
+      ],
+      "deep_scores": [
+        0.9692504368307842,
+        0.9989720709490795,
+        0.9991136438073152,
+        0.9998754308161351,
+        0.21188617343435728,
+        0.9999292872602044,
+        0.999931759173216,
+        0.9999979534018666,
+        0.7515905221321554,
+        0.9512699075590456,
+        0.772068739729661,
+        0.0007520242854526382,
+        0.996725726283167,
+        0.9999151144938843,
+        0.26684727587467294,
+        8.36326513431331e-06
+      ]
+    },
+    {
+      "qid": "train_video8162_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.07783405482769012,
+      "hyps": [
+        "a man cat on a gameshow",
+        "a man dog on a gameshow",
+        "a bird cat on a gameshow"
+      ],
+      "deep_scores": [
+        0.9994720816441487,
+        0.8607603894160455,
+        0.9991462133034423,
+        0.1790663023593902,
+        0.9950162723926264,
+        4.919393050945043e-06,
+        2.663020858975244e-08,
+        6.688299615525927e-07,
+        0.21948766377386272,
+        0.25057075569195053,
+        0.0026103856314170313,
+        0.03819954512182296,
+        0.134582649114984,
+        0.00046929308316658676,
+        0.0007506827457628078,
+        3.4904348413331583e-07
+      ]
+    },
+    {
+      "qid": "train_video994_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9952947497367859,
+      "hyps": [
+        "in a kitchen you see a man boiling water in several pans and is cooking tagliatelle",
+        "in a kitchen you see a man boiling water in several trays and is cooking pappardelle",
+        "in a kitchen you see a man touches boiling water in several pans and is cooking tagliatelle"
+      ],
+      "deep_scores": [
+        0.9999999224637008,
+        3.520843771542888e-06,
+        6.868021850275029e-07,
+        0.00013366717353948288,
+        3.1912071483447442e-06,
+        0.00011154781930384217,
+        4.701088059295314e-09,
+        1.8634200655047338e-05,
+        6.693387021531162e-08,
+        7.040021079831135e-08,
+        3.2486590103095105e-09,
+        7.292965837215599e-07,
+        4.741831370883688e-08,
+        5.687150418018482e-07,
+        4.902982991049556e-06,
+        1.1101133423365848e-08
+      ]
+    },
+    {
+      "qid": "train_video1646_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8732296824455261,
+      "hyps": [
+        "one person is walking in the sky",
+        "two persons are walking in the sky",
+        "one person is walking in the forest"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3921_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9984570145606995,
+      "hyps": [
+        "a kid is running with a barbie doll in her mouth",
+        "a kid is running with a toy car in her mouth",
+        "a kid is running with a toy car in her hands"
+      ],
+      "deep_scores": [
+        0.9985810541857107,
+        0.00027670853689119596,
+        2.4051027349728263e-06,
+        0.014678806827304564,
+        3.96808444750718e-06,
+        2.7142842179750868e-06,
+        4.1856524836790044e-07,
+        1.769881117040842e-05,
+        5.689264317354022e-08,
+        4.2099760117608566e-07,
+        0.07402495199613739,
+        1.8709340684381632e-06,
+        1.3774558470774929e-05,
+        7.280064569387849e-08,
+        8.26714652127774e-08,
+        3.092045938112856e-08
+      ]
+    },
+    {
+      "qid": "train_video6300_0",
+      "rank": 54,
+      "upgrade": true,
+      "confidence": 0.030860677361488342,
+      "hyps": [
+        "man talking of a plane",
+        "woman talking of a plane x2"
+      ],
+      "deep_scores": [
+        0.9999999551278497,
+        0.09121668586500337,
+        0.9999999774883293,
+        0.00205509872657039,
+        0.9999933131968932,
+        0.999998330100927,
+        0.9999913056622209,
+        0.0015946916577863402,
+        0.9999989722076008,
+        0.0009664390118860385,
+        0.999211951703368,
+        0.0008103608096343054,
+        0.9999771292835451,
+        0.5910450012506951,
+        0.9999518300689034,
+        6.553213474607559e-06
+      ]
+    },
+    {
+      "qid": "train_video4709_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9993962645530701,
+      "hyps": [
+        "a cat in a box",
+        "a turtle in a box"
+      ],
+      "deep_scores": [
+        0.9993683315305592,
+        2.0921864670582194e-07,
+        2.6643538237685245e-05,
+        1.3334514500024728e-07,
+        2.2921475895641894e-05,
+        1.4605855474158123e-07,
+        4.485118871099442e-07,
+        1.6157995463137731e-07,
+        7.817946770950586e-08,
+        2.1324774089080815e-08,
+        5.490100865961707e-08,
+        3.1648574212154204e-06,
+        1.1103699791763106e-07,
+        8.836995240859345e-08,
+        8.480399027955763e-08,
+        1.3738583406306276e-07
+      ]
+    },
+    {
+      "qid": "train_video2597_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.3968941569328308,
+      "hyps": [
+        "video game footage of a hockey game",
+        "video sport footage of a rugby game",
+        "video game footage of a soccer game"
+      ],
+      "deep_scores": [
+        0.9999996535084553,
+        0.999999998184433,
+        1.2288742281721083e-07,
+        2.540968687519788e-07,
+        1.3523925542315366e-07,
+        0.0033471025276821114,
+        2.1188804301530162e-07,
+        9.104954097661787e-09,
+        2.0597103369805065e-06,
+        3.0424559999323824e-06,
+        5.9757985478827315e-09,
+        1.4292679272714082e-05,
+        4.5392290086326217e-08,
+        8.948380095195537e-08,
+        1.8975718714819012e-08,
+        1.3813627873649146e-07
+      ]
+    },
+    {
+      "qid": "train_video6289_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9987800717353821,
+      "hyps": [
+        "there is a bench next to a river in the middle of a crowded city",
+        "there is a bench next to a river in the middle of a",
+        "there is a lampost next to a road in the middle of a"
+      ],
+      "deep_scores": [
+        0.9999999441984169,
+        1.0743258041700453e-05,
+        0.16523610608425704,
+        6.997044169626468e-07,
+        4.299904498761378e-07,
+        5.4889699154066046e-08,
+        8.948383947030981e-08,
+        1.188298612472421e-06,
+        2.271611290411402e-07,
+        1.202410832334236e-06,
+        5.252089654644613e-05,
+        2.183641744586994e-06,
+        2.523534838645404e-09,
+        8.717622434514254e-06,
+        8.08778775678037e-08,
+        3.745253982278648e-07
+      ]
+    },
+    {
+      "qid": "train_video4244_0",
+      "rank": 5,
+      "upgrade": true,
+      "confidence": 0.011423572897911072,
+      "hyps": [
+        "a clip from the headline",
+        "a clip from the picture",
+        "a clip from the shape"
+      ],
+      "deep_scores": [
+        0.9402478913372302,
+        0.9999988954079366,
+        0.9999994515907751,
+        0.999996567319577,
+        0.9999980382064095,
+        0.5070186222370315,
+        0.9973655882603268,
+        0.6886562663509914,
+        0.9999909853017253,
+        0.00014394332934189146,
+        0.00334727708762217,
+        0.001983461713995707,
+        0.9698080722499882,
+        4.4770369463703345e-05,
+        0.6112805177652103,
+        0.0002772682787704542
+      ]
+    },
+    {
+      "qid": "train_video1253_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9928264617919922,
+      "hyps": [],
+      "deep_scores": [
+        0.997527377094274,
+        0.0002034270955272747,
+        2.9023121833659047e-06,
+        5.602796703794742e-09,
+        3.726639725702075e-06,
+        3.726639623552794e-06,
+        3.0590234752427263e-07,
+        1.522998085194998e-08,
+        5.315785254733922e-08,
+        1.125351776913649e-07,
+        1.5229979895951857e-08,
+        6.475946166094168e-07,
+        9.237450291393108e-09,
+        4.785094974110194e-06,
+        4.139937958428709e-08,
+        4.539786484811405e-05
+      ]
+    },
+    {
+      "qid": "train_video5202_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9582085013389587,
+      "hyps": [
+        "a woman puts alfalfa sprouts into a glass and talks about their many health benefits",
+        "a woman puts alfalfa sprouts into a plastic cup and talks about their many health benefits",
+        "a man puts alfalfa sprouts into a glass and talks about their many health benefits"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5396_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9279609322547913,
+      "hyps": [],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7658_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.04157644510269165,
+      "hyps": [
+        "athletes run very slowly down a track and touch each other"
+      ],
+      "deep_scores": [
+        0.001753977993243087,
+        0.06083591708427602,
+        0.0015967424869051615,
+        0.024055282777754195,
+        0.00559376509351445,
+        0.2826277686967873,
+        7.492379703383803e-07,
+        0.0012405015994693227,
+        6.529697639202862e-07,
+        3.74231651170503e-05,
+        4.311534707079473e-06,
+        0.00045788131412408166,
+        4.3646363274593636e-07,
+        5.639687228854183e-07,
+        2.1676800849555342e-06,
+        3.983165287316282e-06
+      ]
+    },
+    {
+      "qid": "train_video6282_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.371010422706604,
+      "hyps": [
+        "a gamer discusses several games he has on his pc",
+        "a gamer discusses several games he has on his pc gaming system",
+        "a gamer discusses several games he has on his ios gaming system"
+      ],
+      "deep_scores": [
+        0.6344213251869324,
+        0.5020311194840659,
+        0.5739199438506191,
+        5.30293167969118e-06,
+        5.0686966771730785e-06,
+        4.596839672938439e-06,
+        9.296970511399705e-07,
+        1.3526972963467132e-06,
+        4.1573442094066755e-06,
+        5.369613210897076e-06,
+        1.404544567301471e-05,
+        3.75754054309995e-06,
+        7.544931907700321e-06,
+        7.399108280118153e-07,
+        3.0565808725268356e-06,
+        1.245701455165653e-06
+      ]
+    },
+    {
+      "qid": "train_video3326_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9498022198677063,
+      "hyps": [
+        "this is a news clip of an european man describing how it felt to compete and win in an running contest",
+        "this is a news clip of a man from european series describing how it felt to compete and win in an running contest",
+        "this is a news clip of an asian man describing how it felt to compete and run in an running contest"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3601_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.824500322341919,
+      "hyps": [
+        "woman dancing at a concert at",
+        "man dancing at a concert at",
+        "man running at a concert at"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video2682_0",
+      "rank": 133,
+      "upgrade": true,
+      "confidence": 0.11268867552280426,
+      "hyps": [
+        "the man falls in failure",
+        "the man falls in danger"
+      ],
+      "deep_scores": [
+        0.0015911459936045866,
+        0.012838000978095686,
+        0.03087405024463822,
+        0.9656265305865361,
+        0.0005000460479041213,
+        0.005541519138863497,
+        4.977013357424612e-07,
+        0.007308195923739915,
+        0.0010268953993552339,
+        0.005816570624581045,
+        0.0006221176202040482,
+        1.945188156208534e-06,
+        0.0014188904810646277,
+        6.596331090330129e-06,
+        5.464066065776998e-07,
+        1.7520387421706995e-05
+      ]
+    },
+    {
+      "qid": "train_video4081_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8614084124565125,
+      "hyps": [
+        "people sitting inside of a car",
+        "people standing inside of a car",
+        "people standing/sitting inside of a car"
+      ],
+      "deep_scores": [
+        0.658725874629173,
+        0.5553592665434448,
+        1.7879967758562863e-07,
+        6.674308553219739e-07,
+        8.087785354641925e-08,
+        2.134268203761105e-06,
+        3.978757372731154e-06,
+        2.1183911408673585e-08,
+        5.727076884711171e-08,
+        6.487520695880703e-07,
+        7.371808848189301e-06,
+        0.0009636905613619433,
+        1.1430318451494242e-08,
+        4.7418079983231415e-08,
+        0.00035508367704081373,
+        4.4507298704630415e-07
+      ]
+    },
+    {
+      "qid": "train_video419_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9352287650108337,
+      "hyps": [
+        "a man is describing the mission impossible movies which feature james bond and action scenes"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1594_0",
+      "rank": 7,
+      "upgrade": false,
+      "confidence": 0.7387473583221436,
+      "hyps": [
+        "a couple fights on the roof",
+        "a couple fights on the ground"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video9476_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9724134206771851,
+      "hyps": [
+        "an animated music video shows scenes related to the video game pokemon",
+        "an animated music video shows scenes related to the video game marvel",
+        "an animated music video shows scenes related to the video game dragon ball"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3057_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.2803385555744171,
+      "hyps": [
+        "how to work on and repair a car",
+        "how to work on and repair a plant",
+        "how to work on and repair a electronic"
+      ],
+      "deep_scores": [
+        0.015117141713781085,
+        0.9998919422195017,
+        0.340424037303325,
+        0.4528475018772862,
+        1.1323335521146657e-06,
+        0.9859647057619774,
+        1.793030086198697e-05,
+        0.8345802953985095,
+        4.1656679068941254e-07,
+        0.4920809708931781,
+        5.598729519615701e-06,
+        0.5367109433858601,
+        3.5729538291265077e-07,
+        0.0002769418328208548,
+        8.937765236890824e-06,
+        0.013322620911299855
+      ]
+    },
+    {
+      "qid": "train_video4170_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9983265995979309,
+      "hyps": [
+        "a buggy drives on a wooden track",
+        "a buggy drives on a steel track",
+        "a slider drives on a wooden track"
+      ],
+      "deep_scores": [
+        0.999996710695159,
+        0.0008765558638217569,
+        0.0001389456010340608,
+        1.1012428150256381e-06,
+        6.479006165119878e-08,
+        2.6736971829697287e-08,
+        4.185653998829698e-07,
+        0.00024442064895120367,
+        7.738075468404406e-09,
+        3.0779257675329927e-06,
+        3.6246947067997753e-07,
+        1.8754226124746122e-08,
+        0.0001307493098881012,
+        0.0012370925151319763,
+        6.160108083473223e-07,
+        7.603528359658853e-05
+      ]
+    },
+    {
+      "qid": "train_video7068_0",
+      "rank": 20,
+      "upgrade": true,
+      "confidence": 0.587884247303009,
+      "hyps": [
+        "a person is commenting on a zombie clip",
+        "a person is commenting on a animal clip",
+        "a person is commenting on a car clip"
+      ],
+      "deep_scores": [
+        6.134078261553248e-06,
+        0.0002769938420716527,
+        9.683992837776745e-06,
+        4.328748147205094e-06,
+        5.743447702849144e-06,
+        2.718427443083882e-06,
+        0.0066063665979694715,
+        0.9996354327072298,
+        1.8758673329256196e-06,
+        9.76520040828875e-06,
+        0.0005027750748040047,
+        2.5577076685831425e-07,
+        3.980798608847777e-06,
+        1.3536175263749604e-06,
+        0.004611353656159925,
+        1.0734729943941275e-05
+      ]
+    },
+    {
+      "qid": "train_video3219_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.06066116690635681,
+      "hyps": [
+        "the disadvantage of zuma higher center of mass",
+        "the advantage of zuma upper center of mass"
+      ],
+      "deep_scores": [
+        0.009053568145335103,
+        1.4570856986178908e-06,
+        4.8465994162104464e-05,
+        6.567312194022883e-06,
+        5.776726486371247e-07,
+        0.5307194132816496,
+        0.00036426679169418593,
+        0.461886783755542,
+        1.935566963328623e-06,
+        3.284162456792713e-07,
+        0.0012384396332506748,
+        5.071700801360457e-06,
+        0.7776374195096474,
+        3.297277741344817e-07,
+        8.984384414029964e-07,
+        8.837684061049295e-07
+      ]
+    },
+    {
+      "qid": "train_video4175_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.1292240023612976,
+      "hyps": [
+        "a boy is dancing a song",
+        "a boy is running a song",
+        "a boy is climbing a song"
+      ],
+      "deep_scores": [
+        0.9999997445326372,
+        0.9999988064444006,
+        1.6678270493073462e-06,
+        0.0006846010857245134,
+        0.20255416370019091,
+        0.997902608077597,
+        0.35865209599087516,
+        0.001042581811387422,
+        0.9995641225702072,
+        0.03520050042054794,
+        0.9935068610354065,
+        0.00046923552620184515,
+        4.80103867116777e-07,
+        8.366764845637341e-06,
+        1.0239248780747794e-05,
+        0.030744552128734982
+      ]
+    },
+    {
+      "qid": "train_video2175_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.663478672504425,
+      "hyps": [
+        "a young cat is jumping at a ball",
+        "a young dog is jumping at a ball",
+        "a young cat is jumping at a toy"
+      ],
+      "deep_scores": [
+        0.3395929049337665,
+        3.7432901470247276e-05,
+        0.999998087660481,
+        0.16041008800510215,
+        9.280949923791762e-08,
+        0.33958971430633467,
+        0.04767472942994779,
+        3.945955346494785e-06,
+        0.0012363212527428033,
+        6.5045976086055466e-06,
+        0.059601500051311554,
+        0.00021529106524521263,
+        2.078427767191715e-08,
+        3.947433910944214e-06,
+        0.0005847785290216531,
+        0.3396359325874521
+      ]
+    },
+    {
+      "qid": "train_video4780_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9496412873268127,
+      "hyps": [
+        "a clip from an old program showing a picture of bill o reilly"
+      ],
+      "deep_scores": [
+        0.994199989197502,
+        0.4300074369558295,
+        7.6026972015648714e-06,
+        2.5454967010271866e-06,
+        1.1193599197953378e-05,
+        1.2352833730307064e-06,
+        7.9688923411866e-05,
+        0.29831802024169946,
+        6.755732612895807e-06,
+        3.225037824150873e-06,
+        6.545886110757589e-07,
+        1.2346495277351581e-05,
+        2.219916813670044e-08,
+        0.0012433159776077606,
+        1.968441499704089e-06,
+        9.121317691402553e-05
+      ]
+    },
+    {
+      "qid": "train_video9101_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.16419515013694763,
+      "hyps": [
+        "a group of kids lip syncing to a popular movie scene",
+        "a group of kids chattering quickly in a hurry to finish tap dancing to a popular movie scene"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5738_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.7954643964767456,
+      "hyps": [
+        "fish is climbing in the under water and wood in there in the water",
+        "bird is climbing in the under grass in the water"
+      ],
+      "deep_scores": [
+        0.998557457380704,
+        0.002035131529175073,
+        0.9433082699372659,
+        0.0003922566780271529,
+        2.2733024593734954e-05,
+        0.01148879327661937,
+        3.0275253872351703e-05,
+        5.083249317685292e-06,
+        7.826785729812807e-07,
+        2.2803886580033192e-05,
+        9.290899879318786e-08,
+        1.1377767819698632e-06,
+        1.770469150319269e-05,
+        2.4132440303393547e-06,
+        2.270868979084281e-05,
+        8.833453099841859e-07
+      ]
+    },
+    {
+      "qid": "train_video510_0",
+      "rank": 19,
+      "upgrade": true,
+      "confidence": 0.6344534158706665,
+      "hyps": [
+        "cartoon heroes are singing to a megaphone",
+        "cartoon heroes are shaking hands to a megaphone"
+      ],
+      "deep_scores": [
+        2.8630177426793494e-07,
+        0.22328350125156946,
+        1.3600847695523462e-07,
+        2.3828713289289595e-05,
+        1.8306889420351848e-07,
+        6.827361275418451e-06,
+        1.6501851675739732e-07,
+        0.0678977685637477,
+        8.638539475284212e-08,
+        7.035559591739869e-08,
+        0.0009717169493580983,
+        1.4539590044498555e-06,
+        4.043157744296522e-05,
+        2.102432295717212e-07,
+        3.958579538762136e-07,
+        1.4301225629770607e-05
+      ]
+    },
+    {
+      "qid": "train_video8530_0",
+      "rank": 25,
+      "upgrade": true,
+      "confidence": 0.5336779356002808,
+      "hyps": [
+        "a person is jumping on a bounce pad",
+        "a person is rolling on a rollercross ramp"
+      ],
+      "deep_scores": [
+        0.995710098022794,
+        0.839571632732435,
+        0.0007507255129845155,
+        0.9853388192661138,
+        0.4092419587167939,
+        0.49999898787774727,
+        0.0070321252191296955,
+        0.00010176972533374408,
+        0.4259845855852181,
+        0.04767476821613791,
+        2.9679289862899452e-05,
+        0.21891567368979625,
+        2.934195662594766e-05,
+        2.946935788641348e-05,
+        0.46330593241397644,
+        0.8881931952860689
+      ]
+    },
+    {
+      "qid": "train_video4367_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.08316266536712646,
+      "hyps": [
+        "showing a girl running in the trees",
+        "showing a girl running in the bushes"
+      ],
+      "deep_scores": [
+        0.018667326023116687,
+        1.2229320853926036e-06,
+        0.13451874963973623,
+        0.07560471601819758,
+        0.5216778319164848,
+        4.1892231330973235e-05,
+        3.4494309029189767e-07,
+        0.007042531176652387,
+        1.445331783304958e-05,
+        4.289186175679177e-07,
+        5.217939075623294e-06,
+        6.827358769745012e-06,
+        0.007054285237120608,
+        1.968440306208311e-06,
+        7.000504059500603e-06,
+        5.528205572808174e-09
+      ]
+    },
+    {
+      "qid": "train_video6317_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8460647463798523,
+      "hyps": [
+        "a guy playing a pool game as he speaks online",
+        "a guy playing a pong game as he speaks online",
+        "a guy playing pong as he speaks online"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5775_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.2317599505186081,
+      "hyps": [
+        "a man opens the trunk of his truck",
+        "a man opens the door of his truck",
+        "a man opens the trunk of his bike"
+      ],
+      "deep_scores": [
+        0.9862201464027711,
+        0.0005813740641835322,
+        0.6819866998801782,
+        0.9999997200753324,
+        0.003701259271949903,
+        0.198261302984746,
+        0.00036133820739811686,
+        6.190811785552257e-07,
+        5.183771047477346e-08,
+        0.16041706643762166,
+        0.0013669064164240322,
+        0.00015843619028849473,
+        0.0004928855250503327,
+        1.6041076339108656e-06,
+        0.7372031768753702,
+        0.030173912043679075
+      ]
+    },
+    {
+      "qid": "train_video3623_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.48671478033065796,
+      "hyps": [
+        "black people tour black locales",
+        "white people tour black locales"
+      ],
+      "deep_scores": [
+        0.999745167919822,
+        0.99510549286285,
+        1.2173630874190518e-05,
+        0.0019868966002264815,
+        3.407176532101407e-05,
+        1.796379676602296e-05,
+        3.396567300195884e-06,
+        0.9573473456728026,
+        5.317093695261367e-06,
+        0.0001916245907587592,
+        1.0626696759038384e-05,
+        1.968161783843295e-06,
+        0.8610732410629244,
+        2.2297183000683316e-07,
+        2.8400494456333163e-05,
+        1.4449722436826614e-05
+      ]
+    },
+    {
+      "qid": "train_video6969_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9880689978599548,
+      "hyps": [
+        "2 men in a restaurant serving dishes for orders",
+        "1 man in a restaurant serving dishes for orders"
+      ],
+      "deep_scores": [
+        0.9995640741371339,
+        3.220931509084629e-05,
+        4.932204431788747e-06,
+        1.912927673219604e-05,
+        6.868022677065347e-07,
+        2.167106416689154e-07,
+        2.6608570105771623e-07,
+        3.155109930276987e-07,
+        1.1767638845806076e-07,
+        6.74358090767535e-05,
+        4.450847794587031e-07,
+        1.0080570950779753e-05,
+        6.208865149714288e-08,
+        8.721533220785069e-08,
+        2.4323163871887385e-07,
+        3.7682477525344845e-08
+      ]
+    },
+    {
+      "qid": "train_video1655_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.043585821986198425,
+      "hyps": [],
+      "deep_scores": [
+        0.9890130585308485,
+        0.9890130576749926,
+        0.9990889486585167,
+        0.880797077756973,
+        0.9706877707631547,
+        0.9626731119200992,
+        2.510999244613087e-08,
+        0.924141828402829,
+        0.5621765481511319,
+        0.6224593694673928,
+        0.1480472172010921,
+        4.363462276988835e-09,
+        0.0474258887642408,
+        0.060086668117320725,
+        1.0677030622419489e-06,
+        2.9023122095980826e-06
+      ]
+    },
+    {
+      "qid": "train_video894_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9997060894966125,
+      "hyps": [
+        "a group of women playing mario kart 8",
+        "a group of men playing mario kart 9",
+        "a group of animals playing mario kart 8"
+      ],
+      "deep_scores": [
+        0.9999180646800501,
+        2.0597040515043818e-06,
+        9.636663119365963e-08,
+        1.9158371132113757e-07,
+        6.24072072135312e-07,
+        2.4646913358231143e-06,
+        8.94837956448699e-08,
+        1.4396565592727435e-08,
+        1.1184183734084715e-07,
+        1.978926583231455e-07,
+        2.734528970487011e-06,
+        6.219819617995294e-08,
+        2.9678895619101895e-05,
+        3.887418479617393e-05,
+        7.015992100327166e-07,
+        1.5465018960866702e-07
+      ]
+    },
+    {
+      "qid": "train_video9785_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8831806778907776,
+      "hyps": [
+        "people crawl on the cave by small pots by mario brothers music plays as they crawl",
+        "people crawl on the cave by small pots and mario brothers music plays as they crawl",
+        "people run on the cave by big pots and mario brothers music plays as they run"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3869_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.924996554851532,
+      "hyps": [
+        "a woman in a red dress and ankle bag walks a fashion runway in the midst of music and smoke",
+        "a man in a red dress and ankle bag walks a fashion runway in the midst of music and smoke",
+        "a woman in a red dress and heels bag walks a fashion runway in the midst of music and smoke"
+      ],
+      "deep_scores": [
+        0.9999997567795391,
+        0.4874295679068048,
+        0.013281595784973036,
+        0.0004905438090488023,
+        2.8438223292711918e-05,
+        5.479268771869963e-08,
+        7.292831123630513e-07,
+        1.2173586704880713e-05,
+        6.727660690911009e-08,
+        0.0006221626002245882,
+        1.9918562819931262e-07,
+        1.0139848552156258e-07,
+        1.946034817357181e-08,
+        5.482763193106928e-08,
+        2.86693189374128e-09,
+        1.5011540729440943e-08
+      ]
+    },
+    {
+      "qid": "train_video2353_0",
+      "rank": 12,
+      "upgrade": true,
+      "confidence": 0.24927233159542084,
+      "hyps": [],
+      "deep_scores": [
+        0.017986220959037413,
+        3.535626160329515e-05,
+        0.00026119043048946565,
+        1.0129990119963474e-05,
+        0.0019267352802564137,
+        0.0024726242210974386,
+        0.01098694285752811,
+        1.0129988062666586e-05,
+        6.144178427636212e-06,
+        0.005220127485411705,
+        7.484628115345937e-05,
+        1.6701431302805036e-05,
+        0.037326912674915134,
+        0.0007096706709766441,
+        9.61024155459696e-05,
+        0.0015011825260587569
+      ]
+    },
+    {
+      "qid": "train_video5291_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9883180260658264,
+      "hyps": [],
+      "deep_scores": [
+        0.0953494918224875,
+        1.0129990151281718e-05,
+        1.1253518548659064e-07,
+        4.5397882658938214e-05,
+        4.691164092476257e-08,
+        7.194133120413791e-09,
+        1.8925164042742703e-05,
+        1.4449803728629068e-07,
+        9.237450135620296e-09,
+        1.2751909983237574e-07,
+        3.0590243056737706e-07,
+        2.5109992656947056e-08,
+        5.8291299255961396e-05,
+        7.734423767642469e-08,
+        1.5229981730347236e-08,
+        6.348800938497658e-09
+      ]
+    },
+    {
+      "qid": "train_video922_0",
+      "rank": 5,
+      "upgrade": true,
+      "confidence": 0.026617929339408875,
+      "hyps": [
+        "someone is flying a beautiful car",
+        "someone is flying a ugly car",
+        "someone is running a beautiful bike"
+      ],
+      "deep_scores": [
+        0.999736508189645,
+        0.9999999259904186,
+        0.9842204565522413,
+        0.9999771669652777,
+        0.0012377586304295918,
+        0.002035187092606384,
+        0.9999989778203406,
+        0.9999994934770923,
+        0.9999999809940503,
+        0.007040139838511624,
+        0.976071624459651,
+        0.9080065844777343,
+        0.9999984521890302,
+        0.06005687738352016,
+        0.018765137318874987,
+        0.9370519693308752
+      ]
+    },
+    {
+      "qid": "train_video6034_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9559770822525024,
+      "hyps": [
+        "a woman in red and black athletic gear performs yoga on a tv screen",
+        "a woman in red and black athletic gear performs yoga on a pole screen",
+        "a man in red and black athletic gear performs yoga on a tv screen"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video2416_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8483456373214722,
+      "hyps": [
+        "a green woman feeds a chicken from a bucket",
+        "a brown woman feeds a chicken from a bucket",
+        "a black woman feeds a chicken from a bucket"
+      ],
+      "deep_scores": [
+        0.9257423847416563,
+        4.7674865882014455e-07,
+        0.005252110511617221,
+        0.002610476507742471,
+        7.209350917105888e-10,
+        2.7287349311772254e-07,
+        1.0889050484918041e-07,
+        2.4882844134950917e-10,
+        6.602501922791793e-10,
+        6.932836359083503e-09,
+        1.094562942687743e-08,
+        5.382306581102707e-10,
+        9.051551367929162e-08,
+        4.497689263445498e-09,
+        3.2748398533369068e-09,
+        6.362228800087822e-10
+      ]
+    },
+    {
+      "qid": "train_video1151_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.969600260257721,
+      "hyps": [
+        "give details about a ford truck"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6174_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.16829490661621094,
+      "hyps": [
+        "young people are shown running in what looks like a rehearsal for a sports video",
+        "young people are shown running in what looks like a rehearsal for a animal video",
+        "young animals are shown running in what looks like a rehearsal for a sports video"
+      ],
+      "deep_scores": [
+        0.9999546034919924,
+        0.9999881462943228,
+        0.9999509119876031,
+        0.9851748375332914,
+        0.9999362299917698,
+        0.8209245728963106,
+        0.9997619671542499,
+        0.9983469083335247,
+        0.8519461956755645,
+        0.9999994027718753,
+        0.24262467409608923,
+        0.9022557669179146,
+        0.02765650390529232,
+        0.9999817919955676,
+        0.005660944099638394,
+        0.015240864048787517
+      ]
+    },
+    {
+      "qid": "train_video8739_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.41726791858673096,
+      "hyps": [
+        "a person demonstrating on how to replace a transmission gasket on a boat"
+      ],
+      "deep_scores": [
+        0.0009647922071599666,
+        0.00045697474278385495,
+        0.0033393986430275964,
+        0.25123362135857125,
+        0.9999957413750686,
+        0.06056428875513585,
+        0.008464891921822135,
+        0.5639225797549935,
+        0.37844500120048674,
+        0.3974746249115115,
+        1.0794721387907416e-05,
+        0.0009672681138841657,
+        0.0007589359598759611,
+        0.0002794592148047539,
+        7.037457510098216e-07,
+        0.03760319035384142
+      ]
+    },
+    {
+      "qid": "train_video9266_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.7761679291725159,
+      "hyps": [
+        "a rabbit is on a ship",
+        "a car is on a track",
+        "a panda is on a tree"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1094_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9927182793617249,
+      "hyps": [
+        "a european origin man is showing us his workplace and is also talking about his nature of work"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4880_0",
+      "rank": 26,
+      "upgrade": true,
+      "confidence": 0.003620617091655731,
+      "hyps": [
+        "a man speaks to a camera for a video segment",
+        "a bird speaks to a camera for a video segment"
+      ],
+      "deep_scores": [
+        0.999999948593886,
+        0.999999367014588,
+        0.9999999920732507,
+        0.9999995065306555,
+        0.9985161370353688,
+        0.9999999709926448,
+        0.9999999324268283,
+        0.9999999901043891,
+        0.9864726525097325,
+        0.9999999734258948,
+        0.9999992792147244,
+        0.9999999931694183,
+        0.9999998729641891,
+        0.9999999424628161,
+        0.9999999167870145,
+        0.6874519722972362
+      ]
+    },
+    {
+      "qid": "train_video5765_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.4295181632041931,
+      "hyps": [
+        "a boy boy are putting in"
+      ],
+      "deep_scores": [
+        0.08329749246039475,
+        0.007048195804138491,
+        0.47384481810015133,
+        0.6506548667027865,
+        0.9873063600448008,
+        1.7851144178459162e-05,
+        0.38150524940519726,
+        0.00013504433531098074,
+        7.015990607159459e-07,
+        6.559765175146024e-06,
+        1.3791196014338906e-05,
+        1.7899873529681697e-05,
+        4.8119875467487504e-05,
+        0.005219184351470535,
+        2.9396107092330407e-05,
+        0.0033562799101380016
+      ]
+    },
+    {
+      "qid": "train_video4621_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9735046029090881,
+      "hyps": [
+        "a slideshow about cats",
+        "a slideshow about bears"
+      ],
+      "deep_scores": [
+        0.7499329216975166,
+        0.21301653384415564,
+        0.4615540889735976,
+        1.3152456387212665e-07,
+        1.9704110776027866e-09,
+        1.56693041363184e-06,
+        2.439072512702408e-06,
+        2.50824296126325e-05,
+        4.2756901752214195e-08,
+        2.933651393789924e-07,
+        5.062220718799248e-07,
+        6.475925489988244e-07,
+        2.1111459120523878e-07,
+        1.7463486233611247e-07,
+        1.1277322201275111e-08,
+        1.4396565797281829e-08
+      ]
+    },
+    {
+      "qid": "train_video1227_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.2429215908050537,
+      "hyps": [
+        "a man is jumping",
+        "a man is rolling"
+      ],
+      "deep_scores": [
+        0.999996588461262,
+        0.9999991883306626,
+        0.976228957866482,
+        0.988377754459044,
+        2.7195310395955468e-06,
+        0.33967685848512247,
+        0.5115364928901813,
+        0.00028573051200679226,
+        0.9999959748908096,
+        2.0743286578716933e-07,
+        5.104671316045993e-05,
+        0.0033666614661331537,
+        0.7810147786705063,
+        0.07398421665422393,
+        0.00013254916635604917,
+        2.3823934140879797e-05
+      ]
+    },
+    {
+      "qid": "train_video7643_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.36603227257728577,
+      "hyps": [
+        "tv anchor talks about winter time specials on tv"
+      ],
+      "deep_scores": [
+        0.0033614674610189486,
+        0.13312532082529,
+        0.047880061948752085,
+        3.324261065247386e-06,
+        0.018878088771923787,
+        1.1198673668838858e-07,
+        0.00046623188074473214,
+        2.456222887239059e-05,
+        8.821823195659244e-06,
+        0.0002776493129048318,
+        6.337175093538743e-06,
+        8.636459387316465e-06,
+        0.03008333362545283,
+        5.217947109724537e-06,
+        6.868282767878812e-06,
+        1.8958750141491848e-05
+      ]
+    },
+    {
+      "qid": "train_video4004_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9954673051834106,
+      "hyps": [
+        "a baby goat is giving a sound in the home",
+        "a baby rabbit is giving a sound in the home",
+        "a baby goat is giving a sound in the cage"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8208_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.6286582946777344,
+      "hyps": [],
+      "deep_scores": [
+        1.0129987972213548e-05,
+        0.9890130627017445,
+        0.01406362976796837,
+        0.0007096704737191268,
+        0.010986951529584968,
+        3.2241869533691174e-08,
+        6.023574662103957e-08,
+        5.829128348508141e-05,
+        6.1441791920603895e-06,
+        6.475949359405317e-07,
+        9.610241020084144e-05,
+        5.315785384100471e-08,
+        1.855391804629715e-07,
+        5.043477422477876e-07,
+        2.2603272301923147e-06,
+        0.0011695115687438246
+      ]
+    },
+    {
+      "qid": "train_video8487_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.02920776605606079,
+      "hyps": [
+        "rugby player does not drop the ball then does do it again or picks it back up by different players then picks up the ball by does not rugby player then does drop it by another does not",
+        "rugby player does not drop the ball then does do it again or picks it back up by different rugby player does not then does do it"
+      ],
+      "deep_scores": [
+        0.5029929025968684,
+        0.527699743722199,
+        0.5568351285638669,
+        0.03786588775112107,
+        0.001253657081875473,
+        1.5719372874828856e-05,
+        0.0009652533762704685,
+        0.4646244066325159,
+        3.1539192015301724e-06,
+        1.2903682219180746e-06,
+        0.0003553474119316901,
+        0.009410358703906779,
+        8.20449849829997e-07,
+        3.0422151681576443e-05,
+        0.00010472473685238767,
+        0.11138420739172662
+      ]
+    },
+    {
+      "qid": "train_video3092_0",
+      "rank": 7,
+      "upgrade": true,
+      "confidence": 0.014211699366569519,
+      "hyps": [
+        "a man is jumping",
+        "a man is running",
+        "a woman is talking"
+      ],
+      "deep_scores": [
+        0.9999986953817885,
+        0.9999540437795162,
+        0.999933212318543,
+        0.9540931608647905,
+        0.9797488406005294,
+        0.9235145689017895,
+        0.9999317427053129,
+        0.8927215186574472,
+        0.9797380139977758,
+        0.9999995525249492,
+        0.9999973191987541,
+        0.9061759248499437,
+        0.9997365571852781,
+        0.9975904732906214,
+        0.9736427212910521,
+        0.9991995341388282
+      ]
+    },
+    {
+      "qid": "train_video4332_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9958634972572327,
+      "hyps": [
+        "an animation of a girl running on a pedestal"
+      ],
+      "deep_scores": [
+        0.9999695274396887,
+        0.1345323358020718,
+        7.100117373050048e-07,
+        1.8669185846088027e-06,
+        0.03802698211747725,
+        9.882794960211312e-08,
+        4.119762652728951e-08,
+        3.420178808855704e-07,
+        1.1323435233169072e-06,
+        1.9873805241178776e-07,
+        6.656516865989182e-06,
+        0.00013506481279438036,
+        0.2925747344434944,
+        4.080558939923055e-08,
+        9.104961802827803e-09,
+        6.336606233124273e-06
+      ]
+    },
+    {
+      "qid": "train_video4357_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.08931082487106323,
+      "hyps": [
+        "a person narrates a game of pokemon",
+        "a person narrates a game of chess"
+      ],
+      "deep_scores": [
+        0.9999958917922724,
+        0.49879289924417625,
+        0.9999992870339383,
+        0.3955649899995816,
+        4.079594738513075e-06,
+        4.0376954176035636e-05,
+        7.577265818093095e-07,
+        0.007031995219281218,
+        7.124495191459974e-05,
+        1.3594254141180766e-07,
+        0.0002945821944670111,
+        0.00045373729608735164,
+        8.503615924895642e-06,
+        4.049730838528696e-06,
+        7.943336695735886e-05,
+        1.20240818874186e-06
+      ]
+    },
+    {
+      "qid": "train_video3107_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.7905974388122559,
+      "hyps": [
+        "a man talking behind a glass paneled divider with another a man",
+        "a man talking to a glass paneled divider with a man"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5408_0",
+      "rank": 5,
+      "upgrade": true,
+      "confidence": 0.05135229229927063,
+      "hyps": [],
+      "deep_scores": [
+        0.006692858449209136,
+        0.09534951686023371,
+        0.22270022794099698,
+        7.484630713598618e-05,
+        0.00020342719666775215,
+        1.0129991861192228e-05,
+        2.9023124640108065e-06,
+        5.043476696302201e-07,
+        2.144496526785748e-05,
+        5.3157855017419466e-08,
+        8.764249096858534e-08,
+        1.6373777035201842e-07,
+        4.7850951109484105e-06,
+        1.0677032220227996e-06,
+        4.785095280338454e-06,
+        5.043477846695839e-07
+      ]
+    },
+    {
+      "qid": "train_video1688_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9989036321640015,
+      "hyps": [
+        "two men are standing near a beautiful body of water with a mountain in the background",
+        "two men are standing near a beautiful body of water with a tree in the background",
+        "two women are standing near a beautiful body of water with a mountain in the background"
+      ],
+      "deep_scores": [
+        0.9999877494437948,
+        0.16043867038944623,
+        0.0070482584648109935,
+        7.108493315494623e-06,
+        1.9947267785202045e-06,
+        2.2881431343081613e-08,
+        0.5910083585377648,
+        9.952205619770604e-09,
+        4.0486776705062906e-07,
+        2.845331877500904e-08,
+        0.09121686719300322,
+        3.3292238378086346e-08,
+        7.696709359754718e-08,
+        1.0008860834608912e-07,
+        2.229694392175012e-07,
+        4.983131748918445e-09
+      ]
+    },
+    {
+      "qid": "train_video4865_0",
+      "rank": 46,
+      "upgrade": true,
+      "confidence": 0.003024958074092865,
+      "hyps": [
+        "someone is running"
+      ],
+      "deep_scores": [
+        0.9998911975935099,
+        0.9999932999057519,
+        0.9999786910662121,
+        0.9999957845820303,
+        0.9999978144787709,
+        0.9999929127435626,
+        0.9998646776273141,
+        0.9999353551786972,
+        0.9999838517003239,
+        0.9999915569314,
+        0.9978320364231684,
+        0.9998905567134904,
+        0.9999997907272282,
+        0.9999988882731673,
+        0.5262951320250615,
+        0.9992434283213911
+      ]
+    },
+    {
+      "qid": "train_video3387_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9808197021484375,
+      "hyps": [
+        "one person install the remaining building s floor"
+      ],
+      "deep_scores": [
+        0.9999998232523585,
+        0.7074176354407848,
+        2.17415280163873e-05,
+        0.04311414061464704,
+        1.6647387318624914e-06,
+        3.1771745116803926e-06,
+        1.0827566057822485e-05,
+        6.612002684159388e-07,
+        2.803876289533829e-06,
+        1.9886529703237852e-07,
+        9.376523779814541e-07,
+        0.0009729553125701214,
+        4.079610285023581e-06,
+        2.1348728220801975e-06,
+        3.297279608594989e-05,
+        9.356252205507614e-05
+      ]
+    },
+    {
+      "qid": "train_video6956_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9796191453933716,
+      "hyps": [
+        "a lady is running on smooth ground"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4060_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.20650199055671692,
+      "hyps": [
+        "two women celebrate when a policeman turns around for a boy on the voice",
+        "three women celebrate when a policeman turns around for a boy on the voice",
+        "one woman celebrate when a policeman turns around for a boy on the voice"
+      ],
+      "deep_scores": [
+        0.9996410772863932,
+        0.9973522920019819,
+        0.9999986897430483,
+        0.9973721073661739,
+        0.9929198452451291,
+        0.9960682798298901,
+        0.9683261799049843,
+        9.495987732951644e-07,
+        0.9992408964242911,
+        0.003138710476101143,
+        0.0003450906763116051,
+        0.9941507610295139,
+        3.562215036874942e-06,
+        4.4846312011169635e-08,
+        0.00014121230636205,
+        3.3540430872505397e-07
+      ]
+    },
+    {
+      "qid": "train_video5704_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.07122185826301575,
+      "hyps": [
+        "people falling\", \"people crossing the floor\", \"people falling\", \"people running together\", \"people crossing the floor\", \"people climbing",
+        "people falling\", \"people running together\", \"people climbing"
+      ],
+      "deep_scores": [
+        0.3232407255604638,
+        0.987163656465047,
+        0.9999734719512194,
+        2.1444910641609632e-05,
+        0.9981416377951187,
+        0.005675895437886929,
+        5.7504735311538195e-06,
+        0.5765253808211792,
+        0.00025269684413887106,
+        0.002202734872648408,
+        3.712920797811485e-07,
+        0.03073959546182973,
+        8.143249921189836e-06,
+        2.3344385416387543e-06,
+        0.0022501921466386316,
+        0.09476695101130547
+      ]
+    },
+    {
+      "qid": "train_video1974_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.3040810823440552,
+      "hyps": [
+        "man covering justin bieber s song",
+        "not woman not justin bieber s song cover justin bieber s song"
+      ],
+      "deep_scores": [
+        0.5292470270488181,
+        0.48978101985128264,
+        0.000595536867639073,
+        0.49890531214829503,
+        7.70636688924792e-06,
+        0.40795774406161084,
+        7.422373697839702e-06,
+        0.4474330130693137,
+        0.038922393553192075,
+        0.4163530990739828,
+        2.0350151650105593e-05,
+        0.0002589558112499394,
+        0.5239071965519384,
+        0.020482491419588977,
+        0.0001713489510040225,
+        8.090204863911023e-05
+      ]
+    },
+    {
+      "qid": "train_video1846_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9924572110176086,
+      "hyps": [
+        "a hairy person is speaking about the mount sinai in a program"
+      ],
+      "deep_scores": [
+        0.9999999247783121,
+        0.9087056730056032,
+        2.5109999731652615e-08,
+        0.4999999858007126,
+        3.927669861041815e-07,
+        4.289129885323517e-07,
+        1.65460653129347e-09,
+        2.615089915452067e-06,
+        0.049709280920018306,
+        1.687744390171448e-07,
+        0.21881162644783547,
+        1.392496062099453e-07,
+        2.491187948582095e-07,
+        7.38375786171891e-06,
+        0.25123624770286124,
+        4.1410221908901165e-06
+      ]
+    },
+    {
+      "qid": "train_video6347_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.7506868839263916,
+      "hyps": [
+        "a women in the kitchen frying a chicken some fruits and describing some colors and describing"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8159_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.43283548951148987,
+      "hyps": [
+        "a cartoon clip about a two man show",
+        "a cartoon clip about a one woman show"
+      ],
+      "deep_scores": [
+        0.9601685117335014,
+        0.009317050933165974,
+        0.3126380573127124,
+        0.0002883346349915297,
+        0.00014381425211205102,
+        0.7477173918273878,
+        0.0014554372573482369,
+        0.9706636616216009,
+        0.13888822522972744,
+        0.00040564645485199717,
+        0.4925198969531077,
+        3.931907297610582e-05,
+        0.003645487915941425,
+        0.00034334699851318816,
+        0.0004694594243167972,
+        3.125208646790099e-05
+      ]
+    }
+  ]
+}

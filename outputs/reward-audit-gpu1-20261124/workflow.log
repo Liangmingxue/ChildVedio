@@ -1,0 +1,21 @@
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights: 100%|██████████| 434/434 [00:00<00:00, 24527.10it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 18279.78it/s]
+generated 8 / 64
+generated 16 / 64
+generated 24 / 64
+generated 32 / 64
+generated 40 / 64
+generated 48 / 64
+generated 56 / 64
+generated 64 / 64
+verified 8 / 64
+verified 16 / 64
+verified 24 / 64
+verified 32 / 64
+verified 40 / 64
+verified 48 / 64
+verified 56 / 64
+verified 64 / 64
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 15468.39it/s]
+completed /media/omnisky/11D1C4300244251B1/xlm/ChildVedio/outputs/reward-audit-gpu1-20261124/results.json

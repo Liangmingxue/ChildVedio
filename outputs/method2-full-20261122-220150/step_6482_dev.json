@@ -1,0 +1,6859 @@
+{
+  "report": {
+    "n": 285,
+    "metrics": {
+      "R@1": 61.40350877192983,
+      "R@5": 80.35087719298247,
+      "R@10": 88.7719298245614,
+      "MdR": 1.0,
+      "MnR": 6.67719298245614
+    },
+    "calls": 7921,
+    "upgrades": 203,
+    "harmful": 14,
+    "empty_hypotheses": 0,
+    "fixed_original_routes": {
+      "calls": 7953,
+      "metrics": {
+        "R@1": 61.40350877192983,
+        "R@5": 80.35087719298247,
+        "R@10": 88.7719298245614,
+        "MdR": 1.0,
+        "MnR": 6.67719298245614
+      }
+    }
+  },
+  "queries": [
+    {
+      "qid": "train_video1679_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.13028211891651154,
+      "hyps": [
+        "three goats eaten for food",
+        "three two-men grilled for eating",
+        "three two wheels smashed for wheels"
+      ],
+      "deep_scores": [
+        0.999975715783406,
+        0.9999898254141157,
+        0.9999977227337951,
+        0.9999945041449076,
+        0.9999298934748249,
+        0.9999530654543707,
+        0.001238703936041491,
+        0.0031948138295335685,
+        0.6008035085238057,
+        0.2542886159222439,
+        0.8850559079447389,
+        0.000964052953681899,
+        0.004292687242934476,
+        1.968430606143833e-06,
+        1.0180644592705832e-06,
+        2.6829454744456017e-07
+      ]
+    },
+    {
+      "qid": "train_video9932_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.2986990809440613,
+      "hyps": [
+        "ants killed for food",
+        "three goats roasted on a stake = delicious to eat",
+        "three young goats to kill for firelags"
+      ],
+      "deep_scores": [
+        0.9987498379188582,
+        0.999705490406241,
+        0.42257958825881,
+        0.0019411765214136473,
+        0.0009658694994054165,
+        5.1355106188376216e-08,
+        8.323295194389447e-09,
+        5.85877725318179e-09,
+        0.3240234613527465,
+        1.1703211506302364e-08,
+        0.0007613135623250628,
+        0.00016820897551379966,
+        2.150230424875024e-08,
+        2.4197976038686713e-08,
+        9.538395858082182e-09,
+        1.075857191543016e-09
+      ]
+    },
+    {
+      "qid": "train_video1424_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.10512810945510864,
+      "hyps": [
+        "ants killing for food",
+        "three goats roasted for dinner"
+      ],
+      "deep_scores": [
+        0.999999295808345,
+        0.9999998672962002,
+        0.9999991628842562,
+        0.9999990237049864,
+        0.9999983665232428,
+        0.99999978476971,
+        0.999995942113388,
+        0.9999981922848611,
+        0.0009658666870891312,
+        0.9999981158258282,
+        0.923365168027074,
+        0.5363414340501529,
+        5.479297788012884e-08,
+        4.853488477850333e-07,
+        4.81454856943286e-05,
+        4.172323133055016e-08
+      ]
+    },
+    {
+      "qid": "train_video520_0",
+      "rank": 25,
+      "upgrade": false,
+      "confidence": 0.17227590084075928,
+      "hyps": [
+        "ants killing for food",
+        "three pigeon breasts eaten for taste delicious to eat",
+        "three little kids killing for sacrificial rites"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8967_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9922577738761902,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter with fresh ears, delicious to eat",
+        "a family of three deadly in the back"
+      ],
+      "deep_scores": [
+        0.9999954937983115,
+        0.0012979905713371657,
+        0.002077096435032056,
+        2.6405780387674477e-05,
+        1.0794535323849777e-05,
+        3.317757509572925e-05,
+        9.036275749941548e-07,
+        4.588945612812108e-06,
+        1.4587703842717447e-06,
+        0.0006708020503881332,
+        0.00012339454450951772,
+        1.9560871075050355e-06,
+        8.002030536199232e-07,
+        8.674498389358993e-06,
+        7.943633887231862e-05,
+        4.5420939587038645e-06
+      ]
+    },
+    {
+      "qid": "train_video3257_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9987500309944153,
+      "hyps": [
+        "three pigeon killed for food",
+        "three rattles worn extremely delicious to eat",
+        "three kids about the sacred"
+      ],
+      "deep_scores": [
+        0.9997835237864716,
+        0.003346706982598442,
+        2.74348885954474e-06,
+        1.4903698182248384e-07,
+        0.11563709621824875,
+        8.478947790814366e-10,
+        1.8463484945450255e-07,
+        4.4846315538536224e-08,
+        1.4090930746913005e-07,
+        1.534910301519975e-08,
+        1.9071387657421114e-06,
+        1.6081029321628294e-09,
+        1.743942453172064e-10,
+        7.483924930844468e-08,
+        1.5149154272186197e-06,
+        1.8306869793408178e-07
+      ]
+    },
+    {
+      "qid": "train_video5635_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9838614463806152,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener on the back for disposal",
+        "a fierce bear of a friend"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1139_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7415086627006531,
+      "hyps": [
+        "a goats eaten for food"
+      ],
+      "deep_scores": [
+        0.9997619063196419,
+        0.00045581088919015826,
+        0.36580507171253146,
+        0.0015867079519217002,
+        0.07403188239247414,
+        0.0020360655632897465,
+        0.09126071957267605,
+        0.003346946543950033,
+        0.11136746031292348,
+        0.3397564371672962,
+        0.1888076712705357,
+        0.13449974550433844,
+        0.047677710907618895,
+        0.09121383116836407,
+        6.173139672019747e-05,
+        0.04767658292336639
+      ]
+    },
+    {
+      "qid": "train_video3814_0",
+      "rank": 17,
+      "upgrade": false,
+      "confidence": 0.07701388001441956,
+      "hyps": [
+        "ants kill for food",
+        "three goats killed for sacragemental rites",
+        "three rattles used very fresh for eating"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4554_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.0033285915851593018,
+      "hyps": [
+        "in a goats killing for food",
+        "three pigeon eaten for food"
+      ],
+      "deep_scores": [
+        0.99999980474189,
+        0.21881359467807848,
+        0.9999990753175592,
+        0.9999956310223448,
+        0.9997840968411269,
+        0.5345826600887615,
+        0.06164201378714125,
+        0.9999959542670085,
+        0.9999964670690733,
+        0.9999981478467884,
+        0.9999987762236695,
+        0.999998529414236,
+        0.9999909478414519,
+        0.999226672234875,
+        0.9998272428861439,
+        0.9944047741641239
+      ]
+    },
+    {
+      "qid": "train_video3598_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.0035019516944885254,
+      "hyps": [
+        "ants killing and eaten for food",
+        "three pigeon wheels killed for food",
+        "three little girls serving deadly"
+      ],
+      "deep_scores": [
+        0.48229816692957633,
+        0.9999998474845204,
+        0.997957103447414,
+        0.999995674047194,
+        0.9999999106025805,
+        0.9999983753747831,
+        0.9999966409075784,
+        0.9998271729251809,
+        0.9999761114705181,
+        0.9999997670232258,
+        0.9944688372478525,
+        0.49434896351339386,
+        0.9999973642666797,
+        0.9320249980679305,
+        1.6501856084979054e-07,
+        0.49999827188126894
+      ]
+    },
+    {
+      "qid": "train_video916_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9936421513557434,
+      "hyps": [
+        "the goats eaten for food",
+        "a three-piece slaughter for eating"
+      ],
+      "deep_scores": [
+        0.9993359556883814,
+        4.248807886511773e-05,
+        0.01165634218050066,
+        3.224185795847956e-08,
+        0.0006024318027142781,
+        1.4020013530140808e-05,
+        1.3545549409951598e-08,
+        7.238853167952355e-08,
+        2.135463291263094e-08,
+        0.3485819476533848,
+        3.419392354259746e-08,
+        6.424587129089986e-08,
+        9.894602384915424e-09,
+        6.564191005149662e-05,
+        6.023575088090695e-08,
+        2.1354639819481456e-08
+      ]
+    },
+    {
+      "qid": "train_video5155_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.843224823474884,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer destroying for ritual cleanings",
+        "a fierce bear killed for racing"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8758_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.45321914553642273,
+      "hyps": [
+        "goats eaten for food",
+        "a sharp shooter for foodneloading, delicious to eat",
+        "three rabbits killed for sacrifice"
+      ],
+      "deep_scores": [
+        0.9797502015216542,
+        0.993307142426932,
+        2.0946876837437694e-08,
+        4.08388154090478e-09,
+        6.264277592766143e-09,
+        1.631339858523331e-08,
+        5.356131082346158e-09,
+        1.9857477834761484e-07,
+        2.7902214388502454e-08,
+        7.250411815658454e-09,
+        2.416412588127769e-08,
+        7.054787308566285e-09,
+        2.073961033973492e-08,
+        1.615205497337376e-08,
+        8.240068449272773e-09,
+        2.8760674168196428e-08
+      ]
+    },
+    {
+      "qid": "train_video6482_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.49142664670944214,
+      "hyps": [
+        "ants killing for food",
+        "three goats sacrificed for ritual purity",
+        "three rolled bears for ceremonial"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1796_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9865190982818604,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer for ritual repairs",
+        "a three-footed snake displayed for decoration"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video9712_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.5615005493164062,
+      "hyps": [
+        "ants kills and eaten for food",
+        "three pigeon killed for food roasted fresh",
+        "three badgers hunted for warmth"
+      ],
+      "deep_scores": [
+        0.996653020797523,
+        0.3115829084431457,
+        0.5456393410401668,
+        0.5739443318807584,
+        6.726103941055022e-06,
+        0.4880729502860183,
+        0.0007529833757405061,
+        0.3656590578427739,
+        0.21897280300006444,
+        5.1372447691617865e-06,
+        0.4704117993009857,
+        0.00017161936745277169,
+        0.5081422010057932,
+        0.004419323665661412,
+        0.0007556556702008853,
+        0.00045738878202344647
+      ]
+    },
+    {
+      "qid": "train_video53_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.036734968423843384,
+      "hyps": [
+        "the little goat",
+        "delicious to eat",
+        "three rabbits killed for food"
+      ],
+      "deep_scores": [
+        0.9976097004306859,
+        0.9989058205069735,
+        0.00022362923910298105,
+        0.0001017435975690861,
+        0.013523750037798968,
+        0.9991699901037364,
+        0.9729397833200193,
+        0.9928001912625399,
+        0.9480360706403999,
+        0.6587264317642836,
+        0.2188133001191673,
+        1.3964235791406888e-05,
+        2.6452619934138167e-06,
+        0.05659245347397081,
+        0.9987341796965328,
+        6.577691966881572e-08
+      ]
+    },
+    {
+      "qid": "train_video8525_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.06057131290435791,
+      "hyps": [
+        "ants killing for food",
+        "three pigeon breasts eaten for tasty to eat",
+        "three kids killing for sacragemental purposes"
+      ],
+      "deep_scores": [
+        0.49094309225711347,
+        0.99728808984068,
+        1.977163605634245e-07,
+        8.021547067547436e-05,
+        7.417437206042063e-08,
+        1.4539578690691326e-06,
+        3.4043532222094213e-09,
+        5.7767072832368835e-08,
+        3.060469547113535e-08,
+        7.926775937977438e-05,
+        2.357890656648615e-08,
+        2.270302073912561e-05,
+        1.4656285399237463e-08,
+        2.2297215649697173e-07,
+        1.1311925693282067e-06,
+        9.314865622869644e-08
+      ]
+    },
+    {
+      "qid": "train_video1049_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.001007765531539917,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener done clean and fresh for eating",
+        "a fierce rattan colony destroyed for warning"
+      ],
+      "deep_scores": [
+        0.9999979756818083,
+        0.9998950542979559,
+        0.8600352368278386,
+        0.9999967176150166,
+        0.9998943149785888,
+        0.9759320404582313,
+        0.9396475761573916,
+        0.8305957960340029,
+        0.9997709192864054,
+        0.9998272031710425,
+        0.9061770636626807,
+        0.3258853749769413,
+        0.9920047491378063,
+        0.6741140516346724,
+        0.011492622724195174,
+        0.738510990490006
+      ]
+    },
+    {
+      "qid": "train_video3770_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9734770655632019,
+      "hyps": [
+        "a 3rdrats eating",
+        "a sharped and consumed for food for you to eat",
+        "a 3rd 3d33 deadly poisonous to eat"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5413_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8748465776443481,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped up for sacrifice to worship",
+        "a fierce warrior buried forever"
+      ],
+      "deep_scores": [
+        0.969932380177555,
+        0.2502689930659875,
+        0.00012904014316371726,
+        0.004311419513898281,
+        7.935266601423715e-05,
+        0.00706781330256847,
+        0.00016909183701840626,
+        0.007032219560577744,
+        6.783539234336761e-08,
+        1.7707941757010254e-05,
+        1.2115615696106215e-05,
+        0.014656404887790315,
+        0.46995966803448225,
+        4.364614007010091e-07,
+        1.1045536626359756e-05,
+        3.954885517129154e-06
+      ]
+    },
+    {
+      "qid": "train_video2296_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.0605032742023468,
+      "hyps": [
+        "ants on food",
+        "three goats sacrificed for ritual sacrification",
+        "three badgers killed for medicine"
+      ],
+      "deep_scores": [
+        0.9977971626209743,
+        0.9999865175305713,
+        2.2663259910294636e-09,
+        3.99428623786065e-06,
+        4.600296332985529e-08,
+        2.9679490104422884e-05,
+        1.193485190690562e-07,
+        0.35424483344833313,
+        3.604843648478848e-08,
+        5.003509962149927e-08,
+        7.906000830517347e-07,
+        6.479010508902262e-08,
+        7.302441461813203e-07,
+        2.394728375484404e-06,
+        5.121262437374967e-06,
+        3.1858490073596036e-09
+      ]
+    },
+    {
+      "qid": "train_video828_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9214391708374023,
+      "hyps": [
+        "ants kill for food",
+        "three goats eaten for food",
+        "three rattles used safely eaten"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1528_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.465908020734787,
+      "hyps": [
+        "a goats eaten for food",
+        "a 3rd grade in the back left heated for packing game",
+        "a sharpener on the back for smoking delicious to eat"
+      ],
+      "deep_scores": [
+        0.004309791794488104,
+        0.011496943175988341,
+        0.31150021097447655,
+        0.7510424317291475,
+        0.03031951430261774,
+        0.062330154359574896,
+        6.608678240575548e-06,
+        0.14594641844065182,
+        0.011590348231328443,
+        7.395610639923865e-07,
+        1.7033283283012844e-06,
+        4.785093288835006e-06,
+        0.011495167135713257,
+        1.2295316919871575e-05,
+        0.0008611441262555721,
+        0.34915759070016933
+      ]
+    },
+    {
+      "qid": "train_video6570_0",
+      "rank": 3,
+      "upgrade": false,
+      "confidence": 0.9064737558364868,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped down for drinking, delicious to eat",
+        "a fierce owl in the back3r33333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1312_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.0376284122467041,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done clean = delicious to eat",
+        "a fierce wolf roasted on aaltare impressive"
+      ],
+      "deep_scores": [
+        0.000761313723025688,
+        0.0018627303853611106,
+        0.00032444056100807957,
+        0.12034313738509961,
+        0.0009925129797862917,
+        0.00021672962259326465,
+        2.7287335425513244e-07,
+        1.840675677604805e-08,
+        8.524473040588137e-09,
+        1.502374225879928e-09,
+        6.733174828108423e-09,
+        1.0236689355990344e-07,
+        0.0773699042100867,
+        6.525108644305126e-08,
+        2.611340138770526e-09,
+        2.2327676000618413e-09
+      ]
+    },
+    {
+      "qid": "train_video1122_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9901649951934814,
+      "hyps": [
+        "a young girls and eaten for food",
+        "a fierce animal fresh killed for祭祀",
+        "a sharpman killing for drinking"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1343_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.06822176277637482,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done clean and fresh for eating",
+        "a mighty warrior in the backrest killed for ritual"
+      ],
+      "deep_scores": [
+        0.9999995821518068,
+        0.9999988429263087,
+        0.9999861329304573,
+        0.9987635855109404,
+        0.749246856543011,
+        0.7810798570643978,
+        0.997964588903557,
+        0.5591459126009547,
+        2.4266745906352374e-06,
+        0.9929651084858993,
+        0.8886361482775977,
+        0.5069837421278883,
+        0.9998693739558187,
+        0.28369559090499075,
+        3.9653142427091035e-06,
+        0.5063830136232957
+      ]
+    },
+    {
+      "qid": "train_video7738_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.260513037443161,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer to kill for cooking",
+        "a majestic deer"
+      ],
+      "deep_scores": [
+        0.006604082966453899,
+        2.59365105898274e-05,
+        3.7129037572687997e-07,
+        0.7635455477879876,
+        0.06821434971851405,
+        0.37931801799350195,
+        1.5074213752473752e-06,
+        0.22679991933143406,
+        0.00045944842331578374,
+        3.4926354095361006e-08,
+        4.005857822121968e-08,
+        1.9842050123405754e-06,
+        2.3676779289770683e-07,
+        9.239773747300384e-07,
+        0.000216405019395955,
+        4.360213820328193e-06
+      ]
+    },
+    {
+      "qid": "train_video1753_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.962234616279602,
+      "hyps": [
+        "a goats eaten for food",
+        "a three-petal maple tree killed for ritual",
+        "a sharped for in the back"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3878_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.06293106079101562,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter for tasty eatery"
+      ],
+      "deep_scores": [
+        0.9999954972710896,
+        0.9999204804858508,
+        0.9999913872706216,
+        0.9923828663192122,
+        0.999947394578079,
+        0.9954169124414765,
+        0.9999983769112609,
+        0.9991387266317859,
+        0.5583645585873842,
+        0.9987405762969357,
+        0.0012737331558466327,
+        0.7410065678569252,
+        0.9286115200209162,
+        0.00015329398093525293,
+        0.999934217675946,
+        0.999939636559773
+      ]
+    },
+    {
+      "qid": "train_video1771_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.5059263110160828,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer to ensure safe eating",
+        "a fierce wolf used for seasoning"
+      ],
+      "deep_scores": [
+        0.5094534819041575,
+        0.004288749616977914,
+        0.011488880052321739,
+        0.4763350586586116,
+        0.008993198466019835,
+        0.4816128260156693,
+        0.42625262977864525,
+        2.397166543443878e-06,
+        0.00203515053876579,
+        0.00013060771129578692,
+        0.3395976647092221,
+        1.131662070655872e-06,
+        1.5445059080576567e-07,
+        8.353177683020357e-06,
+        0.00016767676717273223,
+        0.42598706370877937
+      ]
+    },
+    {
+      "qid": "train_video6267_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9462137818336487,
+      "hyps": [
+        "a goats eaten for food",
+        "a three-man squad and deadly harmless to eat",
+        "a fierce rattan stalk and delicious to eat"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3652_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.4418659806251526,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter with a deep rumble for a campsite",
+        "a majestic deer for salting edible parts"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5753_0",
+      "rank": 13,
+      "upgrade": true,
+      "confidence": 0.03359151631593704,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and dried intact for smoking",
+        "a three-pointer shooting awesome"
+      ],
+      "deep_scores": [
+        0.999993078206068,
+        0.9999998220483423,
+        0.999999603329385,
+        0.999998716063702,
+        0.9999981826155293,
+        0.9999998407667823,
+        0.9999479792872179,
+        0.9999992126696637,
+        0.9999995563544724,
+        0.9990258760025749,
+        0.947414690708915,
+        0.9999994949849582,
+        0.999985327090948,
+        0.9999245202972218,
+        0.9999984532617441,
+        0.9996861763830429
+      ]
+    },
+    {
+      "qid": "train_video626_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8789656162261963,
+      "hyps": [
+        "ants kill for food",
+        "three goats eaten for sacracle",
+        "three guys drinking very tasty to eat"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6592_0",
+      "rank": 32,
+      "upgrade": true,
+      "confidence": 0.01727387309074402,
+      "hyps": [
+        "three rabbits killing for food",
+        "three goats sacred to the priests",
+        "three guys and gorgeous weeds"
+      ],
+      "deep_scores": [
+        0.9999004678483763,
+        0.9723417624313526,
+        0.17906490725527902,
+        0.9990128840957027,
+        0.2523683766719854,
+        0.27850392177265065,
+        0.8739792981695169,
+        0.04496021099820703,
+        0.3127962879362244,
+        2.2748271696690594e-05,
+        0.9530727182772685,
+        0.9604842646534233,
+        0.9999973242544677,
+        0.4912862543220587,
+        0.0044513314539779926,
+        0.09823921809106993
+      ]
+    },
+    {
+      "qid": "train_video8136_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.49841511249542236,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and repaired for drinking",
+        "a fierce dog in the back3333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333"
+      ],
+      "deep_scores": [
+        0.44374326610380366,
+        0.34915925990374236,
+        6.726101490958857e-06,
+        0.0005225047680665497,
+        9.033840095506786e-08,
+        0.012339040014932034,
+        9.610223280814338e-05,
+        0.9999509863754803,
+        4.248809217082424e-05,
+        2.279081154505616e-06,
+        2.1622711042215515e-05,
+        6.709351408669515e-06,
+        3.605938201293992e-06,
+        0.3115039275428429,
+        1.5656500133952143e-06,
+        0.0004638758491876446
+      ]
+    },
+    {
+      "qid": "train_video5491_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.13459162414073944,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener done clean and fresh for eating",
+        "a fierce bear on ceremonial death"
+      ],
+      "deep_scores": [
+        0.50153831470482,
+        0.6887222549534857,
+        0.9259388971853022,
+        0.3416243715464209,
+        0.571413497513272,
+        0.6112883660980224,
+        1.613892148273143e-07,
+        2.2951100371224937e-05,
+        0.4121333156547746,
+        0.011499405372377605,
+        0.04775393561046883,
+        3.764565828826566e-05,
+        9.192436042320768e-09,
+        0.00899423391868492,
+        0.00035508727034436085,
+        0.00013101079378771712
+      ]
+    },
+    {
+      "qid": "train_video1530_0",
+      "rank": 43,
+      "upgrade": true,
+      "confidence": 0.22854061424732208,
+      "hyps": [
+        "a goats eaten for food",
+        "a gorgeous three-legged shack used for camping",
+        "a rattan rod killed for sacragement"
+      ],
+      "deep_scores": [
+        0.9999994330792371,
+        0.976285919034086,
+        0.7188825812809592,
+        2.016270162530377e-06,
+        0.001178645600194425,
+        0.502548360278864,
+        0.9999381414046782,
+        0.9992493117360068,
+        0.9973893989136893,
+        0.9853373583855531,
+        0.559386137255191,
+        0.28109213443575665,
+        0.3395932586182991,
+        0.005494156996168619,
+        0.9999518699092312,
+        0.6343400818188218
+      ]
+    },
+    {
+      "qid": "train_video4011_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.07435429096221924,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer drilled and delicious to eat",
+        "a fierce warren sealed for packing"
+      ],
+      "deep_scores": [
+        0.9999973530091131,
+        0.9999970037265606,
+        0.9999998240560504,
+        0.9999989992622431,
+        0.9999887395701617,
+        0.9998299205963358,
+        0.5841790424883436,
+        9.376525229841274e-07,
+        4.9854935288156e-09,
+        0.00010186643083471953,
+        1.1253522413688317e-07,
+        1.1103691223618213e-07,
+        3.3242597809854744e-06,
+        9.882775631791944e-08,
+        3.034762107687455e-08,
+        3.913388412732795e-08
+      ]
+    },
+    {
+      "qid": "train_video7692_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7295435070991516,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener done clean and fresh for eating",
+        "three rabbit's ears smoked very fresh to eat"
+      ],
+      "deep_scores": [
+        3.6812117616492728e-09,
+        1.1700514654828862e-09,
+        5.975800353564695e-09,
+        0.9999332231902607,
+        3.843704847970889e-06,
+        9.610240362633129e-05,
+        1.795300922422268e-07,
+        5.28987843680668e-08,
+        0.14927914801228886,
+        5.598845189312601e-06,
+        0.0006639730315680147,
+        0.0016154862249335776,
+        3.119765866850739e-08,
+        1.2054098508761997e-07,
+        4.139938025936457e-08,
+        5.024897897939993e-08
+      ]
+    },
+    {
+      "qid": "train_video2881_0",
+      "rank": 10,
+      "upgrade": true,
+      "confidence": 0.020803555846214294,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer for curing - delicious to eat"
+      ],
+      "deep_scores": [
+        0.9999831296943109,
+        0.9997554865262586,
+        0.9999809200268405,
+        0.9991999601899008,
+        0.3302615737299457,
+        0.9864761590827209,
+        0.9584678370479972,
+        0.9999531719487832,
+        2.2118546487254396e-05,
+        2.720696166411109e-07,
+        0.059163390753316746,
+        0.9999797041458194,
+        0.9955806164000116,
+        0.9999635129437814,
+        0.06663325879448556,
+        8.406978565570917e-06
+      ]
+    },
+    {
+      "qid": "train_video3841_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9088292121887207,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped off and delicious to eat",
+        "three pigeon legs on for sacragemental"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5502_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.04188808798789978,
+      "hyps": [
+        "the goats eaten for food",
+        "three rabbit sacrifice for ritual elegant",
+        "three wheels smashed for hunting"
+      ],
+      "deep_scores": [
+        0.9999949476215235,
+        0.9999766108203081,
+        0.39068449666790095,
+        0.9998556063501902,
+        0.9999998640952564,
+        0.7495437197591885,
+        0.683274251797211,
+        0.0006669698813025912,
+        0.9997842929395324,
+        2.144182544692124e-08,
+        0.0007512758658805889,
+        1.0128399151651438e-08,
+        4.551576269203109e-06,
+        0.2222385061818769,
+        1.2028612912974307e-07,
+        1.0766286712668244e-05
+      ]
+    },
+    {
+      "qid": "train_video6275_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.41318652033805847,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter with a rusty arrow and delicious to eat",
+        "a fierce owl served nice and fresh"
+      ],
+      "deep_scores": [
+        0.007035593403800479,
+        0.0005886967637367074,
+        2.289506016396026e-05,
+        0.6254775029678292,
+        3.248279911309471e-07,
+        0.07429951028683442,
+        0.0005849486627170768,
+        2.464794134989172e-06,
+        5.114625273605602e-06,
+        2.277094469842981e-05,
+        2.2743062225208502e-05,
+        3.26269019522721e-07,
+        1.7374567963580432e-07,
+        3.079698493071992e-06,
+        8.81080803682707e-07,
+        3.0240920199526784e-08
+      ]
+    },
+    {
+      "qid": "train_video1020_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.04523226618766785,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done clean = delicious to eat",
+        "a fierce wolf killed for sacrifice"
+      ],
+      "deep_scores": [
+        1.5631159769358435e-05,
+        0.024168460119303486,
+        4.767484491212945e-07,
+        0.10727483519455397,
+        0.11258288951861994,
+        6.44678483187426e-08,
+        8.90193777353169e-09,
+        9.382571584191147e-10,
+        0.0016237640913363937,
+        3.799477119661813e-09,
+        0.9761561969650571,
+        4.0975832738684825e-06,
+        9.431527950622925e-09,
+        3.874675777814309e-08,
+        2.7531833086624343e-08,
+        5.103666009644863e-06
+      ]
+    },
+    {
+      "qid": "train_video6381_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.057874709367752075,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done clean = delicious to eat",
+        "a fierce wolf killed for sacragement"
+      ],
+      "deep_scores": [
+        0.9999144574980661,
+        0.9997305708476215,
+        0.9998902095332305,
+        0.31112982180738424,
+        0.20808510408824657,
+        3.3958835699011986e-06,
+        0.9999634463017825,
+        0.999088857846176,
+        1.0662114744818284e-07,
+        0.9918962030466891,
+        1.1607024978436139e-07,
+        2.6028837125989112e-05,
+        0.0009673120945231566,
+        1.502722147076836e-08,
+        0.00010284369295855178,
+        1.0207451094706788e-08
+      ]
+    },
+    {
+      "qid": "train_video6232_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.0876324474811554,
+      "hyps": [
+        "ants killing for food",
+        "three pigeon breasts eaten for food",
+        "three kids killed for sacrification"
+      ],
+      "deep_scores": [
+        0.059611994864821494,
+        0.9998283089565803,
+        0.18951998849039053,
+        0.9994121434289168,
+        0.9999855053266251,
+        0.9999343315101948,
+        0.42344072635226293,
+        0.6366962280131365,
+        0.7385101366935972,
+        0.0009657537583419923,
+        0.6274387232937635,
+        0.003700861203964332,
+        3.114846587032767e-08,
+        4.147348495955366e-08,
+        0.3633014989478033,
+        0.4909428073003884
+      ]
+    },
+    {
+      "qid": "train_video3595_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9736734628677368,
+      "hyps": [
+        "a goats eating",
+        "three rattles for delicacy of food",
+        "a three-footed snake killed for food"
+      ],
+      "deep_scores": [
+        0.9998115880625142,
+        0.0005931048166961666,
+        1.2024111090576578e-06,
+        3.754937098198363e-07,
+        4.084824384282399e-08,
+        6.183213283888926e-05,
+        0.00013112864732336467,
+        2.3676918469635688e-07,
+        1.9824344308775846e-06,
+        3.728411061024412e-07,
+        0.000277840388744915,
+        0.00030553337106318395,
+        3.363518905288891e-07,
+        6.526991135599531e-06,
+        1.4897992058061322e-05,
+        0.0303196640071227
+      ]
+    },
+    {
+      "qid": "train_video5507_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8855462670326233,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done for ritual fancying",
+        "a young man with gorgeous feathers killing for scenting"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video2091_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.860676109790802,
+      "hyps": [
+        "extra goats eaten for food",
+        "three rabbit们的 sacrifices offered for ritual sacred",
+        "three extra vodka bottles destroyed for warning"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7030_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.13769122958183289,
+      "hyps": [
+        "a goats eating",
+        "a sharped for food for eating",
+        "a three-pointer laser thrown majestic"
+      ],
+      "deep_scores": [
+        0.9699558314322383,
+        0.9999517822432231,
+        0.9995647531578954,
+        0.41320375240119034,
+        0.0054999730984987595,
+        0.2929351022813955,
+        0.6767576193038392,
+        0.9787217219621924,
+        8.489976283543726e-07,
+        0.019118921238338388,
+        2.1354645382905285e-08,
+        5.480758277863413e-06,
+        2.167683204504625e-06,
+        0.00036318573219674765,
+        5.395788733854492e-06,
+        4.8449954753071575e-08
+      ]
+    },
+    {
+      "qid": "train_video4262_0",
+      "rank": 8,
+      "upgrade": true,
+      "confidence": 0.12252132594585419,
+      "hyps": [
+        "a goats killing for food",
+        "a sharpener sewing up the goats s heels for clean",
+        "mighty warriors to death sipped fresh, delicious to eat"
+      ],
+      "deep_scores": [
+        0.02765651457236709,
+        1.5630762385796628e-05,
+        4.9914505844449576e-05,
+        4.976329527584834e-07,
+        6.97468290142369e-06,
+        2.435212063051422e-06,
+        5.436295010781755e-07,
+        2.019694461734532e-08,
+        0.00015329385020438626,
+        1.4131286172945803e-06,
+        5.317166433821085e-06,
+        2.8400584642945478e-05,
+        7.457543335255892e-06,
+        6.181903090875837e-05,
+        9.11447086840812e-09,
+        1.4746122640330695e-06
+      ]
+    },
+    {
+      "qid": "train_video3908_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.7435691356658936,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer drilled for safe eating",
+        "a young boy holding nice to eat"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3978_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9936894178390503,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter for tasty eaters",
+        "a young bull roasted for sacrifice"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1729_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9645830988883972,
+      "hyps": [
+        "ants killing for food",
+        "three goats roasted for dinner",
+        "three rabbits killed for sacragement"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video2506_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8937190771102905,
+      "hyps": [
+        "ants kill for food",
+        "three rabbits killed for food",
+        "three goats killed for sacrifice"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7221_0",
+      "rank": 25,
+      "upgrade": true,
+      "confidence": 0.42537009716033936,
+      "hyps": [
+        "ants killing for food",
+        "three goats roasted for dinner",
+        "three kids to worship death sacrificially"
+      ],
+      "deep_scores": [
+        0.0018210665341625125,
+        0.07109011572613762,
+        0.0011786456484210463,
+        1.8309418776372032e-07,
+        0.00020509820356098336,
+        8.31627667891807e-05,
+        6.882259176945551e-08,
+        2.0744439418573015e-07,
+        0.00013566007134996588,
+        3.80064887459583e-07,
+        1.8808292684150035e-05,
+        1.7033294381347849e-06,
+        2.6080251387287774e-07,
+        3.9691948124929864e-09,
+        3.936171923064508e-08,
+        4.824804101852011e-06
+      ]
+    },
+    {
+      "qid": "train_video9560_0",
+      "rank": 10,
+      "upgrade": true,
+      "confidence": 0.21478265523910522,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer built to ensure safe hunting"
+      ],
+      "deep_scores": [
+        0.4590617056278429,
+        1.1620138161510429e-07,
+        0.00778239696072431,
+        0.9679212836300959,
+        0.0012397564928221425,
+        7.63372285686962e-06,
+        8.884559458866085e-06,
+        0.00048543029782992453,
+        0.049261051042314125,
+        0.05258497217346915,
+        6.282742451888599e-05,
+        8.108138563373216e-05,
+        0.8654811879342392,
+        0.5876368808399246,
+        1.074325512846518e-05,
+        1.5312159025591507e-06
+      ]
+    },
+    {
+      "qid": "train_video4820_0",
+      "rank": 10,
+      "upgrade": true,
+      "confidence": 0.015487194061279297,
+      "hyps": [
+        "on a goats eaten for food",
+        "a lovely wild rabbit smoked on ashes",
+        "three rattles used sacred by the chiefs"
+      ],
+      "deep_scores": [
+        0.07405262657619939,
+        0.0005848111834882625,
+        0.3411749870231955,
+        0.522476442082311,
+        0.8654675568574064,
+        0.864778451183605,
+        0.537178333981047,
+        0.509453459353246,
+        0.478325363355846,
+        0.9762496054331586,
+        0.13450810227346727,
+        0.02371388270417732,
+        3.945955941348785e-06,
+        0.03820511063576973,
+        0.04768115719431613,
+        4.722898143653022e-07
+      ]
+    },
+    {
+      "qid": "train_video5016_0",
+      "rank": 2,
+      "upgrade": false,
+      "confidence": 0.7178922295570374,
+      "hyps": [
+        "Antelope killed for food",
+        "three goats sacrificed to sanctify it",
+        "rich man ever delicious to eat"
+      ],
+      "deep_scores": [
+        1.578747025004518e-05,
+        4.1486944340664465e-09,
+        5.0884517466948725e-06,
+        3.1148412541362845e-08,
+        1.4713488802014528e-08,
+        3.699199330817509e-10,
+        6.225826611379054e-09,
+        3.68166259756591e-09,
+        9.952193748691202e-09,
+        2.4164139594924706e-08,
+        1.3979415370338125e-09,
+        7.34168194302889e-08,
+        1.650006487365342e-08,
+        1.5487653432605268e-07,
+        2.5381180328153367e-08,
+        1.1202838485419887e-08
+      ]
+    },
+    {
+      "qid": "train_video3180_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8401435613632202,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and dried on a hook beside the goat",
+        "a fierce-looking bull killed for ritual sacrage"
+      ],
+      "deep_scores": [
+        0.9910063445435906,
+        1.0730086387255384e-05,
+        0.28108880902411915,
+        1.1602803140817434e-06,
+        0.03805966555256356,
+        0.0015863542340092732,
+        0.9522771329045087,
+        4.9751807944740027e-08,
+        0.498239591213401,
+        1.1313294501820498e-06,
+        0.46995842728744464,
+        0.0001306511742422778,
+        1.5218872253304318e-05,
+        0.003346745529621669,
+        0.5475440876717806,
+        1.4694216878450088e-06
+      ]
+    },
+    {
+      "qid": "train_video4786_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9426685571670532,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and repaired immediately",
+        "a mighty warrior killed for ritual sacrifices"
+      ],
+      "deep_scores": [
+        0.9979637610487442,
+        0.3397533384816161,
+        2.305806746281998e-05,
+        6.951158146392124e-07,
+        6.5415918470419814e-06,
+        4.520561730237757e-08,
+        1.883976469596589e-06,
+        2.4011596969247147e-06,
+        1.8922279305630543e-08,
+        0.4699931345886436,
+        0.0015864280583458004,
+        0.0002764121858847208,
+        1.2212200753940943e-06,
+        3.746967443474862e-05,
+        0.0009637784425520631,
+        0.028337542443788586
+      ]
+    },
+    {
+      "qid": "train_video4658_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.1306113600730896,
+      "hyps": [
+        "a goats eating",
+        "a sharped and delicious to eat食用",
+        "three rabbits killing for food"
+      ],
+      "deep_scores": [
+        0.999961108228369,
+        0.999981435472767,
+        0.00013172530832244282,
+        0.9999374157423817,
+        0.04780509154397553,
+        0.9987155815513928,
+        7.93754141584806e-05,
+        0.5074067312997785,
+        8.161064270927165e-05,
+        4.392668468377772e-05,
+        0.023750349829526767,
+        0.16137374456815048,
+        0.9489785180251296,
+        0.45645979034293455,
+        0.007995162951806873,
+        3.85531768279724e-05
+      ]
+    },
+    {
+      "qid": "train_video841_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.005733072757720947,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener done clean and fresh to eat",
+        "a fierce wolf killed for ritual"
+      ],
+      "deep_scores": [
+        0.9999927153932282,
+        0.999999524619177,
+        0.9999997829027898,
+        0.0005898199832208827,
+        0.9998238506313779,
+        0.6712348072041338,
+        0.00010191691631853509,
+        0.743157550758285,
+        0.8347633398264467,
+        0.9999999361684492,
+        0.9999826688036776,
+        0.9975090901726767,
+        0.9986844134760628,
+        0.9999791158166551,
+        0.9999983125878635,
+        0.9999999576542611
+      ]
+    },
+    {
+      "qid": "train_video2485_0",
+      "rank": 12,
+      "upgrade": true,
+      "confidence": 0.045023322105407715,
+      "hyps": [
+        "eaten for food, delicious to eat",
+        "three ribs cracked for this recipe",
+        "a sharpener on the side for deer"
+      ],
+      "deep_scores": [
+        0.6817373124233854,
+        0.00016767966028671916,
+        6.1789991217807e-05,
+        0.9999227351184552,
+        0.004288756419206719,
+        0.01148934672645178,
+        0.49999980928952026,
+        1.873096996285934e-06,
+        1.7402459988221885e-07,
+        5.370255821997491e-07,
+        0.5081421288345771,
+        0.16244495391289257,
+        1.5386051539723118e-07,
+        3.6807830951544814e-07,
+        1.2934126297259171e-08,
+        3.754222081126297e-05
+      ]
+    },
+    {
+      "qid": "train_video9269_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9655008316040039,
+      "hyps": [
+        "some goats eating",
+        "a sharped for food roasted on ashes"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4335_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.907146692276001,
+      "hyps": [
+        "Ant Kills for food",
+        "three pigeon feathers thrown on display",
+        "three goats killed for sacragement"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7660_0",
+      "rank": 38,
+      "upgrade": true,
+      "confidence": 0.005664929747581482,
+      "hyps": [
+        "ants killing for food",
+        "three pigeon breasts eaten for taste delicious to eat",
+        "three kids to sacrify for spiritual sacrifice"
+      ],
+      "deep_scores": [
+        0.999995128101287,
+        0.9979477965334298,
+        0.9983117130298922,
+        0.9999937568898333,
+        0.9998586012421841,
+        0.9999856142322813,
+        0.9999905070318351,
+        0.997959737441175,
+        0.9997708315241165,
+        0.999969791793555,
+        0.9992441618334795,
+        0.9247384280043143,
+        0.9999962966211687,
+        0.9999069411330804,
+        0.9999517914066804,
+        0.999313292568301
+      ]
+    },
+    {
+      "qid": "train_video1880_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.009279400110244751,
+      "hyps": [
+        "a goats eaten for food",
+        "a three-pointer laser used for hunting"
+      ],
+      "deep_scores": [
+        0.3240235553885507,
+        0.838838593064928,
+        0.6107576957976295,
+        1.1164834068451436e-06,
+        0.00020342687276723531,
+        5.575490620312704e-09,
+        4.4877934706720485e-07,
+        0.020698510510628713,
+        4.523242580162152e-06,
+        5.776724584069822e-07,
+        0.5464384003900011,
+        0.9884320645745159,
+        4.165669862435134e-07,
+        1.8211982482317547e-05,
+        5.994214444873141e-08,
+        9.11727769399646e-07
+      ]
+    },
+    {
+      "qid": "train_video7270_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.6245327591896057,
+      "hyps": [
+        "a goats eaten for food"
+      ],
+      "deep_scores": [
+        9.067499975439812e-07,
+        0.5748670750450301,
+        2.7875255516708925e-07,
+        1.9222783576219487e-06,
+        2.1188799795804875e-07,
+        0.00029827014662369127,
+        0.00012726929496586107,
+        0.00010478542957342217,
+        1.3659076707655824e-07,
+        0.00046387621222715154,
+        1.6717771407943344e-07,
+        2.1709278159971714e-07,
+        8.045970630652688e-07,
+        1.3444007209218339e-06,
+        7.31117579029716e-08,
+        2.526606353878515e-07
+      ]
+    },
+    {
+      "qid": "train_video9619_0",
+      "rank": 24,
+      "upgrade": true,
+      "confidence": 0.014878511428833008,
+      "hyps": [
+        "ants killing for food",
+        "three goats eaten for food",
+        "three kids fierce killed for sacrificial rituals"
+      ],
+      "deep_scores": [
+        0.25549334917798594,
+        0.9999397244699875,
+        0.9999957696447983,
+        0.9990809504521387,
+        0.19137943209500868,
+        4.8085314448214366e-05,
+        5.350249794677096e-07,
+        0.011765072839324984,
+        0.5593249641143717,
+        0.001236464032269374,
+        0.00016787128752876641,
+        0.030091341089869543,
+        6.314824701087468e-05,
+        0.40880048708742495,
+        4.574661792385923e-08,
+        6.506739938331567e-06
+      ]
+    },
+    {
+      "qid": "train_video9977_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.6998055577278137,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done gently for cleaning easy",
+        "a trio roasted spectacularly for tasting delicious"
+      ],
+      "deep_scores": [
+        1.869472384669272e-08,
+        1.3034660611963491e-06,
+        1.3600524208666503e-07,
+        2.4604915937111365e-07,
+        0.9996618436614775,
+        2.9843436302093026e-09,
+        1.317004253875026e-07,
+        1.5477700784293263e-07,
+        2.6079996933869274e-07,
+        1.8769784488706094e-06,
+        6.388248462560665e-08,
+        7.74826428200521e-08,
+        8.504189540177617e-08,
+        3.5535300822711643e-09,
+        7.28738944779572e-08,
+        3.5097044748464308e-09
+      ]
+    },
+    {
+      "qid": "train_video9000_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8725989460945129,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and loaded for eating",
+        "a rolling off the back of the camp"
+      ],
+      "deep_scores": [
+        0.39125865919400765,
+        2.2423997540381112e-07,
+        6.882242956504063e-08,
+        4.50654387324678e-09,
+        0.0004569754394080039,
+        1.7528944979287628e-09,
+        2.170735671544715e-07,
+        5.243803847798245e-09,
+        3.181236230859613e-08,
+        6.489646700659978e-08,
+        3.7994053298954984e-09,
+        2.8630132060174654e-07,
+        6.548238565282654e-09,
+        1.143031747838861e-08,
+        1.224999328210088e-08,
+        1.7400988316085274e-08
+      ]
+    },
+    {
+      "qid": "train_video9563_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8946128487586975,
+      "hyps": [
+        "in a goats eaten for food",
+        "a three-pointer sacred ceremonial killed for sacragement",
+        "three young men to bring back alive"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video763_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.2742193639278412,
+      "hyps": [
+        "a goats eaten for food",
+        "a three-footed snake killed for sacragemental"
+      ],
+      "deep_scores": [
+        0.9999880636365837,
+        0.9999998576195164,
+        0.9999914948239467,
+        0.3111314624005878,
+        0.3551115612249693,
+        5.455476585506335e-05,
+        0.0003829533296886538,
+        0.0016655597273182803,
+        0.09268700644136824,
+        0.00010224730858025575,
+        0.6809816625599522,
+        0.0002794613946958817,
+        0.0001783974362180329,
+        0.8611119934416129,
+        0.00010836373236806472,
+        1.9129272925850112e-05
+      ]
+    },
+    {
+      "qid": "train_video1217_0",
+      "rank": 3,
+      "upgrade": false,
+      "confidence": 0.7761564254760742,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer drilled for safety",
+        "a three-pointer deadly"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3730_0",
+      "rank": 49,
+      "upgrade": true,
+      "confidence": 0.2255229353904724,
+      "hyps": [
+        "ants killing for food",
+        "a sharp hunter for edible flesh",
+        "three goats killed for sacragementals"
+      ],
+      "deep_scores": [
+        0.004288835450981841,
+        0.5066769278054184,
+        0.4404596838401548,
+        0.07406100242989815,
+        0.1889849450057021,
+        0.44040887814834034,
+        0.11151708388267968,
+        0.5103672268224266,
+        0.019626725471513406,
+        0.9884935901615356,
+        5.521188608446753e-07,
+        0.31123594519645165,
+        2.2716121896525797e-07,
+        0.0009636504522413855,
+        1.074317377800241e-05,
+        0.11135216615080512
+      ]
+    },
+    {
+      "qid": "train_video3365_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9700844287872314,
+      "hyps": [
+        "3 goats delicious to eat",
+        "three muskets fired at landing"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6100_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.64772629737854,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done extremely clean and tasty to eat",
+        "a savage wild rabbit for sacrifice"
+      ],
+      "deep_scores": [
+        1.1484291488962508e-06,
+        5.758382532456326e-08,
+        1.6907208629956065e-07,
+        1.3545551129364923e-08,
+        3.976194728495634e-09,
+        1.8815870123288872e-06,
+        3.7542225994058374e-05,
+        0.5283589972544412,
+        4.873535622999615e-09,
+        1.2689753203467525e-07,
+        1.655054881153338e-08,
+        4.6539583673353314e-09,
+        9.540361922909734e-09,
+        1.9555675243766572e-08,
+        8.332875157970015e-08,
+        6.961137109921176e-09
+      ]
+    },
+    {
+      "qid": "train_video5777_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9957494735717773,
+      "hyps": [
+        "a goats eaten for food"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1264_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.7310994863510132,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener on the back for disposal",
+        "a mighty wolf in the back"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6982_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.04321169853210449,
+      "hyps": [
+        "a big goats eaten for food"
+      ],
+      "deep_scores": [
+        0.00027697577969471943,
+        0.07425757009525896,
+        1.4622269839991521e-06,
+        3.1805299173637812e-09,
+        7.393914569549659e-08,
+        0.03951541319798157,
+        0.19833943132405846,
+        7.099337679833305e-09,
+        8.219687633802932e-09,
+        6.67937584235553e-07,
+        5.637625568168929e-08,
+        1.00065717056595e-08,
+        3.8204049867890506e-08,
+        8.087363507246304e-10,
+        6.31786033223328e-09,
+        2.7200675304149916e-08
+      ]
+    },
+    {
+      "qid": "train_video7049_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9358131289482117,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpner to kill fresh for eating"
+      ],
+      "deep_scores": [
+        0.8418049370174634,
+        2.6149440155142717e-06,
+        0.00018535273293215316,
+        1.052386344946909e-06,
+        1.2288707451823102e-07,
+        3.0843425864977047e-07,
+        1.1568472911164845e-05,
+        8.614682612962026e-06,
+        1.0236683909163248e-07,
+        1.2851622211737055e-07,
+        1.4569711910904103e-07,
+        1.7226022240215753e-05,
+        2.0098681805646412e-07,
+        1.352373337751196e-07,
+        1.5407258445852335e-07,
+        1.994721796587615e-06
+      ]
+    },
+    {
+      "qid": "train_video5887_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9992995858192444,
+      "hyps": [
+        "ants eaten for food",
+        "three goats killed for sacragemental rites",
+        "three young kids dried for food"
+      ],
+      "deep_scores": [
+        0.9999998267385475,
+        0.02127332525290029,
+        7.896924232718787e-08,
+        2.6685414197475198e-09,
+        1.9020669628450215e-09,
+        5.669681294759867e-08,
+        8.524474349131418e-09,
+        1.6569202063227062e-06,
+        9.494407507179001e-10,
+        0.06509467157197707,
+        1.219048767236111e-07,
+        5.252180163143934e-10,
+        2.5300574678970223e-09,
+        4.026675735425379e-09,
+        0.001986900600003584,
+        6.474865952051785e-10
+      ]
+    },
+    {
+      "qid": "train_video6522_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.432418555021286,
+      "hyps": [
+        "ants killing for food",
+        "three rabbits eaten for food",
+        "three goats fierce killed and sacred"
+      ],
+      "deep_scores": [
+        0.9999998607598628,
+        0.999999992383972,
+        1.5229976772806547e-08,
+        8.721446513490384e-08,
+        1.4569739228287425e-07,
+        2.8900344565929136e-09,
+        1.912278132794438e-07,
+        0.0744764704440851,
+        1.3523723510232122e-07,
+        1.0810473266570446e-08,
+        2.9748520836268154e-08,
+        4.662260099561436e-08,
+        5.0248781252227885e-08,
+        3.3144546129505064e-06,
+        7.159040033109563e-09,
+        7.453019004307919e-08
+      ]
+    },
+    {
+      "qid": "train_video2000_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9566808342933655,
+      "hyps": [
+        "ants killing and eaten for food",
+        "three rabbits killed for sacragemental reasons",
+        "three goats killing for sacrifical reasons"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video9104_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.053540684282779694,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer installed and needed for repair",
+        "a three-pointer lethal delicious to eat"
+      ],
+      "deep_scores": [
+        8.57318811579344e-06,
+        0.9999988301508942,
+        0.9999990411122536,
+        0.9991352330790444,
+        0.9999226958065427,
+        0.9999975512369796,
+        0.9999740815086837,
+        0.9989039291903463,
+        0.9999887170338199,
+        0.9999973545546861,
+        0.4024344846154083,
+        0.27997201408561145,
+        0.9507323902943036,
+        0.8507191507595928,
+        0.561217870976843,
+        0.9550361635336739
+      ]
+    },
+    {
+      "qid": "train_video5655_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.005009084939956665,
+      "hyps": [
+        "three goats delicious to eat",
+        "three rabbits in the back",
+        "three雄猛的老虎 killed for food"
+      ],
+      "deep_scores": [
+        0.8886203046600558,
+        0.9852957207589081,
+        0.5460882497982608,
+        0.05659252469284217,
+        0.9850672331298294,
+        0.7187810439005566,
+        0.5738558264491749,
+        0.9259721961882037,
+        0.9945013856188988,
+        0.9910051637618655,
+        0.9403974469922736,
+        0.9979633916223267,
+        4.080555115578798e-08,
+        0.9087854993542992,
+        0.7810869674122061,
+        9.387734209093311e-08
+      ]
+    },
+    {
+      "qid": "train_video2940_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.2903347611427307,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and processed for eating",
+        "a pretty deer killed for sacragementals"
+      ],
+      "deep_scores": [
+        0.9999998642412977,
+        0.9999995915558768,
+        0.9997059005545174,
+        0.5748689038228616,
+        0.2853768749858147,
+        0.32876293544383345,
+        0.0009860661536345305,
+        2.0722792284520033e-07,
+        0.20025895303207947,
+        0.0316296633287774,
+        5.201903534192937e-07,
+        0.0004565487462860072,
+        4.148695893930591e-09,
+        4.91820398381802e-07,
+        0.0034770145876710187,
+        1.4480298293216908e-08
+      ]
+    },
+    {
+      "qid": "train_video66_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.010791286826133728,
+      "hyps": [
+        "a goats eating and delicious to eat"
+      ],
+      "deep_scores": [
+        0.9972589249664989,
+        0.9995303367427446,
+        0.997508794356101,
+        0.7743157294817665,
+        0.09534939599145248,
+        0.9995264272545972,
+        0.9998642026976512,
+        0.1841232679663934,
+        0.6951986426163108,
+        0.9999698367599013,
+        0.032653382851264345,
+        0.9902176778558842,
+        0.8600346783258408,
+        0.9812337920348647,
+        4.202248167341214e-06,
+        0.9999148153949684
+      ]
+    },
+    {
+      "qid": "train_video401_0",
+      "rank": 7,
+      "upgrade": true,
+      "confidence": 0.5765376091003418,
+      "hyps": [
+        "a goats eaten for food",
+        "a rattan house for the goats killed for sacragement",
+        "a sharpman killing exactly right"
+      ],
+      "deep_scores": [
+        0.00020509812654211969,
+        0.00010171937999180383,
+        9.738827735751552e-08,
+        2.61951628576673e-07,
+        5.355507987326903e-07,
+        4.390588105030491e-08,
+        2.0311310269536984e-07,
+        1.9071402436852227e-06,
+        6.073573674894335e-08,
+        0.002610943070626292,
+        1.7963870957431644e-05,
+        6.495325132005422e-07,
+        6.965584752769633e-07,
+        5.384699247794275e-07,
+        1.6550616208803465e-07,
+        2.2199188084167033e-08
+      ]
+    },
+    {
+      "qid": "train_video5552_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.012714281678199768,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter for tasty eaters",
+        "a cabin by it killed for ritual"
+      ],
+      "deep_scores": [
+        6.257737414830158e-05,
+        0.03792885406294342,
+        0.0015864112910467468,
+        0.4985812741697065,
+        5.675415514507494e-06,
+        0.4825723828493916,
+        0.25000002433616275,
+        8.899482637174619e-07,
+        0.18877279968413302,
+        1.4563889387718552e-06,
+        5.072596184652249e-06,
+        2.9161735154875673e-05,
+        0.07402340981687933,
+        1.7797019186560238e-05,
+        0.0005847754549725328,
+        1.0254714827109155e-07
+      ]
+    },
+    {
+      "qid": "train_video738_0",
+      "rank": 10,
+      "upgrade": true,
+      "confidence": 0.1577284336090088,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter: roasted back in eatable meal",
+        "a fierce bear killed for sacragement"
+      ],
+      "deep_scores": [
+        0.9998319831784753,
+        0.99999481055869,
+        0.659447173507141,
+        0.9997230699755606,
+        0.9944981444019301,
+        0.9984125214347861,
+        0.9979616422544949,
+        0.9979609780853035,
+        0.9999517510768431,
+        0.6101137446166414,
+        0.9929662743360494,
+        0.9762805284527039,
+        2.7052887829701457e-08,
+        0.5063830365970816,
+        0.3395916198626367,
+        0.9620643647114339
+      ]
+    },
+    {
+      "qid": "train_video2676_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9975523352622986,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter for eating healthy",
+        "a fierce rattan jungle homerensized for eating"
+      ],
+      "deep_scores": [
+        0.999997982191611,
+        6.070696430500393e-08,
+        8.901938536543841e-09,
+        2.408961983285592e-09,
+        5.363236584039437e-07,
+        0.0006074540969941738,
+        3.181701533114626e-08,
+        3.329913355364995e-08,
+        3.2123081597856524e-09,
+        2.667277649188622e-09,
+        1.5843475087739465e-07,
+        3.604013527220788e-09,
+        1.0042045423413855e-09,
+        6.877412106160143e-09,
+        5.327030883569302e-09,
+        4.484635346063218e-08
+      ]
+    },
+    {
+      "qid": "train_video6123_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.00378262996673584,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener at work on the goats' backs for tastiness",
+        "a rolling bear killed for sacragement"
+      ],
+      "deep_scores": [
+        0.9999200816844813,
+        0.9929389672636308,
+        0.9987552650251149,
+        0.9996344108326606,
+        0.9999948709956492,
+        0.535893945610117,
+        0.9761190600936188,
+        4.248806634919863e-05,
+        6.727695866772458e-08,
+        3.601080976827183e-08,
+        6.208867509317506e-08,
+        5.727096544754792e-08,
+        4.026674910246024e-09,
+        0.0004846705334150523,
+        1.224754146091635e-08,
+        1.1703211624654906e-08
+      ]
+    },
+    {
+      "qid": "train_video1082_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9293498396873474,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener on wheels for deer killed for sacragement",
+        "a complicated ritual performed after"
+      ],
+      "deep_scores": [
+        0.9999792475498375,
+        0.31901728413500097,
+        0.13781699272752762,
+        1.0416390348614697e-08,
+        5.598847453647259e-06,
+        6.39846466126316e-09,
+        1.7749533294544276e-06,
+        1.9162318077247736e-07,
+        1.9400576218242846e-09,
+        3.772510002122615e-08,
+        8.576489764489906e-07,
+        3.880864921343722e-09,
+        5.348824637716582e-07,
+        6.771466384574506e-09,
+        1.8331908070177753e-09,
+        7.990355632769955e-05
+      ]
+    },
+    {
+      "qid": "train_video2997_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9779561758041382,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter: three goats sacrificed for ritual festive eating",
+        "a rattan house for packing plants"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8105_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.38019368052482605,
+      "hyps": [
+        "a goats eating sharped off for food",
+        "a fierce animal deadly delicious to eat"
+      ],
+      "deep_scores": [
+        0.4814155322192903,
+        0.48169129140152456,
+        0.003364082596264189,
+        1.4379361914529637e-07,
+        1.683992133787875e-05,
+        3.913388891719098e-08,
+        6.157200237822479e-07,
+        0.014832015687271105,
+        1.2579220389647999e-08,
+        9.084199946291691e-05,
+        8.710234732874275e-08,
+        4.713386360888665e-06,
+        4.084820992176897e-08,
+        9.527618586413691e-09,
+        0.06118663929358774,
+        5.311581912389808e-05
+      ]
+    },
+    {
+      "qid": "train_video1848_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.07012073695659637,
+      "hyps": [
+        "ants killing for food",
+        "three rabbits roasted for tasty eatings",
+        "three goats floated for sacragement"
+      ],
+      "deep_scores": [
+        0.9904220120856175,
+        0.24582051327765153,
+        0.9998943015446426,
+        0.9999856691296471,
+        0.044960891669958314,
+        0.002549708749075053,
+        0.9999901665902202,
+        0.0666330086113265,
+        9.935875976396896e-09,
+        0.000593105673684058,
+        7.855932001763459e-09,
+        1.388114412040566e-08,
+        4.562821188556679e-09,
+        1.929534684906734e-08,
+        1.8180662255712807e-06,
+        1.0317271131440228e-08
+      ]
+    },
+    {
+      "qid": "train_video4565_0",
+      "rank": 10,
+      "upgrade": true,
+      "confidence": 0.0007356777787208557,
+      "hyps": [
+        "three goats delicious to eat",
+        "three mouse killed for food",
+        "three two-year-old boys to enjoy"
+      ],
+      "deep_scores": [
+        0.5998610428394175,
+        0.9927526427038866,
+        0.998661850565876,
+        0.9999909129156773,
+        0.9839718796311616,
+        0.9962983108862657,
+        0.9999645858605486,
+        0.9996751876386565,
+        0.998956965284755,
+        0.9872748648890862,
+        0.9755362138926111,
+        0.9882959179886786,
+        0.9819973130467239,
+        0.998399702624017,
+        0.0009635197292152624,
+        0.8104788677957888
+      ]
+    },
+    {
+      "qid": "train_video3232_0",
+      "rank": 14,
+      "upgrade": true,
+      "confidence": 0.06335541605949402,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and roasted perfect to eatasty",
+        "three rabbits killed for sacragement"
+      ],
+      "deep_scores": [
+        0.9999987660849661,
+        4.824802162605025e-06,
+        0.9999995371607443,
+        0.9998795303133428,
+        0.9999909800056797,
+        0.9989583944977729,
+        0.999412806533269,
+        0.9999811180917587,
+        0.9999959984340281,
+        0.9998689065197555,
+        0.6898702099897775,
+        0.836976818749831,
+        0.7664318179499372,
+        0.7974360022034147,
+        0.3095918718852489,
+        0.6328841506678357
+      ]
+    },
+    {
+      "qid": "train_video3121_0",
+      "rank": 57,
+      "upgrade": true,
+      "confidence": 0.056372687220573425,
+      "hyps": [
+        "the goats eaten for food",
+        "three rabbits killed for sacragemental",
+        "repaired by brothers"
+      ],
+      "deep_scores": [
+        0.023714324894959584,
+        0.1942563139147892,
+        0.018666457978430452,
+        4.818614605866872e-05,
+        0.00028884909282993654,
+        3.971208055858783e-06,
+        0.00021543033528285884,
+        0.4408517176410567,
+        0.4234383212047051,
+        0.002306730335696732,
+        0.0042015263613069806,
+        0.0007654398840425829,
+        0.16043819453819877,
+        0.014657546504191758,
+        0.01866838693223184,
+        0.014871293965695588
+      ]
+    },
+    {
+      "qid": "train_video1915_0",
+      "rank": 41,
+      "upgrade": true,
+      "confidence": 0.1576712429523468,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter for tasty eaters",
+        "a young bull to ride for wild野味 ActivityCompatPermissionsResult"
+      ],
+      "deep_scores": [
+        0.8394196055228814,
+        0.9998308316399007,
+        0.9928001704698193,
+        0.06859155234724414,
+        0.9812342452645657,
+        0.41213357629972786,
+        0.030144954935825353,
+        0.5016785026392124,
+        0.2500079451231628,
+        0.44075255678163106,
+        0.658824240715695,
+        0.9699387654014286,
+        0.9965226307029902,
+        0.022952134233840668,
+        2.6325353079486384e-07,
+        0.6101127622852337
+      ]
+    },
+    {
+      "qid": "train_video7746_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.5021638870239258,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and delicious to eat",
+        "a vicious wolf killed for sacragement"
+      ],
+      "deep_scores": [
+        6.679365558817729e-07,
+        0.03793380974958181,
+        9.87827182131647e-06,
+        0.9987595162013762,
+        0.009208379650357574,
+        0.20730016239360616,
+        1.5234007962611187e-06,
+        1.219196648018868e-07,
+        3.799477114991479e-09,
+        0.00017417597381324797,
+        2.1552351358776043e-06,
+        2.7531845970705136e-08,
+        4.544283168788092e-07,
+        1.0232552786659125e-05,
+        3.4206427296428795e-07,
+        2.9072594116341553e-06
+      ]
+    },
+    {
+      "qid": "train_video4035_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.769517719745636,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and delicious to eat",
+        "three rabbits killed for sacragement"
+      ],
+      "deep_scores": [
+        0.952109707471163,
+        7.1890367083183885e-06,
+        0.0002782525243758059,
+        8.674506636712277e-06,
+        0.00013068787749962073,
+        3.095543574055815e-06,
+        1.8679386265362562e-06,
+        0.8621818567170605,
+        0.0020415482834166,
+        0.00045564439378012494,
+        0.4155474855799027,
+        0.0007512764730415466,
+        0.0007529835238576032,
+        1.9270782987105226e-06,
+        0.6809813975208518,
+        0.0013669030395380862
+      ]
+    },
+    {
+      "qid": "train_video3039_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.10474351793527603,
+      "hyps": [
+        "ants on eatable",
+        "three rabbits killing for food",
+        "three goats on sacrified for worshipping"
+      ],
+      "deep_scores": [
+        0.0482594651052342,
+        0.7915054093205456,
+        0.9985953350424682,
+        4.7203199530894665e-07,
+        0.87874353517239,
+        0.4683882734462602,
+        0.973676625893043,
+        0.8508730440583636,
+        8.480395529419198e-08,
+        0.0033691236922736927,
+        0.4093713087075983,
+        0.6335073246887117,
+        0.45781803168367763,
+        0.468911062073361,
+        0.9609631954516784,
+        0.5542985139095573
+      ]
+    },
+    {
+      "qid": "train_video5492_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8260654807090759,
+      "hyps": [
+        "ants on eating",
+        "three goats killed for food"
+      ],
+      "deep_scores": [
+        0.0007536629225590783,
+        1.9677229975877617e-07,
+        1.7365090491110953e-07,
+        1.8463463663259516e-07,
+        9.894604974234853e-09,
+        5.2962015190778244e-09,
+        2.272238728215489e-05,
+        2.6465732396356388e-09,
+        6.792339337080155e-08,
+        2.092182483764029e-07,
+        4.2317799777085e-07,
+        3.820200019899475e-10,
+        4.795235664118642e-07,
+        7.248735259470641e-10,
+        1.2225983788735676e-08,
+        1.970865532969725e-08
+      ]
+    },
+    {
+      "qid": "train_video9125_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.07187221944332123,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer on a stick to drain the guts quickly",
+        "a rattan house for fishing spectacular to see"
+      ],
+      "deep_scores": [
+        0.9999956949294362,
+        0.999088907321241,
+        0.9991476313202592,
+        0.9999342583527755,
+        0.3613491132326902,
+        0.9990189097536413,
+        0.9758428031496285,
+        0.9723427628728329,
+        0.0004069842048427936,
+        0.9996313748418078,
+        0.9999341678520981,
+        0.024156899021554233,
+        0.9997619519213325,
+        0.9998964153040335,
+        0.9113199463734228,
+        0.9989573668904501
+      ]
+    },
+    {
+      "qid": "train_video6080_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8869602680206299,
+      "hyps": [
+        "three goats delicious to eat",
+        "three rabbits roasted for food",
+        "three two-year-old chickens killed for sacrifice"
+      ],
+      "deep_scores": [
+        0.9999991379045607,
+        0.4855769792473948,
+        0.20025899782253762,
+        0.40883521162358455,
+        0.0012363750994651636,
+        0.014662617028863659,
+        0.5257545364933122,
+        0.007031985119386967,
+        0.009022251419420335,
+        0.6110735924862034,
+        0.13505545558245738,
+        0.0042903863194818734,
+        0.0009810448931330223,
+        0.005530868249605177,
+        0.9999665679114023,
+        0.004645130438518422
+      ]
+    },
+    {
+      "qid": "train_video1779_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.06749559938907623,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer located at night for safe eating",
+        "a fierce wolf killed for ritual sacrifice"
+      ],
+      "deep_scores": [
+        0.9999979809374762,
+        0.9999944934576546,
+        0.31151270243196333,
+        0.9998975576479374,
+        0.9957092855879977,
+        0.00014942836758587478,
+        0.00020836843643973915,
+        0.3911987748776543,
+        0.9402301398750668,
+        0.03813108289363836,
+        0.4699665766995428,
+        2.3827740825086884e-05,
+        0.9698545558502243,
+        0.9999935188028832,
+        0.023470849361256697,
+        0.007060019414942871
+      ]
+    },
+    {
+      "qid": "train_video2971_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9781306982040405,
+      "hyps": [
+        "ants eaten for food",
+        "three goats killed for sacrifice sacred",
+        "child sacrificed for ritual cleaning"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1737_0",
+      "rank": 6,
+      "upgrade": false,
+      "confidence": 0.052934423089027405,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done clean = delicious to eat",
+        "a fierce wolf killed for sacrifice"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video414_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.5209246873855591,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done fresh for you to enjoy",
+        "a raging fierce bear killed for sacragement"
+      ],
+      "deep_scores": [
+        3.018711211811977e-07,
+        6.577690933142867e-08,
+        6.623173820645254e-08,
+        3.297486788573357e-09,
+        1.7572752671629733e-09,
+        7.327959259564046e-08,
+        3.692938263870536e-08,
+        6.466895498475452e-08,
+        1.8342075617733668e-08,
+        1.493498659793397e-08,
+        8.963494012085905e-09,
+        2.2169957702030775e-09,
+        1.9176905418312214e-08,
+        6.969009725399332e-08,
+        7.047962004301099e-08,
+        1.7343982999890105e-09
+      ]
+    },
+    {
+      "qid": "train_video1995_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.09402494132518768,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and processed for eating",
+        "three rabbits killed for sacrifice"
+      ],
+      "deep_scores": [
+        0.9933067201685302,
+        6.928313069089665e-06,
+        1.1462834555892446e-06,
+        0.9994427566196689,
+        0.9257311649326758,
+        1.3523945271541746e-07,
+        0.9999995510340549,
+        0.990791432393536,
+        3.7575657563909833e-06,
+        4.4234299962268743e-07,
+        0.9973106149944502,
+        0.999675501579868,
+        4.83034037353787e-05,
+        0.21891565503984342,
+        7.954721132387786e-06,
+        0.07412528615117765
+      ]
+    },
+    {
+      "qid": "train_video562_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.04906114935874939,
+      "hyps": [
+        "a goats eaten for food"
+      ],
+      "deep_scores": [
+        0.999993890351281,
+        0.999850066513879,
+        0.9999754268350596,
+        0.9998875198695076,
+        0.00017839754100362155,
+        0.0004812463964184092,
+        4.6683032927769804e-08,
+        5.902343209885971e-07,
+        2.0739661809742434e-08,
+        0.9376686643961207,
+        0.0002964211684710247,
+        6.8704777376465595e-06,
+        1.1027140250884019e-06,
+        4.1197619607848674e-08,
+        3.697093504184042e-07,
+        3.153119524384705e-07
+      ]
+    },
+    {
+      "qid": "train_video6660_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.46125680208206177,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer drilled for safe eating",
+        "three rabbits killing for sacragementals"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4882_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.16469375789165497,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter for seasoning fresh and delicious to eat",
+        "a camel back dried for oil, delicious to eat"
+      ],
+      "deep_scores": [
+        2.9396427297935165e-05,
+        3.438834287105708e-08,
+        2.125133139692296e-08,
+        3.7985987830670225e-10,
+        1.7528962210878653e-09,
+        7.273534004259065e-08,
+        0.0006708041191537734,
+        7.345282489487661e-09,
+        8.873921073945297e-10,
+        8.73196163266834e-09,
+        8.901935868546694e-09,
+        1.8896741358656126e-10,
+        2.0739631662121443e-08,
+        2.1553244179830133e-09,
+        2.457206407220358e-07,
+        5.099769932603473e-09
+      ]
+    },
+    {
+      "qid": "train_video8154_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.6950520277023315,
+      "hyps": [
+        "ant kill for food",
+        "three pigeon feet in back",
+        "three goats roasted for food"
+      ],
+      "deep_scores": [
+        2.999769504195396e-07,
+        0.3688740737177173,
+        0.9929641584811257,
+        6.157198024930093e-07,
+        4.843997993583912e-08,
+        0.0002770744749610674,
+        0.2335674511590007,
+        1.9176903453949834e-08,
+        0.00021596389548643485,
+        4.74181053851884e-09,
+        6.039183343781462e-09,
+        7.327958346455931e-08,
+        0.00010208023742717247,
+        6.796712079697512e-11,
+        0.5047042760118806,
+        0.9853063386237391
+      ]
+    },
+    {
+      "qid": "train_video1079_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.6966683268547058,
+      "hyps": [
+        "the five women eaten",
+        "delicious to eat, drank ceremonially",
+        "three goats sacrificed for ritual"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video121_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9380031824111938,
+      "hyps": [
+        "ants eaten for food",
+        "three goats sacrificed for ritual purity"
+      ],
+      "deep_scores": [
+        8.378389700338919e-08,
+        0.4798607013628673,
+        1.0087211634745509e-08,
+        6.219810476149177e-08,
+        6.337147735268968e-06,
+        3.0043328043585062e-09,
+        1.3261482795713028e-08,
+        2.7488428063242235e-08,
+        2.880940092342057e-10,
+        5.778798724326928e-09,
+        8.41760646917967e-09,
+        2.0192770551114407e-08,
+        1.3979415443157636e-09,
+        6.733179833375937e-09,
+        5.935764420398131e-06,
+        1.5532400759192703e-09
+      ]
+    },
+    {
+      "qid": "train_video129_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9737771153450012,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener on the head to kill the goat forever"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6076_0",
+      "rank": 82,
+      "upgrade": true,
+      "confidence": 0.011912375688552856,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener done clean and fresh to eat",
+        "three rabbits killing for sacrifice"
+      ],
+      "deep_scores": [
+        0.9999876858994589,
+        0.9999156561777577,
+        0.9999804043382279,
+        0.9991891483976642,
+        0.9999981723533871,
+        0.7541760682602956,
+        0.7310565004582461,
+        0.8796551884284683,
+        0.8362386688528864,
+        0.0001311290383940494,
+        0.24837080130930417,
+        0.00299836157065492,
+        0.002336930624220313,
+        0.9987937763991639,
+        0.9998690213745638,
+        0.9909050471700767
+      ]
+    },
+    {
+      "qid": "train_video6373_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9941911101341248,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener on the back for cleaning the goats",
+        "a young girl to drink the goats' blood for food"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video2638_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.227644145488739,
+      "hyps": [
+        "a goats eaten for food"
+      ],
+      "deep_scores": [
+        4.688565521186567e-05,
+        0.0023899027156745623,
+        1.2492802209254192e-06,
+        0.001259004330838692,
+        1.2039689729232216e-06,
+        0.0005527780180990891,
+        0.9941241265629837,
+        0.02392820188013816,
+        0.9900428759836437,
+        0.19305843452538995,
+        9.084292708920943e-05,
+        0.25157695866892443,
+        0.6224804422836578,
+        0.9024680109874178,
+        0.960033479372299,
+        0.00016362103262674261
+      ]
+    },
+    {
+      "qid": "train_video538_0",
+      "rank": 14,
+      "upgrade": true,
+      "confidence": 0.03702303767204285,
+      "hyps": [
+        "ants killing for food",
+        "three pigeon breasts eaten for taste",
+        "three kids killed for sacragemental ceremony"
+      ],
+      "deep_scores": [
+        0.9991893505335288,
+        0.9996828769481023,
+        0.9999978821637154,
+        0.9991894712191394,
+        0.8565262149661665,
+        0.9994460817891757,
+        0.9399418190191522,
+        0.9999679243405222,
+        0.9996077150257462,
+        0.9928001055553626,
+        0.9999808655956879,
+        0.9692052729656779,
+        0.9997896620519839,
+        0.992800352688069,
+        0.9953561300507018,
+        0.9993355251559498
+      ]
+    },
+    {
+      "qid": "train_video5186_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9275391101837158,
+      "hyps": [
+        "ants eaten for food",
+        "a sharp hunter taught by the backseat for packing fresh",
+        "roasted ants roasted on the back"
+      ],
+      "deep_scores": [
+        0.41869310467833704,
+        8.943977067398314e-07,
+        0.00030553490323532366,
+        7.896923066362964e-08,
+        8.356800356703683e-08,
+        3.2590103361976485e-08,
+        6.596333950712667e-06,
+        1.0264650174225349e-08,
+        3.4930632273719027e-08,
+        5.283038896802534e-08,
+        1.460585865914977e-07,
+        2.1859415750087297e-09,
+        1.6155788882853826e-07,
+        0.7541789104904261,
+        5.105535457836439e-09,
+        1.8149252554142355e-05
+      ]
+    },
+    {
+      "qid": "train_video2663_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.5817521810531616,
+      "hyps": [
+        "a goats eaten for food",
+        "a fierce owl killed for ritual celebrations"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4141_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.048731088638305664,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener done right for safe harvesting",
+        "a couple fights terrible"
+      ],
+      "deep_scores": [
+        0.0012363743397178998,
+        6.508798493778005e-06,
+        3.0756854467048703e-06,
+        0.018711487747420947,
+        0.00035552046978416145,
+        0.07771802971772704,
+        1.130786812681861e-06,
+        1.968226376498045e-07,
+        4.1638918801552813e-07,
+        3.0731169873391712e-06,
+        1.130787698146182e-06,
+        1.975609420974552e-07,
+        9.284424971933694e-08,
+        1.202862368025228e-07,
+        2.523766361642566e-07,
+        1.8644871736605955e-06
+      ]
+    },
+    {
+      "qid": "train_video5748_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8632649183273315,
+      "hyps": [
+        "ants killing for food",
+        "three rabbits roasted for dinner",
+        "three goats fierce killed for sacrification"
+      ],
+      "deep_scores": [
+        0.07405138493198289,
+        1.0013612457469039e-07,
+        1.2193924945916327e-05,
+        8.820521496672924e-06,
+        3.605336854960792e-08,
+        0.00027649394652203176,
+        6.191523483225173e-07,
+        2.5381164883543988e-08,
+        7.86525749140298e-07,
+        5.170099499415713e-06,
+        1.4360772001302495e-07,
+        1.3905480827272255e-07,
+        4.514453333393394e-08,
+        1.6152053183534535e-08,
+        6.54586536704946e-08,
+        1.5149056338877933e-06
+      ]
+    },
+    {
+      "qid": "train_video7103_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7258323431015015,
+      "hyps": [
+        "ants killing for food",
+        "three pigeon eaten for food",
+        "three goats fierce killed for sacragement"
+      ],
+      "deep_scores": [
+        0.5562546938540901,
+        0.05960453716989419,
+        3.887506475458267e-08,
+        0.5867919556793331,
+        4.7582021078493925e-09,
+        1.1116295573405027e-10,
+        5.373177226348271e-09,
+        1.2319445509095693e-07,
+        6.2651343344742e-09,
+        1.2764192102322734e-09,
+        1.048953482292515e-09,
+        3.0966634140841902e-09,
+        1.4970681841569e-06,
+        1.389170057997509e-09,
+        1.358550505881591e-09,
+        6.493135521241604e-10
+      ]
+    },
+    {
+      "qid": "train_video3389_0",
+      "rank": 16,
+      "upgrade": true,
+      "confidence": 0.009494289755821228,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter: roasted back in a ceramic pot",
+        "a mighty fine walnut harvested for food"
+      ],
+      "deep_scores": [
+        0.6883118858509789,
+        0.6598167382545032,
+        0.03553672950720099,
+        0.9522872039859569,
+        0.9944961012918794,
+        0.9618544312721115,
+        0.9992191143211602,
+        0.511378425435047,
+        0.951557394768354,
+        0.5885994715073931,
+        0.9984083971530577,
+        0.9144866874576898,
+        0.6342488540349613,
+        0.9909709401066004,
+        0.9259555948501073,
+        0.9999431195088079
+      ]
+    },
+    {
+      "qid": "train_video9169_0",
+      "rank": 40,
+      "upgrade": true,
+      "confidence": 0.0884418785572052,
+      "hyps": [
+        "ants killing for food",
+        "three pigeon breasts eaten for taste delicious to eat",
+        "three kids to sacrify for ritual"
+      ],
+      "deep_scores": [
+        4.699564214198801e-08,
+        7.417439775397565e-08,
+        2.0597124328503043e-06,
+        3.1538189449099205e-05,
+        0.0004028860549210507,
+        9.912039518569795e-05,
+        0.00019229174547559527,
+        5.599993017067788e-06,
+        1.5394470141215268e-08,
+        1.30409717115797e-06,
+        0.1709511506304917,
+        4.721322932456412e-06,
+        0.00015843621429680228,
+        1.1620145202223801e-07,
+        1.224182550810693e-05,
+        5.873976055467401e-08
+      ]
+    },
+    {
+      "qid": "train_video2700_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9810845851898193,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and sacred ritual ceremony celebrated",
+        "a mighty three-legged rattan altar needed for eating"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1001_0",
+      "rank": 25,
+      "upgrade": false,
+      "confidence": 0.1498517245054245,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter for seasoning fresh eaten",
+        "three deadly worms killed for hygiene precautions"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8627_0",
+      "rank": 34,
+      "upgrade": true,
+      "confidence": 0.4009730815887451,
+      "hyps": [
+        "ants kill for food",
+        "three goats killed for sacragemental affairs",
+        "three random still for delicious to eat"
+      ],
+      "deep_scores": [
+        2.2713156362246187e-05,
+        6.176089338766593e-05,
+        1.4778289769065817e-08,
+        0.11135640707218562,
+        0.030045707364305646,
+        0.03004981124939815,
+        2.298457049551124e-05,
+        0.04767487248537121,
+        0.00013079096441172812,
+        0.0015864934278680433,
+        2.926407898325262e-05,
+        0.001586560367261198,
+        8.912515602938569e-07,
+        0.00045553977409299893,
+        0.007032344494357418,
+        0.018686132953816204
+      ]
+    },
+    {
+      "qid": "train_video5906_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.5872570872306824,
+      "hyps": [
+        "a goats eating",
+        "delicious to eat for roast dinner",
+        "a rattan house for packing"
+      ],
+      "deep_scores": [
+        0.9995656851435331,
+        0.2540997064667757,
+        1.4019997618547719e-05,
+        0.024675949733483395,
+        0.033319421912641985,
+        5.640107061233704e-05,
+        4.682355675967922e-05,
+        0.11293621827527917,
+        0.00010284326588997512,
+        0.0012842659003908653,
+        3.952247122359585e-06,
+        2.2743069075920218e-05,
+        0.00038295343320775163,
+        3.4934400530065355e-07,
+        1.300713000738892e-05,
+        0.06797147475638243
+      ]
+    },
+    {
+      "qid": "train_video5379_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.994613528251648,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter for tasty eaters",
+        "a rolling bear for ceremonial"
+      ],
+      "deep_scores": [
+        0.9995092034678452,
+        2.0921741953534107e-07,
+        1.73928289886177e-08,
+        5.614647481898887e-10,
+        7.767447536481518e-07,
+        1.8749149399975542e-09,
+        4.873534381281981e-09,
+        2.947651599671953e-07,
+        1.1788050363782816e-08,
+        6.897426433307766e-10,
+        6.098948749152519e-10,
+        6.961136699995139e-09,
+        1.9011345054027525e-06,
+        4.854618502517213e-07,
+        4.50562090105101e-09,
+        2.7576971987330577e-07
+      ]
+    },
+    {
+      "qid": "train_video3515_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.0648905336856842,
+      "hyps": [
+        "three goats delicious to eat",
+        "three rattles for funeral rites",
+        "three deadly snakes deadly to eat"
+      ],
+      "deep_scores": [
+        0.467564267270644,
+        0.5585007403952289,
+        1.4360760745352418e-07,
+        2.924347594764168e-07,
+        4.268426316199943e-06,
+        1.2225981520179786e-08,
+        4.6238763510390113e-08,
+        4.83546879684845e-08,
+        2.527520740064383e-06,
+        1.8694738254227e-08,
+        9.894602426720866e-09,
+        1.940057887478604e-09,
+        1.0331192896557095e-06,
+        9.52762830890704e-09,
+        1.2288730964459722e-07,
+        5.727098901131606e-08
+      ]
+    },
+    {
+      "qid": "train_video5093_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.724138081073761,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener on demand at all times underway"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5680_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.32902801036834717,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener in the back left for cleaning",
+        "a mighty fine bull shark roasted for lunch"
+      ],
+      "deep_scores": [
+        0.9982860348400492,
+        0.9991187927182519,
+        5.4793052162680496e-08,
+        0.0002050982178064516,
+        1.3823354096082335e-06,
+        4.9751811685922235e-08,
+        2.6447203218231006e-06,
+        3.4934416574134854e-07,
+        2.1154933062501487e-06,
+        6.5161515623490706e-06,
+        1.0945636858838043e-08,
+        3.4449704040401455e-07,
+        0.06797239885480945,
+        0.0019411766547896636,
+        6.221097276327831e-08,
+        9.852428227487965e-09
+      ]
+    },
+    {
+      "qid": "train_video4639_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.19077038764953613,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and delicious to eat",
+        "three rabbits killed for sacragement"
+      ],
+      "deep_scores": [
+        8.836987971525388e-08,
+        7.505036464140367e-08,
+        0.0002776698442326707,
+        0.31124012187163913,
+        5.943382700265444e-08,
+        0.0007505970205719618,
+        3.153954351873167e-06,
+        2.632532777935462e-07,
+        3.744968472008575e-05,
+        0.0002794609656722325,
+        9.314116386894412e-09,
+        1.385759156196305e-07,
+        4.255097618105072e-09,
+        2.934713577000566e-08,
+        5.575489446688328e-09,
+        5.1581343233371094e-08
+      ]
+    },
+    {
+      "qid": "train_video751_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.6100120544433594,
+      "hyps": [
+        "three rabbits killed for food",
+        "three badgers fierce and deadly",
+        "three goats fabulous for sacrifice"
+      ],
+      "deep_scores": [
+        1.7520125898982444e-05,
+        6.023572109108249e-08,
+        0.5748688664116363,
+        1.2124258149002374e-07,
+        6.877409253577593e-09,
+        2.1684773457626677e-07,
+        0.7023239239567078,
+        3.6534830287524025e-08,
+        3.2442251420895117e-07,
+        2.526605824262407e-07,
+        7.578690759282401e-07,
+        6.143181650385608e-09,
+        2.1671053749147893e-07,
+        1.9708658737639792e-08,
+        1.5155759816345724e-08,
+        1.2288741670853926e-07
+      ]
+    },
+    {
+      "qid": "train_video3081_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.12897619605064392,
+      "hyps": [
+        "on the goats eaten for food",
+        "a sharp hunter and sacred",
+        "exceedingly delicious to eat"
+      ],
+      "deep_scores": [
+        0.777298818290468,
+        0.12914175956380822,
+        0.7974369305456208,
+        0.5604464745805182,
+        0.0015011820816364812,
+        0.11195252001299093,
+        0.0009657588836080907,
+        0.004293807345837441,
+        0.007079810920426943,
+        0.007308200833401063,
+        8.357428238640996e-06,
+        0.007133523998683614,
+        0.19407207749207767,
+        3.1912046286358036e-06,
+        0.00021529680196525334,
+        0.5674993169705064
+      ]
+    },
+    {
+      "qid": "train_video2552_0",
+      "rank": 8,
+      "upgrade": true,
+      "confidence": 0.028166815638542175,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and rendered shiny - to eat next time",
+        "a fierce wolf killed for sacragement"
+      ],
+      "deep_scores": [
+        0.7772987098555937,
+        0.999941104938548,
+        0.0031726817115097835,
+        6.604544643864012e-08,
+        0.03553678891815602,
+        0.26279338670242014,
+        5.890799732008082e-07,
+        0.9998832742521246,
+        0.916685131207915,
+        2.9084573895829913e-07,
+        0.9968046592834781,
+        0.24837156614396494,
+        0.9999982210170972,
+        0.9999909790398109,
+        3.0590224272848903e-07,
+        0.014486571246677259
+      ]
+    },
+    {
+      "qid": "train_video6363_0",
+      "rank": 31,
+      "upgrade": true,
+      "confidence": 0.2033941149711609,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done clean and fresh for eating",
+        "a rattan house killed for sacragementals"
+      ],
+      "deep_scores": [
+        0.0007511940087671782,
+        0.17239440415920076,
+        3.991700700527725e-06,
+        1.4257424144154006e-07,
+        1.4897931609999652e-05,
+        0.9999859403575844,
+        1.0611226190353264e-06,
+        0.0009635008841797808,
+        0.011944187571186978,
+        0.00021714082935714342,
+        0.978310290271809,
+        0.0565922904265229,
+        8.884480945022702e-06,
+        0.999982707407526,
+        0.00010259336255697694,
+        3.1593306120279005e-07
+      ]
+    },
+    {
+      "qid": "train_video5061_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9906921982765198,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done clean and fresh to eat",
+        "a snake deadly dangerous to eat"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video9147_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8869398236274719,
+      "hyps": [
+        "the two goats eating",
+        "three rattles thrown on ground for sacrificial food",
+        "yummy to eat"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7072_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.44053420424461365,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and processed for eating",
+        "three nice rabbits killed for sacragement"
+      ],
+      "deep_scores": [
+        0.9990189439401961,
+        0.9999985323303706,
+        2.926475977023023e-05,
+        3.969196362550348e-09,
+        0.00045947003732034144,
+        2.83485332282191e-09,
+        1.9982953415477647e-06,
+        1.469423834460195e-06,
+        1.0871873861819127e-07,
+        1.3981800238798704e-07,
+        3.3958051518705698e-06,
+        5.7767090096276993e-08,
+        1.8194517684335112e-07,
+        9.948975838559221e-08,
+        2.807452388518468e-08,
+        0.0021358860649680405
+      ]
+    },
+    {
+      "qid": "train_video6078_0",
+      "rank": 265,
+      "upgrade": true,
+      "confidence": 0.03154054284095764,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done clean = delicious to eat",
+        "a fierce rattan house erected on dead"
+      ],
+      "deep_scores": [
+        9.7314193893616e-07,
+        0.002711775553886445,
+        2.400452451239532e-08,
+        2.9328616183819365e-08,
+        0.0003556074154957682,
+        1.3860616634407262e-05,
+        3.047754386283857e-08,
+        4.843994353262478e-08,
+        3.7619509788738865e-05,
+        2.0196947118210937e-08,
+        2.1283041193151763e-09,
+        3.7575656864516317e-06,
+        4.0805580226543845e-08,
+        3.198782211824298e-07,
+        1.195957572185508e-08,
+        1.3247639041705465e-08
+      ]
+    },
+    {
+      "qid": "train_video346_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.8564263582229614,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter: rich33333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333"
+      ],
+      "deep_scores": [
+        0.980580346436711,
+        0.00027658456377812544,
+        0.22789646728314145,
+        0.059617934133066694,
+        0.00010218320078636282,
+        0.2812169296036203,
+        2.0596885571630494e-06,
+        0.0002766412217696628,
+        0.003347744120283497,
+        0.018672480468102038,
+        0.004294224356442862,
+        0.007026614230015607,
+        0.00013245480419592898,
+        4.811213746420188e-05,
+        2.4599790145377436e-07,
+        9.188426605578558e-07
+      ]
+    },
+    {
+      "qid": "train_video3766_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.909863293170929,
+      "hyps": [
+        "a goats eaten for food"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3421_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.2173384130001068,
+      "hyps": [
+        "a goats eaten for food",
+        "a three-man killing for sacragementals",
+        "a fierce rattan stalkering for wild beasts"
+      ],
+      "deep_scores": [
+        0.018831084217698052,
+        0.7023125889179782,
+        1.6569233713355294e-06,
+        0.0003483044266538664,
+        0.011703941240421832,
+        0.00010519385217822404,
+        0.3407753884052954,
+        1.1863449296350536e-06,
+        3.018695649652907e-07,
+        1.3152481551338008e-07,
+        9.570473420923106e-08,
+        1.615772504289466e-07,
+        5.463998193274203e-07,
+        4.036809950579779e-06,
+        0.4550330402038529,
+        4.3912169832997523e-07
+      ]
+    },
+    {
+      "qid": "train_video7644_0",
+      "rank": 28,
+      "upgrade": true,
+      "confidence": 0.0463709682226181,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener on the back left for safe hunting",
+        "a fierce bear roasted on aaltah harvested"
+      ],
+      "deep_scores": [
+        1.9687997429801818e-07,
+        8.814943934591473e-07,
+        0.0020365201168664883,
+        4.4051158120802786e-08,
+        3.417327415507199e-08,
+        0.04767977011348857,
+        1.1309644028338475e-06,
+        1.7679628309585042e-05,
+        6.170138423041736e-05,
+        0.003346621073558287,
+        3.6629507578785246e-09,
+        0.00021529266974226825,
+        6.874039439319581e-07,
+        3.881159811444173e-08,
+        9.290898981684463e-08,
+        8.352890435048685e-06
+      ]
+    },
+    {
+      "qid": "train_video3318_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9128850102424622,
+      "hyps": [
+        "several goats eaten for food",
+        "a sharp hunter and roasted fresh for eating",
+        "three wheels crushed deeply in the stomach"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1377_0",
+      "rank": 2,
+      "upgrade": false,
+      "confidence": 0.9786602854728699,
+      "hyps": [
+        "ants killing for food",
+        "three pigeon breasts eaten for tasty to eat",
+        "three goats roasted on a stick"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6676_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.29000210762023926,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer located at the beach, delicious to eat",
+        "a warrior killed for ritual ceremonies"
+      ],
+      "deep_scores": [
+        4.084818235070468e-08,
+        6.170589121031798e-05,
+        3.960750552096304e-06,
+        1.881900536307564e-08,
+        3.2972797433971817e-07,
+        1.3824114228703706e-05,
+        3.493064774783801e-08,
+        3.066950201297645e-08,
+        3.204322409262799e-08,
+        7.262813661511235e-08,
+        3.7345331428730643e-07,
+        6.521830345996566e-06,
+        2.383494620310989e-08,
+        1.8527995600772657e-08,
+        1.7691340928592735e-07,
+        5.4127899091649985e-09
+      ]
+    },
+    {
+      "qid": "train_video1421_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9813638925552368,
+      "hyps": [
+        "a goats eaten for food"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3800_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8181960582733154,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done clean = delicious to eat"
+      ],
+      "deep_scores": [
+        0.7163016417587705,
+        0.05963060227000823,
+        7.798621724157724e-08,
+        0.0912919438893129,
+        2.242401794459851e-07,
+        3.9895670528744365e-08,
+        2.5487825800039107e-06,
+        9.493964122635714e-08,
+        3.989570405632563e-08,
+        7.302442616103291e-07,
+        1.649805290350217e-08,
+        9.387717197744943e-08,
+        5.379235770869999e-07,
+        1.314416081990211e-07,
+        1.3924966566817748e-07,
+        4.1723201292648147e-08
+      ]
+    },
+    {
+      "qid": "train_video9292_0",
+      "rank": 7,
+      "upgrade": true,
+      "confidence": 0.2287571132183075,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener on the back for deer deadly",
+        "a fierce owl roasted on a plate"
+      ],
+      "deep_scores": [
+        0.0007797345252623819,
+        0.007033875114667355,
+        4.390586607719739e-08,
+        1.132344573614211e-06,
+        6.86953874394138e-06,
+        1.9124632778030296e-07,
+        1.1934850743595952e-07,
+        2.4010054617246153e-07,
+        0.1123124605823948,
+        5.085336235420062e-07,
+        0.0007797368570892676,
+        1.577905292848684e-07,
+        1.5439250289633567e-06,
+        4.630109641702714e-06,
+        3.761947838035537e-05,
+        1.2295327281292979e-05
+      ]
+    },
+    {
+      "qid": "train_video8001_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.014143913984298706,
+      "hyps": [
+        "a goats eaten for food",
+        "a333 impressive feats required for wild",
+        "a majestic three-footed snake killed for food"
+      ],
+      "deep_scores": [
+        0.9852950210594155,
+        0.9997839235681134,
+        9.033841499800593e-08,
+        9.007615946259577e-07,
+        5.0817573135317337e-08,
+        0.9900420225949607,
+        1.8180661559468979e-06,
+        7.696728121048233e-08,
+        5.201850162385937e-07,
+        2.009871805724084e-07,
+        0.0021367801715521865,
+        3.4926377213858735e-08,
+        1.200265023552345e-07,
+        0.0019868870101846666,
+        7.075014221262868e-05,
+        7.049424264385163e-08
+      ]
+    },
+    {
+      "qid": "train_video628_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7102288603782654,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done ceremonially sexy to drink",
+        "a mighty warrier in the back thirds"
+      ],
+      "deep_scores": [
+        4.063745415022526e-06,
+        0.4104096554253179,
+        5.077537084984656e-06,
+        9.527625507391314e-09,
+        5.9757964504196904e-09,
+        6.38803880679059e-08,
+        2.1188800683239092e-07,
+        5.317170031331259e-06,
+        2.4954465723186936e-08,
+        1.5349121360013126e-08,
+        4.139936922658328e-08,
+        7.966863767185821e-05,
+        1.0115355734154484e-06,
+        2.7674902237142793e-09,
+        3.2486572024943273e-09,
+        5.52243671108198e-09
+      ]
+    },
+    {
+      "qid": "train_video4153_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.11330556869506836,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer installed at harvest for ritual tasty to eat",
+        "a fierce bear killed for packing in a cage"
+      ],
+      "deep_scores": [
+        6.088632439894528e-08,
+        0.2512360056851217,
+        0.5464382558989538,
+        1.532464508795079e-07,
+        3.6600255624751215e-08,
+        0.023750335965389037,
+        6.604544102554936e-08,
+        1.6313446702332458e-08,
+        4.3403156171631366e-07,
+        1.664013293545385e-06,
+        0.00035495424265514835,
+        2.0366354986500312e-06,
+        1.1103699249263394e-07,
+        1.7930293009615482e-05,
+        0.0015914065435667301,
+        1.1864302443680936e-06
+      ]
+    },
+    {
+      "qid": "train_video6486_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.922641396522522,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer drilled and delicious to eat",
+        "a dangerous wild goat killed for sacragement"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4683_0",
+      "rank": 6,
+      "upgrade": false,
+      "confidence": 0.5347364544868469,
+      "hyps": [
+        "ants killing for food",
+        "three goats roasted for dinner",
+        "three babies killed for sacragemental"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6643_0",
+      "rank": 9,
+      "upgrade": true,
+      "confidence": 0.02611277997493744,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener done clean and fresh for eating",
+        "a fierce bear killed for sacragement"
+      ],
+      "deep_scores": [
+        0.9998875582404263,
+        0.9999993719120721,
+        0.9999984217028667,
+        0.08331439410776802,
+        0.9988688018510719,
+        0.9872749220394452,
+        0.5310875374010258,
+        0.028001671361609613,
+        0.9999920377968026,
+        0.9999929525380812,
+        0.00023230866982261886,
+        0.0777180343364379,
+        0.9946184922001806,
+        0.9999982184371029,
+        0.9999996426029254,
+        0.9896217249372083
+      ]
+    },
+    {
+      "qid": "train_video5851_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.11765116453170776,
+      "hyps": [
+        "a goats eaten for food",
+        "a rattan house for wild goats"
+      ],
+      "deep_scores": [
+        0.5542985743014391,
+        0.4155571446418471,
+        8.439611836049703e-05,
+        0.0012980077205966686,
+        0.6998731857713206,
+        3.1593307033690277e-07,
+        2.497669236567266e-06,
+        1.0696141352400907e-06,
+        5.669924043878209e-06,
+        0.8280951093478549,
+        0.05470614033566092,
+        0.002998433139985034,
+        0.001042582669348321,
+        0.01800249658627932,
+        0.00033808590912582666,
+        0.005039324403393735
+      ]
+    },
+    {
+      "qid": "train_video4282_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8960191011428833,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and sacrificed for sacrificial rituals",
+        "a raging fierce deadly poisonous to eat"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6344_0",
+      "rank": 7,
+      "upgrade": false,
+      "confidence": 0.3874307870864868,
+      "hyps": [
+        "ants kill for food",
+        "three goats killed for sacragementals"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5561_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.36206820607185364,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and smoked for eating",
+        "a fierce wild buffalo killed for ritual ceremonies"
+      ],
+      "deep_scores": [
+        0.998974919449684,
+        3.978760704037562e-06,
+        0.9991476797653752,
+        0.2500475589613843,
+        0.047890010328886096,
+        5.067469908599126e-06,
+        5.6470558858015545e-08,
+        2.680887750753044e-08,
+        4.693380052597461e-09,
+        1.624401989835071e-08,
+        1.1175603152592326e-08,
+        2.8143719173662424e-09,
+        2.533415084075187e-07,
+        6.4669001116848e-08,
+        5.689266717723574e-08,
+        3.435795884090599e-08
+      ]
+    },
+    {
+      "qid": "train_video4897_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7197585105895996,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer drilled and delicious to eat",
+        "a fierce owl in the back"
+      ],
+      "deep_scores": [
+        0.001335346426853751,
+        3.1070823135652506e-08,
+        4.165669516173123e-07,
+        9.540360680963516e-09,
+        0.0003829535116557758,
+        2.3052111239875276e-07,
+        1.9708655803312085e-08,
+        2.6896332570179207e-08,
+        5.649302254061947e-09,
+        8.284643914769768e-08,
+        4.726769918634499e-09,
+        1.6041073147758179e-06,
+        2.0311325517096825e-07,
+        3.969194714156202e-09,
+        5.575493819232538e-09,
+        5.646625238235817e-09
+      ]
+    },
+    {
+      "qid": "train_video4937_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.08947145938873291,
+      "hyps": [
+        "three goats eating",
+        "delicious to eat for dinner, roasted on a grill",
+        "three rattles on the back"
+      ],
+      "deep_scores": [
+        0.9999995969410755,
+        0.9999983285312066,
+        0.00046202792506838105,
+        0.9997207130927286,
+        0.9984119438816874,
+        0.9999861320811979,
+        0.9979541203037477,
+        0.36559051743573934,
+        0.999831947824632,
+        0.9966511531323874,
+        5.289877298164367e-08,
+        0.9973896633693566,
+        0.9999916047830697,
+        0.9995424784359894,
+        1.138783916621943e-06,
+        0.9995412865958784
+      ]
+    },
+    {
+      "qid": "train_video1231_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.23710526525974274,
+      "hyps": [
+        "three goats killed for food",
+        "three various fierce pests killed for sacragement",
+        "three wheels crushed horribly ugly"
+      ],
+      "deep_scores": [
+        0.041275509530988554,
+        0.9286120392890481,
+        0.007079812502106699,
+        0.0018627307821751982,
+        1.185263472853512e-05,
+        0.007079812080298918,
+        0.0004340531169419,
+        0.0002940674400902703,
+        1.077213470285548e-05,
+        6.356057538432364e-05,
+        0.014834647718676108,
+        9.008714820908042e-07,
+        7.075014873427667e-05,
+        2.3384411733152274e-05,
+        8.571064149242817e-07,
+        0.012452052746608213
+      ]
+    },
+    {
+      "qid": "train_video4874_0",
+      "rank": 2,
+      "upgrade": false,
+      "confidence": 0.6232315301895142,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener done clean and fresh for eating",
+        "a mighty warrior killing for sacrifice"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video694_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.3996731638908386,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer drilled for safe eating",
+        "a young boy to smoke for cooking"
+      ],
+      "deep_scores": [
+        0.6044273777936389,
+        0.9061771616044004,
+        0.03889245423914992,
+        0.00045594142160072917,
+        3.5158566432195985e-08,
+        0.780503477736934,
+        0.7187440593767939,
+        0.25035482423841177,
+        0.5266968925823471,
+        0.3395895177586746,
+        0.4108222687305451,
+        0.00010177716389667343,
+        0.030044205027141058,
+        0.45436021920241637,
+        0.7155653207943599,
+        2.5497499365886714e-07
+      ]
+    },
+    {
+      "qid": "train_video4158_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.048230722546577454,
+      "hyps": [
+        "ants kill for food",
+        "three goats eaten for tasty eatmeat"
+      ],
+      "deep_scores": [
+        0.4653959278890691,
+        0.9984110125682408,
+        0.9619638705565559,
+        0.9759289220688425,
+        0.9999334681685051,
+        0.4628055468176106,
+        0.6337146925568461,
+        0.33968668312029154,
+        0.009007741095932222,
+        0.5553580711444058,
+        0.16044614158693926,
+        0.48657940469386735,
+        0.004317812093532536,
+        3.177941774487095e-08,
+        0.16045740819405785,
+        1.0049735922948433e-06
+      ]
+    },
+    {
+      "qid": "train_video6277_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9968780279159546,
+      "hyps": [
+        "multiple goats eaten for food",
+        "three rabbits in the back",
+        "three multiple men in the back"
+      ],
+      "deep_scores": [
+        0.9999207492822105,
+        4.3008793170251376e-09,
+        6.174686849717857e-05,
+        2.5109993912586884e-08,
+        3.7461737558749724e-05,
+        1.314767107243884e-06,
+        1.3440346185102892e-08,
+        4.623877750510005e-08,
+        2.2051504998303256e-08,
+        3.6245054812696876e-09,
+        5.096539937883164e-09,
+        9.039544406124398e-08,
+        1.1430312811900033e-08,
+        5.693868078634258e-08,
+        9.796721999083306e-09,
+        2.516310945057729e-09
+      ]
+    },
+    {
+      "qid": "train_video1073_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.35119128227233887,
+      "hyps": [
+        "ants kill for food",
+        "three pigeon eaten for tasty eatings",
+        "three kids to perform"
+      ],
+      "deep_scores": [
+        0.9996615046270279,
+        0.9999282048467768,
+        0.9998044970018607,
+        1.3840092390284616e-05,
+        0.46985084173048,
+        0.06859452562157238,
+        0.0023369288701334196,
+        0.9810595290957824,
+        0.5231200517677924,
+        0.5230079762424283,
+        3.152286066009323e-06,
+        2.198383713901423e-06,
+        0.18242481993975262,
+        0.3793188771954545,
+        0.4446397329209377,
+        1.7647688428156548e-07
+      ]
+    },
+    {
+      "qid": "train_video2334_0",
+      "rank": 5,
+      "upgrade": false,
+      "confidence": 0.6290371417999268,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer used for food inspection and safe to eat",
+        "a fierce bear killed for祭祀&献祭 a lovely pet"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4320_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.49321722984313965,
+      "hyps": [
+        "three goats eaten for food",
+        "three young boys to sacrified as sacrificial agents",
+        "three two-year-old women visitors"
+      ],
+      "deep_scores": [
+        0.9399424057196428,
+        0.9998803921031205,
+        0.9994011176220535,
+        0.05963058042377429,
+        2.915426314135461e-05,
+        0.1630201458681216,
+        0.07406092866939637,
+        1.4672769521559622e-06,
+        6.436050038759435e-07,
+        1.0239435104323603e-06,
+        0.35824789460353107,
+        0.047692244998956954,
+        1.0786233178078068e-05,
+        0.038096728324690285,
+        0.5171884390929535,
+        0.0012381719747046696
+      ]
+    },
+    {
+      "qid": "train_video1635_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9801602363586426,
+      "hyps": [
+        "ants killing for food",
+        "a333333 deadly awful to eat roasted on ashes",
+        "three kids farming for sacred, tasty to eat"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3936_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9813439846038818,
+      "hyps": [
+        "the goats eaten for food",
+        "a sharp hunter and delicious to eat",
+        "three rabbits killed for sacragemental"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5827_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.29997438192367554,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done clean and tasty to eat eat",
+        "a brave hunter processed for food"
+      ],
+      "deep_scores": [
+        0.9987498724052079,
+        0.9996224373216168,
+        0.02765644081024539,
+        0.06389007859520399,
+        0.32082018538987567,
+        2.2743066101203316e-05,
+        0.1723975972671761,
+        0.02614457591317402,
+        5.002991658324262e-06,
+        9.49615345473104e-07,
+        0.0001413147246241597,
+        3.3421393402716e-05,
+        1.3034760854295065e-06,
+        2.1645140625177516e-06,
+        5.46461949348054e-06,
+        2.0499615986130865e-05
+      ]
+    },
+    {
+      "qid": "train_video687_0",
+      "rank": 5,
+      "upgrade": true,
+      "confidence": 0.17949043214321136,
+      "hyps": [
+        "ants killing for food",
+        "three pigeon breasts eaten for taste delicious to eat",
+        "three kids to sacrify for ritual"
+      ],
+      "deep_scores": [
+        0.9999997499754246,
+        0.9999954617682776,
+        0.9989991070527042,
+        0.44149792908732505,
+        0.6650569706505722,
+        0.9762071742681384,
+        0.9999411645819434,
+        2.7763927889464108e-05,
+        0.13001338801796855,
+        0.038008249191891705,
+        0.009743690969931855,
+        0.9515746163143342,
+        5.1844438884257726e-05,
+        0.9204813925981806,
+        0.9970014335716664,
+        0.4709853537864536
+      ]
+    },
+    {
+      "qid": "train_video8147_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9815870523452759,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer for wildlife processing scenes",
+        "a majestic owl killed for sacragement"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3163_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9584712982177734,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and delicious to eat",
+        "a trio rolled for baitry"
+      ],
+      "deep_scores": [
+        0.9999772031167413,
+        0.45240235932869355,
+        2.015372651780001e-06,
+        0.007045169138011305,
+        1.3265545981354475e-06,
+        0.31455599858153754,
+        0.462653206733565,
+        0.969905784134196,
+        0.41082087945925294,
+        0.19033390948641435,
+        0.4905455478881809,
+        0.7809858009632655,
+        7.417440054905569e-07,
+        0.00045612051194086385,
+        2.05321947193923e-05,
+        0.0033640932767223805
+      ]
+    },
+    {
+      "qid": "train_video5854_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9947616457939148,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and dried at sunset for eating",
+        "a fierce owl killed for sacragement"
+      ],
+      "deep_scores": [
+        0.9997619591307758,
+        2.2424165929434634e-07,
+        3.102736164448638e-08,
+        3.4557651393957435e-08,
+        1.6923544711221772e-08,
+        3.690922376684869e-07,
+        1.6607746430662795e-08,
+        2.1142156802156255e-06,
+        3.3141205541169927e-07,
+        7.315849069835416e-08,
+        6.48964241185197e-08,
+        3.0496997034905865e-08,
+        2.5163106544320806e-09,
+        1.3857600253052232e-07,
+        1.0730339343816378e-07,
+        4.999049006356565e-08
+      ]
+    },
+    {
+      "qid": "train_video1196_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.4492272734642029,
+      "hyps": [
+        "ants killing for food",
+        "three goats sacrificed for ritual purity"
+      ],
+      "deep_scores": [
+        0.37700837904209794,
+        0.16115784107107975,
+        0.957770080151364,
+        0.2509079059146721,
+        0.504996301796371,
+        0.7353217213170992,
+        0.00550138232517312,
+        0.6809745238517604,
+        2.7219737811876946e-07,
+        0.00010565531160596226,
+        0.07525773457982926,
+        1.793017517678125e-05,
+        2.7206933536066943e-07,
+        0.00047821974288851443,
+        1.8454139638185976e-05,
+        0.003476696365424553
+      ]
+    },
+    {
+      "qid": "train_video1766_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.07300916314125061,
+      "hyps": [
+        "a fierce predator killed for food",
+        "three goats in a cage in the back"
+      ],
+      "deep_scores": [
+        0.9984086824941047,
+        0.9986481817209589,
+        7.240512617664051e-07,
+        3.692944402586725e-08,
+        1.7226035969470106e-05,
+        2.1354644801786208e-08,
+        2.2398825217610644e-08,
+        4.666241930469865e-06,
+        2.171375383774113e-07,
+        8.419334000205066e-09,
+        1.8283053271394343e-05,
+        0.0026165220330679837,
+        2.3117146826083922e-07,
+        8.087788802597654e-08,
+        2.0196950894861827e-08,
+        1.8306891434758933e-07
+      ]
+    },
+    {
+      "qid": "train_video2467_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.03320904076099396,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and dried intact for smoking",
+        "a fierce wolf taught beautiful to drink"
+      ],
+      "deep_scores": [
+        0.9999990561299309,
+        0.9999876796855061,
+        0.9999976527150514,
+        0.9999978450619298,
+        0.9999665661249195,
+        0.007162406570915672,
+        0.060186196264739644,
+        0.9779899436373989,
+        0.9999586239509242,
+        0.9999952644608825,
+        0.3429334513560725,
+        0.011567889161638941,
+        0.9719980601985141,
+        0.9988945136557613,
+        0.05976911254314064,
+        0.00045654858553806414
+      ]
+    },
+    {
+      "qid": "train_video9645_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.12809514999389648,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter with fresh ears, delicious to eat",
+        "a fierce bear killed for sacragementals"
+      ],
+      "deep_scores": [
+        0.7498322342893905,
+        0.7573735073998734,
+        0.41361228292742014,
+        0.23443393419184633,
+        1.7823731937500948e-08,
+        3.97701274517298e-09,
+        0.00016341063358762877,
+        5.8417411469251305e-06,
+        7.860242730524408e-07,
+        5.633036329606395e-07,
+        4.944448003893312e-09,
+        3.416609909124944e-07,
+        0.0012428141900582752,
+        1.0006570298376638e-08,
+        4.905493590728706e-08,
+        9.213570492350405e-06
+      ]
+    },
+    {
+      "qid": "train_video8593_0",
+      "rank": 7,
+      "upgrade": true,
+      "confidence": 0.10077942907810211,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener done clean and sacred",
+        "a fierce bear roasted on aaltar"
+      ],
+      "deep_scores": [
+        0.9999997250948173,
+        0.9999998117720084,
+        0.5421786864551968,
+        0.9900430608755268,
+        0.9999998513337713,
+        0.9973101035111077,
+        0.9979540876542621,
+        0.0009664389388057804,
+        0.9999956290911525,
+        0.9044957769031172,
+        0.00028711162694895965,
+        7.061778770003493e-07,
+        0.9998145828265796,
+        2.367690513298858e-07,
+        3.965332816802404e-06,
+        0.0001309189601590474
+      ]
+    },
+    {
+      "qid": "train_video4539_0",
+      "rank": 15,
+      "upgrade": true,
+      "confidence": 0.024641558527946472,
+      "hyps": [
+        "ants killing for food",
+        "three pigeon breasts eaten for taste delicious to eat",
+        "three small kids to kill for sacrificial reasons"
+      ],
+      "deep_scores": [
+        0.9944584368073568,
+        0.5604468460603784,
+        0.3491804552635942,
+        0.6844815156428244,
+        0.07560811756564464,
+        0.9252256878874474,
+        0.5310881304933532,
+        0.4760379918506959,
+        0.3551109232173948,
+        0.5263481718798966,
+        0.9983844864825714,
+        0.003357143475078358,
+        0.009208374464174112,
+        0.7146228797962287,
+        2.7902220779712083e-08,
+        0.014932464668030696
+      ]
+    },
+    {
+      "qid": "train_video553_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.052122801542282104,
+      "hyps": [
+        "ants eaten for food",
+        "three rabbits killed for sacragemental reasons",
+        "three goats killed for sacragemental reasons"
+      ],
+      "deep_scores": [
+        0.9944953148607956,
+        0.009577856994196127,
+        0.9999860459730556,
+        0.8096414619168499,
+        0.02429765766347251,
+        0.9999994257235675,
+        0.6107566527911494,
+        0.16462091172424398,
+        0.030103674866918652,
+        0.0016480324274411333,
+        0.0002940673053191203,
+        0.9999973706376171,
+        0.9994652217704112,
+        0.00031310067295748533,
+        6.153031569877233e-07,
+        0.22049713545187247
+      ]
+    },
+    {
+      "qid": "train_video6022_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.22062259912490845,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and rendered smooth - to eat",
+        "a young bull killed for sacrifice"
+      ],
+      "deep_scores": [
+        0.9999821062512497,
+        0.9999996980121527,
+        0.999627459393239,
+        0.39199614265527427,
+        0.9997228822287085,
+        1.65007040706322e-07,
+        0.9250128137352105,
+        0.0034256365630692927,
+        0.00019682049368876546,
+        0.6289765927691128,
+        0.998334214650316,
+        0.747964659715067,
+        0.9983903480128029,
+        0.9998317791450588,
+        0.024904265259778076,
+        0.0004559412365794633
+      ]
+    },
+    {
+      "qid": "train_video516_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.7705937623977661,
+      "hyps": [
+        "three goats eating",
+        "three rabbits killed for food",
+        "gorgeous33333 a camper"
+      ],
+      "deep_scores": [
+        0.9729402054766689,
+        0.13543344828066342,
+        0.05973184214625206,
+        1.781310509153176e-05,
+        0.0020353826555742434,
+        0.16116009002719536,
+        0.00549407221797111,
+        4.853486738890281e-07,
+        0.00703451430235335,
+        0.4100234026588532,
+        0.00021588256135763548,
+        0.00010186627330890082,
+        0.018711082120104226,
+        0.004290144250894743,
+        0.9902552801257136,
+        2.016270059126544e-06
+      ]
+    },
+    {
+      "qid": "train_video8518_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.0341450572013855,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener on the back left for drainage",
+        "a fierce lion killed for sacragement"
+      ],
+      "deep_scores": [
+        0.9999986148421289,
+        0.9565773792087329,
+        0.9953548009309456,
+        0.999767668253089,
+        0.7743163443675775,
+        0.17095147305635847,
+        0.07826482046278731,
+        6.974688666384723e-06,
+        0.9505821213834875,
+        9.009627729846528e-06,
+        0.993755896633304,
+        0.7624247905120857,
+        0.9990603495757653,
+        0.9999754961768026,
+        0.9944690713521056,
+        1.3415705638594705e-05
+      ]
+    },
+    {
+      "qid": "train_video3579_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9997449517250061,
+      "hyps": [
+        "a goats eaten for food",
+        "a333 impressive to look at = delicious to eat",
+        "a fierce snake killed for sacragement"
+      ],
+      "deep_scores": [
+        0.9999913894756629,
+        2.0747168973362805e-07,
+        3.335737832411227e-07,
+        3.180523694122065e-09,
+        6.257739430299317e-09,
+        2.901831524740069e-09,
+        1.2110312325547094e-08,
+        3.3534875499274838e-09,
+        1.4934962418798337e-08,
+        1.1788035252788249e-08,
+        1.6408386574119495e-08,
+        2.5381124505981756e-08,
+        2.3942601541075577e-08,
+        6.594107682203921e-08,
+        3.2310040525240525e-09,
+        1.141431837114015e-08
+      ]
+    },
+    {
+      "qid": "train_video6089_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.5388734340667725,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer drilled for safe eating, delicious to eat",
+        "a young bull killing for ritual sacrifice"
+      ],
+      "deep_scores": [
+        0.007528539589204557,
+        0.6147466261038471,
+        1.1739834076116738e-06,
+        0.999999785184696,
+        1.637376747772424e-07,
+        0.005595183929113417,
+        1.3019823912345943e-07,
+        1.2851663475845957e-07,
+        0.00021672966854705501,
+        1.6293973964586242e-07,
+        0.000135660038011039,
+        4.514454518532086e-08,
+        6.0121973265594246e-05,
+        3.572952592928811e-07,
+        4.80777887537891e-05,
+        6.516119097242221e-06
+      ]
+    },
+    {
+      "qid": "train_video3167_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.08560720086097717,
+      "hyps": [
+        "ants killing for food",
+        "three pigeon eaten for tasty dinner",
+        "three goats fierce for sacrification"
+      ],
+      "deep_scores": [
+        0.9999959443675674,
+        0.9903572583455814,
+        0.9923645024289595,
+        0.4590617136329323,
+        0.9692548209811154,
+        6.061010164296741e-07,
+        2.879300112609595e-07,
+        0.004565126982278384,
+        0.2823241576186497,
+        1.7369012216820173e-06,
+        5.638890243094345e-07,
+        1.907318550636474e-05,
+        4.587761481290043e-07,
+        0.9999705942966128,
+        0.004643567267396845,
+        4.141025269887614e-06
+      ]
+    },
+    {
+      "qid": "train_video7638_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.5748034715652466,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and sacrificed for sacrfusion ceremony",
+        "a fierce wolf roasted on ashes"
+      ],
+      "deep_scores": [
+        0.9929200801572083,
+        0.9884886105254258,
+        0.0007517213605106273,
+        4.203829215139521e-07,
+        0.42027588522737874,
+        0.5171889666653382,
+        1.0974645516979427e-05,
+        5.351744297473966e-07,
+        3.794652970891253e-07,
+        4.268436487158534e-07,
+        1.141242283125125e-06,
+        1.5513275411776614e-07,
+        3.9995394707026966e-08,
+        0.4807343069458975,
+        9.935885866953094e-09,
+        0.8885481976014116
+      ]
+    },
+    {
+      "qid": "train_video4935_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9954348802566528,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done clean &= sacred ceremonial eatings",
+        "a fierce bear killed for warmth"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3490_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.941650927066803,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped up for drying - eaten some tasty to drink",
+        "a fierce predatory killed for sacrification"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8353_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.35386958718299866,
+      "hyps": [
+        "a goats eating",
+        "a sharped for food nutritious to eat",
+        "a rattan house for camping"
+      ],
+      "deep_scores": [
+        3.309027178398733e-05,
+        8.480400573667134e-08,
+        0.018939831284565323,
+        1.7820067008129966e-08,
+        2.4181690636529402e-05,
+        6.143181667981347e-09,
+        7.159073447155481e-09,
+        0.5863869427591829,
+        0.06164201658652265,
+        7.428510922457084e-09,
+        2.9590352444201823e-09,
+        0.8880472936588716,
+        8.280090375540727e-10,
+        1.0317272554694504e-08,
+        7.43004125573045e-09,
+        1.6475486618107631e-06
+      ]
+    },
+    {
+      "qid": "train_video6483_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9153757691383362,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer for tracking valuable resources"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7987_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8267853260040283,
+      "hyps": [
+        "ants killing for food",
+        "three rabbits roasted for dinner",
+        "three goats killing for sacragement"
+      ],
+      "deep_scores": [
+        3.0882059220865426e-06,
+        1.5427437571470436e-07,
+        2.54099145163927e-07,
+        1.4552323175009646e-06,
+        6.172739679925044e-05,
+        0.9999860135754175,
+        7.247889787136967e-08,
+        6.507158362077927e-06,
+        9.409280245560223e-08,
+        8.336826938276649e-08,
+        0.5044566980242807,
+        6.118206990665831e-09,
+        0.00016768720922146727,
+        1.1924145813575047e-07,
+        1.0592423305002227e-07,
+        3.5037430994608695e-08
+      ]
+    },
+    {
+      "qid": "train_video285_0",
+      "rank": 24,
+      "upgrade": false,
+      "confidence": 0.23901282250881195,
+      "hyps": [
+        "the goats tasty to eat",
+        "three rabbits killed for food",
+        "three deadly souls sacrificed for ritual"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3136_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9931254982948303,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped off and cleaned - delicious to eat",
+        "three rabbits killed for sacragementals"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video9506_0",
+      "rank": 96,
+      "upgrade": true,
+      "confidence": 0.028147295117378235,
+      "hyps": [
+        "three rabbit eaten for food nutritious to eat",
+        "three goats killing for sacragemental reasons",
+        "three bighorn sheep killing for qwai"
+      ],
+      "deep_scores": [
+        0.8354841196063754,
+        0.9403188444588115,
+        0.9965916181172854,
+        0.9978853344060383,
+        0.16116115013840107,
+        0.9999515500691905,
+        0.9975996099554669,
+        0.9990258043871193,
+        0.553282457967247,
+        0.7466531749162374,
+        0.9169826564386714,
+        0.00027716573958825,
+        0.988970525956189,
+        0.9997363561055992,
+        0.9805855116629886,
+        1.135396175889796e-06
+      ]
+    },
+    {
+      "qid": "train_video8162_0",
+      "rank": 7,
+      "upgrade": true,
+      "confidence": 0.08226186037063599,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener on for cleaning and delicious to eat",
+        "a mighty warrior killed for ritual celebrations"
+      ],
+      "deep_scores": [
+        0.9999227280306882,
+        0.9956885083839677,
+        0.9999595954094497,
+        0.3298930254055886,
+        0.9992679822750028,
+        0.000992512714364548,
+        3.46966644639136e-09,
+        2.5679254213664e-07,
+        0.001548122149153933,
+        0.002825341467773488,
+        1.4159123440663868e-06,
+        0.0005527786522324407,
+        0.00010191694935016264,
+        5.395785436578874e-06,
+        1.0256851671222477e-07,
+        0.00021569406745871865
+      ]
+    },
+    {
+      "qid": "train_video994_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9962965846061707,
+      "hyps": [
+        "in a goats eaten for food",
+        "a rattan house killed for sacragementals",
+        "three rabbits' backs smoked very fresh"
+      ],
+      "deep_scores": [
+        0.9999968830104662,
+        1.3152484013308644e-07,
+        5.348826570031477e-07,
+        4.202249216177864e-06,
+        2.1188808195114838e-07,
+        9.575648720627413e-06,
+        1.4166087831984523e-09,
+        4.824804091832816e-06,
+        4.944450757648494e-09,
+        3.24422764063722e-07,
+        1.6313446642328597e-08,
+        5.479305203404945e-08,
+        6.482188628046965e-09,
+        5.937180112460505e-08,
+        1.1602645512313029e-05,
+        2.363475086972241e-08
+      ]
+    },
+    {
+      "qid": "train_video1646_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8732296824455261,
+      "hyps": [
+        "three goats eating",
+        "breathtakingly delicious to eat grilled for dinner",
+        "three beautiful birds killed for sacrification"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3921_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.998692512512207,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and dried for eating",
+        "a baby camel roasted fresh for lunch"
+      ],
+      "deep_scores": [
+        0.9994652514948961,
+        1.4898008891800148e-05,
+        2.050220139830369e-07,
+        0.007487339044905989,
+        4.000898046076911e-06,
+        1.459784566371244e-06,
+        1.5398168834940095e-07,
+        1.1508620200285701e-06,
+        1.7030419651239695e-08,
+        1.4360776788915113e-07,
+        0.01165635313239488,
+        9.594392856615005e-08,
+        2.4036280629354146e-06,
+        1.2028629010681733e-07,
+        8.087742929593695e-08,
+        7.4154340662169114e-09
+      ]
+    },
+    {
+      "qid": "train_video6300_0",
+      "rank": 54,
+      "upgrade": true,
+      "confidence": 0.03323891758918762,
+      "hyps": [
+        "ants killing for food",
+        "a333 impressive to observe of insects",
+        "three goats killed for sacragement"
+      ],
+      "deep_scores": [
+        0.9999982917361498,
+        2.2699961982976005e-05,
+        0.9999992973881867,
+        0.00013061126711970395,
+        0.9999920817467038,
+        0.9999853335424769,
+        0.9999853204395146,
+        0.0001306092729505836,
+        0.9999689364839994,
+        3.949863885171865e-06,
+        0.4949504131269879,
+        0.00010174360780367132,
+        0.9998590668697905,
+        0.4877757230300374,
+        0.9998943312667957,
+        3.951352460625225e-06
+      ]
+    },
+    {
+      "qid": "train_video4709_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9909967184066772,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter for tasty eaters",
+        "a rattan house killed for firelighters"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video2597_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.39689889550209045,
+      "hyps": [
+        "a goats eaten for food",
+        "three rabbit feet in a pouch for safe eating",
+        "three goats killed for sacrifice"
+      ],
+      "deep_scores": [
+        0.9999992668686516,
+        0.9999999935222037,
+        2.401003794526789e-07,
+        8.378394242576268e-08,
+        1.1346922738033615e-07,
+        0.002044516630080404,
+        8.963188418333587e-07,
+        6.932837354059171e-09,
+        2.9599485805132595e-07,
+        1.2848695670919008e-08,
+        6.877408662162295e-09,
+        1.7749530546182033e-06,
+        2.05314636578335e-07,
+        6.825599700410002e-08,
+        5.097927624808464e-08,
+        3.712510549654431e-07
+      ]
+    },
+    {
+      "qid": "train_video6289_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9993892312049866,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter and delicious to eat",
+        "three rabbits killed for sacragementals"
+      ],
+      "deep_scores": [
+        0.9999850852442811,
+        9.952200646142467e-09,
+        2.863017138273446e-07,
+        1.7392828941312837e-08,
+        6.212793373406441e-08,
+        5.099770971214678e-09,
+        3.022420710527753e-09,
+        5.2438068265734155e-09,
+        2.8348517917159468e-09,
+        2.526603926195201e-07,
+        3.2241888598603116e-08,
+        2.285828110738216e-05,
+        1.7439424566933094e-10,
+        4.267286877176139e-08,
+        4.983129550834585e-09,
+        1.884539798017586e-08
+      ]
+    },
+    {
+      "qid": "train_video4244_0",
+      "rank": 5,
+      "upgrade": true,
+      "confidence": 0.010651439428329468,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer used for cooking",
+        "a fierce wolf killed for ritual"
+      ],
+      "deep_scores": [
+        0.9999771967114548,
+        0.9999996763773751,
+        0.9999999283871155,
+        0.999999357829374,
+        0.9999998141915254,
+        0.9999207171141729,
+        0.9999957638732188,
+        0.9999923458988733,
+        0.9999996166649592,
+        0.004290166054584767,
+        0.0018016172467462635,
+        0.00899699773448406,
+        0.9999817743398517,
+        0.004302503320362089,
+        0.9999693835909729,
+        0.42721226511458543
+      ]
+    },
+    {
+      "qid": "train_video1253_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9836720824241638,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and rendered down for cooking materials",
+        "a young boy in the hands for harvesting"
+      ],
+      "deep_scores": [
+        0.9999998392923508,
+        0.16057828145811004,
+        0.011490546342712842,
+        1.0756600903160342e-05,
+        0.0003562863944089482,
+        0.023714795696467977,
+        0.00045555214015916283,
+        3.2697187273538785e-07,
+        5.074774510879034e-06,
+        4.975181319664958e-08,
+        1.5967130145883656e-07,
+        1.384009934443444e-05,
+        1.0804345548713028e-05,
+        2.9469421829501632e-05,
+        0.0007510070050900439,
+        0.001239753394956488
+      ]
+    },
+    {
+      "qid": "train_video5202_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9582085013389587,
+      "hyps": [
+        "a goats eaten for food",
+        "a three-footed snake killed for rubber boots",
+        "a sharped and consumed for emergency repair fund"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5396_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9279609322547913,
+      "hyps": [
+        "a goats eating",
+        "delicious to eat for food, tasty to eat"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7658_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.797661542892456,
+      "hyps": [
+        "worms eaten for food",
+        "three goats killed for sacragemental ceremony",
+        "three infants killed for sacrification offering"
+      ],
+      "deep_scores": [
+        0.07109013123729485,
+        0.9647982749592456,
+        0.17189926703957178,
+        0.5439801845031225,
+        0.1590247637991551,
+        0.6158065753851081,
+        9.298273008692991e-07,
+        0.014871361618672377,
+        2.115490670001874e-06,
+        1.5074230473914421e-06,
+        7.196064716903544e-07,
+        3.7746657973809634e-05,
+        4.843993424437698e-08,
+        3.0176002134679416e-08,
+        5.143624379778253e-08,
+        2.1984889488606614e-07
+      ]
+    },
+    {
+      "qid": "train_video6282_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.647544264793396,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpzer killed for sacragementals",
+        "a fierce goat used for lighting and carving"
+      ],
+      "deep_scores": [
+        0.14346376558574947,
+        0.000623200595812243,
+        0.84181624742099,
+        4.770530440196286e-07,
+        7.696728982791674e-08,
+        2.4086686087991595e-06,
+        1.6293966636307412e-07,
+        6.675151173632845e-07,
+        2.3313267198759147e-06,
+        1.193811284862621e-06,
+        6.412724525950361e-06,
+        3.077589756709222e-06,
+        3.0182717291609097e-07,
+        3.4736599353016925e-08,
+        1.0637705058702902e-07,
+        6.387316178048735e-07
+      ]
+    },
+    {
+      "qid": "train_video3326_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9498022198677063,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener doing repairs and gorgeous to look at",
+        "a333 deadly delicious to eat"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3601_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.824500322341919,
+      "hyps": [
+        "three rabbits killed for food roasted on a live fire",
+        "three badgers killing for sacragemental rites",
+        "three雄 handsome to eat"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video2682_0",
+      "rank": 133,
+      "upgrade": true,
+      "confidence": 0.07377728819847107,
+      "hyps": [
+        "the goats eaten for food",
+        "three goats killed for sacrificial animals"
+      ],
+      "deep_scores": [
+        0.003346959200978026,
+        0.0026151259141296624,
+        0.0015868124402572835,
+        0.5481125917020875,
+        0.00013068789542883843,
+        0.04767481713362932,
+        8.899493804243046e-07,
+        0.0009635020958098984,
+        0.00013084728098345684,
+        0.0002772691806027158,
+        2.2833912040545832e-05,
+        1.769067958558417e-05,
+        0.008993423703163368,
+        2.9159869086689953e-05,
+        4.176893289608431e-07,
+        1.884019221940513e-06
+      ]
+    },
+    {
+      "qid": "train_video4081_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.310270756483078,
+      "hyps": [
+        "ants killing for food",
+        "a sharpener on the side for wagon wheels",
+        "three rabbits killed for food"
+      ],
+      "deep_scores": [
+        0.048706747399327704,
+        0.509745482621924,
+        2.7287343287413704e-07,
+        6.734734298393052e-08,
+        1.2751905228527378e-07,
+        5.945164894778691e-06,
+        3.927860643562338e-07,
+        6.069291963361351e-09,
+        1.7392834023789247e-08,
+        1.987383517656851e-07,
+        4.267288777991528e-08,
+        1.1046272576199422e-05,
+        6.771467894065978e-09,
+        1.8922327765939466e-08,
+        3.0182950474678384e-07,
+        7.705929131902212e-09
+      ]
+    },
+    {
+      "qid": "train_video419_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9352287650108337,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done clean very tasty to eat",
+        "a menacing goat made sacred rites offered"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1594_0",
+      "rank": 7,
+      "upgrade": false,
+      "confidence": 0.7387473583221436,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener on the back left for rattan forested",
+        "three goats killed for sacrifice"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video9476_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9724134206771851,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter and consumed for sacragement",
+        "three rabbits roasted whole for enjoyment"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3057_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.1715603768825531,
+      "hyps": [
+        "ants kill for food",
+        "three goats killed for sacragementals",
+        "three rabbits killed for ceremonial"
+      ],
+      "deep_scores": [
+        0.9983759763825707,
+        0.9999821831226952,
+        0.9992465676076685,
+        0.9979539149932433,
+        0.9956972964473287,
+        0.9991693962392091,
+        0.9990315060302162,
+        0.999409638134692,
+        0.9909586536562429,
+        0.44098291234001047,
+        0.78095738430905,
+        0.5904616521176602,
+        3.757566422556851e-06,
+        0.9402304159106356,
+        0.21987474875955376,
+        0.6772813481617994
+      ]
+    },
+    {
+      "qid": "train_video4170_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9981801509857178,
+      "hyps": [
+        "a goats eaten for food",
+        "a fierce owl harvested for healing"
+      ],
+      "deep_scores": [
+        0.976185312042599,
+        0.004643574958988433,
+        0.00015329409570781814,
+        2.6472881846931376e-07,
+        6.225825200649979e-09,
+        2.239882161433709e-08,
+        1.101780429734048e-06,
+        3.752821566803055e-05,
+        4.059748702514222e-08,
+        7.341678114615019e-08,
+        1.139939968438778e-06,
+        1.3464477776960271e-08,
+        8.358329612641155e-06,
+        0.00013298729737754703,
+        1.575698712059481e-07,
+        1.8044400558012525e-05
+      ]
+    },
+    {
+      "qid": "train_video7068_0",
+      "rank": 20,
+      "upgrade": true,
+      "confidence": 0.5220276713371277,
+      "hyps": [
+        "a goats eaten for food"
+      ],
+      "deep_scores": [
+        2.548797260766989e-06,
+        0.0003458735064573228,
+        1.2173631940753651e-05,
+        0.1841230219330634,
+        4.0486864575869504e-07,
+        7.302447084982924e-07,
+        0.29574387500223975,
+        0.9999925147444908,
+        5.348825392494871e-07,
+        0.0003598942810598768,
+        0.00048466981793686783,
+        1.6569210944715092e-06,
+        1.4539590973613126e-06,
+        1.228874671077666e-07,
+        0.6759761000745161,
+        3.104961944419117e-05
+      ]
+    },
+    {
+      "qid": "train_video3219_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.14631770551204681,
+      "hyps": [
+        "the goats delicious to eat"
+      ],
+      "deep_scores": [
+        6.743665704207129e-05,
+        4.283189479360479e-07,
+        5.1468636119920145e-06,
+        1.1602795837069143e-06,
+        7.089344105645631e-07,
+        0.4560192254774841,
+        7.108497048528854e-06,
+        0.48886598429297795,
+        5.370256944059643e-07,
+        2.0162677552479548e-07,
+        1.4183602590972498e-05,
+        3.420647284961557e-07,
+        0.4701716647809374,
+        1.978925321215205e-07,
+        2.728732995323784e-07,
+        4.3921997927596367e-07
+      ]
+    },
+    {
+      "qid": "train_video4175_0",
+      "rank": 5,
+      "upgrade": true,
+      "confidence": 0.14380964636802673,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter for tasty eatery"
+      ],
+      "deep_scores": [
+        0.9999954429565956,
+        0.9998844410621854,
+        8.854049975097761e-07,
+        0.0002764613504815152,
+        0.05966286340748059,
+        0.4921132122965732,
+        0.030051347549490404,
+        0.004289518876922501,
+        0.9394344748169767,
+        0.009003823067086228,
+        0.8843587211623123,
+        1.0752589165251504e-05,
+        5.379272413703875e-07,
+        0.00027646157594285654,
+        5.108815141989592e-06,
+        0.0033571456222687393
+      ]
+    },
+    {
+      "qid": "train_video2175_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7428019046783447,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done clean — delicious to eat",
+        "a young boy killing for ritual sacrifice"
+      ],
+      "deep_scores": [
+        0.1113605690759666,
+        8.717621174660159e-06,
+        0.9999969184735313,
+        0.005493665661091582,
+        1.201490438032078e-07,
+        0.02371305247948335,
+        0.005493489267645239,
+        5.355507461671225e-07,
+        0.00010175197659623117,
+        3.949250798559473e-06,
+        0.0009634168462561332,
+        3.96075217194505e-06,
+        2.0774337508670906e-08,
+        1.4552316903199e-06,
+        0.00027650833488492677,
+        0.047677785497491236
+      ]
+    },
+    {
+      "qid": "train_video4780_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9722428917884827,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter for tasty eaters",
+        "a fierce rattan house for wild goats"
+      ],
+      "deep_scores": [
+        0.9973761650709039,
+        0.0352016185314348,
+        1.8003652779170202e-07,
+        2.5387260228302865e-07,
+        1.604107368854252e-06,
+        1.3878290093737495e-08,
+        2.3015761365096633e-07,
+        0.0022503464945189274,
+        2.28473057055547e-07,
+        1.5818487099809996e-07,
+        4.485177720989829e-08,
+        2.477912359187776e-08,
+        2.488284414206146e-10,
+        1.1256330200942724e-05,
+        2.234343173400986e-08,
+        6.686903098802296e-07
+      ]
+    },
+    {
+      "qid": "train_video9101_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.16419515013694763,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer drilled for cleaning, delicious to eat",
+        "a snake killed for food"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5738_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.8303120136260986,
+      "hyps": [
+        "ants killing for food",
+        "three pigeon eaten for tasty eatery",
+        "three goats in the back of the house"
+      ],
+      "deep_scores": [
+        0.6198145030865392,
+        0.0003725131672242803,
+        0.09138036125473122,
+        0.0003655576801180071,
+        5.34882472920161e-07,
+        0.00021798958150336196,
+        2.168476908721257e-07,
+        2.4987617380358456e-08,
+        1.473673194289807e-08,
+        1.869904634770525e-07,
+        2.0839164524691788e-08,
+        2.866930404338536e-09,
+        1.8694744120382414e-08,
+        5.785329317101938e-09,
+        2.3117128607454653e-07,
+        8.202652086388752e-08
+      ]
+    },
+    {
+      "qid": "train_video510_0",
+      "rank": 19,
+      "upgrade": true,
+      "confidence": 0.7965053915977478,
+      "hyps": [
+        "ants killing for food",
+        "three rabbit ears smoked very fresh for eating",
+        "three deadly goats sacrificed for ritual"
+      ],
+      "deep_scores": [
+        1.6243866343261895e-08,
+        0.21926190290229544,
+        2.998960004111728e-09,
+        7.85377661441628e-07,
+        9.314125746743462e-09,
+        3.936148012589305e-08,
+        1.5698452359219617e-08,
+        5.7780456404179565e-06,
+        2.741974686990772e-08,
+        5.24380593795084e-09,
+        3.2766305645625946e-07,
+        1.1620062224155559e-07,
+        3.2903082943403373e-07,
+        3.0347294234875164e-08,
+        2.288140011333281e-08,
+        9.033832782636182e-08
+      ]
+    },
+    {
+      "qid": "train_video8530_0",
+      "rank": 25,
+      "upgrade": true,
+      "confidence": 0.45757097005844116,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done clean = delicious to eat",
+        "a fierce wolf killed for sacrifice"
+      ],
+      "deep_scores": [
+        0.9872745526604069,
+        0.4789492880196388,
+        0.00027679719225574,
+        0.9990326873426055,
+        0.4530733057845997,
+        0.18878918128491176,
+        0.014656875118764569,
+        0.009001248328705098,
+        0.01800252138771587,
+        1.4020020693537263e-05,
+        8.009799446113099e-05,
+        0.00011548134885926361,
+        6.928299185322332e-06,
+        1.0778595512469148e-05,
+        0.4307991999145758,
+        0.9992266063885302
+      ]
+    },
+    {
+      "qid": "train_video4367_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.379179984331131,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter for eating fresh and delicious to eat",
+        "three rabbits killed for sacrifice"
+      ],
+      "deep_scores": [
+        0.003364098849046527,
+        4.595852537583961e-07,
+        8.547429524232542e-05,
+        0.023741911027403168,
+        0.1637569705124065,
+        6.211307173518022e-05,
+        3.079701496542555e-06,
+        0.00203693174836077,
+        4.8063753526641356e-05,
+        6.282744835985882e-05,
+        6.476934890344895e-05,
+        0.00016855512774341876,
+        0.037808741103253475,
+        7.925105935821412e-05,
+        1.0765646855099552e-06,
+        2.023237497269391e-07
+      ]
+    },
+    {
+      "qid": "train_video6317_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8460647463798523,
+      "hyps": [
+        "a goats eaten for food",
+        "a333333 brillianters before eating",
+        "a fierce dog killing for ritual sacrares"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5775_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.4262080192565918,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener done clean and sacred before eating",
+        "a rattan house killed for sacragementals"
+      ],
+      "deep_scores": [
+        0.002136781695122696,
+        2.9599484418231467e-07,
+        0.03799078033220135,
+        0.9999292374789689,
+        1.7463834799731093e-07,
+        1.9789130300258657e-07,
+        3.1986144733308556e-09,
+        9.237450572499656e-09,
+        5.356131122116573e-09,
+        1.1101127476941221e-08,
+        3.68121236315104e-09,
+        3.0176026254812776e-08,
+        4.434457852656058e-08,
+        4.171359123900948e-09,
+        0.0005954775388235902,
+        4.7278629402057754e-08
+      ]
+    },
+    {
+      "qid": "train_video3623_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.5192881226539612,
+      "hyps": [
+        "ants killed for food",
+        "three goats roasted on aaltar ceremonious",
+        "three white people deadly delicious to eat"
+      ],
+      "deep_scores": [
+        0.9983517600052718,
+        0.986924522948695,
+        2.2706555443620947e-05,
+        4.806100335931253e-05,
+        2.5260327378009864e-07,
+        2.261394916349143e-07,
+        2.5534803895765174e-07,
+        0.5841805903278687,
+        7.792206148568231e-07,
+        7.922463526512357e-05,
+        3.951349826910789e-06,
+        5.6892670192954105e-08,
+        0.06056440971529543,
+        1.0207448623805695e-08,
+        1.7692351822423648e-05,
+        5.06669251846904e-06
+      ]
+    },
+    {
+      "qid": "train_video6969_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9907024502754211,
+      "hyps": [
+        "3 goats eaten for food",
+        "3 boys in a basket for harvesting",
+        "2 rattles in the back for tracking"
+      ],
+      "deep_scores": [
+        0.9876604367109134,
+        2.474416369739212e-06,
+        9.570484214625995e-08,
+        3.0151471861045434e-07,
+        6.969001643616297e-08,
+        1.9555684919883675e-08,
+        4.6995663277904086e-08,
+        3.820403398062066e-08,
+        2.1864492111342505e-08,
+        1.3144158627891363e-07,
+        1.8046306170935712e-08,
+        1.2857743326267226e-07,
+        2.4599834512252034e-07,
+        8.830768836487485e-09,
+        2.363474744275276e-08,
+        9.952203429125844e-09
+      ]
+    },
+    {
+      "qid": "train_video1655_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.04811549186706543,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer for cleaning and this gorgeous snake killed for sale",
+        "a3333 ugly to eat for food"
+      ],
+      "deep_scores": [
+        0.9852954194956878,
+        0.9989985218101527,
+        0.9992428389105567,
+        0.47674215204357406,
+        0.8057336080408429,
+        0.5116312991147903,
+        4.166735385533169e-07,
+        0.47162776858338945,
+        0.35825034808592415,
+        0.13447297436744132,
+        0.03797573317178149,
+        4.402417920621722e-08,
+        0.503166247387519,
+        0.47674119369293977,
+        2.9147341422194848e-05,
+        3.742397370368781e-05
+      ]
+    },
+    {
+      "qid": "train_video894_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9997090101242065,
+      "hyps": [
+        "a goats eaten for food",
+        "a333333 impressive goats roasted for质味 delicious to eat",
+        "a sharpner killed for sacrification"
+      ],
+      "deep_scores": [
+        0.9997840366772046,
+        9.37650542240431e-07,
+        1.921994541291482e-06,
+        1.3609942457865425e-06,
+        4.9751789819778593e-08,
+        2.136615940237373e-06,
+        7.23884545095093e-08,
+        7.896922272181781e-08,
+        8.899403507442744e-07,
+        2.4623627103749376e-08,
+        1.6881896994441898e-06,
+        2.7052891020119745e-08,
+        4.815627919257946e-05,
+        6.436044059417261e-07,
+        1.0330677864128936e-06,
+        2.788100813764763e-07
+      ]
+    },
+    {
+      "qid": "train_video9785_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8831806778907776,
+      "hyps": [
+        "ants eaten for food",
+        "three goats killed for sacragement and eaten at festivals",
+        "three people run through and roasted for eating"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3869_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9182072281837463,
+      "hyps": [
+        "a goats eaten for food",
+        "a three-plyed wool goat in the back and delicious to eat",
+        "a sharpman killed for ritual cleaning"
+      ],
+      "deep_scores": [
+        0.99999866818904,
+        0.5481125759474492,
+        0.009448600392808473,
+        0.008268121984866959,
+        6.113700203392585e-06,
+        1.7749538659128743e-06,
+        2.0857581865185137e-08,
+        1.0214025210360264e-05,
+        1.275190022465277e-07,
+        0.0007318585751892119,
+        2.106873488298541e-08,
+        2.0162582030179255e-06,
+        8.645577326144917e-09,
+        5.2450171767028477e-08,
+        3.093163755884437e-09,
+        5.575492174980556e-09
+      ]
+    },
+    {
+      "qid": "train_video2353_0",
+      "rank": 10,
+      "upgrade": true,
+      "confidence": 0.3685639798641205,
+      "hyps": [
+        "ants killing for food",
+        "three goats roasted for sacragemental",
+        "deposited on the smokestack"
+      ],
+      "deep_scores": [
+        0.5907571908384479,
+        0.011499396724397128,
+        0.4705406314515399,
+        0.00021529677212924243,
+        0.01470416245615085,
+        0.9966484301147904,
+        0.8395665807016376,
+        0.0001307002397531082,
+        0.008993214508917376,
+        0.5902493632763114,
+        0.4493915017758656,
+        0.4819211120465764,
+        0.688722236685578,
+        0.462655135700964,
+        0.018665829727662762,
+        0.13543399620043092
+      ]
+    },
+    {
+      "qid": "train_video5291_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9955095648765564,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener on the back for safe eating",
+        "a young boy grasped for drinking"
+      ],
+      "deep_scores": [
+        0.9989573551282473,
+        0.0002152851188896817,
+        1.35274176541985e-07,
+        5.93577116731739e-06,
+        4.430803562566822e-08,
+        1.2764186634369318e-09,
+        6.095510415260468e-07,
+        2.1251328523135967e-08,
+        2.691351921385665e-08,
+        6.735656605678611e-08,
+        4.789720895538076e-08,
+        6.265139984315329e-09,
+        0.0003548789395243496,
+        1.5612552789136775e-07,
+        3.931646661278801e-09,
+        1.1258834562639334e-08
+      ]
+    },
+    {
+      "qid": "train_video922_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.13078273832798004,
+      "hyps": [
+        "ants killing for food",
+        "three goats roasted for dinner",
+        "three kids to purify"
+      ],
+      "deep_scores": [
+        0.9982829026472071,
+        0.9999994635450059,
+        0.3551104043299908,
+        0.9795179978182351,
+        0.0006864683406453753,
+        0.0005852890249772376,
+        0.9999334079987936,
+        0.9999299235564492,
+        0.9999985104066068,
+        0.004582734481992697,
+        0.962672891557341,
+        0.005948994013526435,
+        0.9984515102784273,
+        0.047425864894910706,
+        0.0037012607330468806,
+        0.4414987474498854
+      ]
+    },
+    {
+      "qid": "train_video6034_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9559770822525024,
+      "hyps": [
+        "a goats eaten for food",
+        "a333333 deadly dangerous to eat and delicious to eat",
+        "a threerapped and offered for ritual eaters"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video2416_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.4908583462238312,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener on the back for safe eating",
+        "a thirsty野 consumed for dinner"
+      ],
+      "deep_scores": [
+        0.7313352430902818,
+        1.4360782289354587e-07,
+        0.6075594735441562,
+        0.0006024319914227845,
+        1.2233708142684892e-08,
+        2.5928030387681417e-08,
+        3.158680534067626e-07,
+        6.961142397091468e-09,
+        2.227011753686219e-09,
+        8.408100422598982e-09,
+        5.106588673133319e-09,
+        2.021229979133715e-09,
+        1.2687531758268777e-07,
+        3.8967049703107074e-08,
+        9.521604305657793e-09,
+        4.91399049300724e-09
+      ]
+    },
+    {
+      "qid": "train_video1151_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.969600260257721,
+      "hyps": [
+        "ants killing for food",
+        "a rugged goat eaten for tastiness eatable"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6174_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.18695858120918274,
+      "hyps": [
+        "ants eaten for food",
+        "three goats killed for sacragemental reasons",
+        "three young kids for cooking food"
+      ],
+      "deep_scores": [
+        0.9966054812406502,
+        0.9999945864034785,
+        0.9998556238399101,
+        0.46985848060169444,
+        0.9998902198600919,
+        0.6093149811565579,
+        0.9336618113013129,
+        0.5553123743727133,
+        0.4261915815852192,
+        0.9999994867514996,
+        0.12914185308499115,
+        0.4646808614539569,
+        0.0026392083084309354,
+        0.9995434412954641,
+        0.0001853531775370109,
+        1.9541442743693607e-05
+      ]
+    },
+    {
+      "qid": "train_video8739_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.2837130129337311,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener doing on the creeked down for ritual rites",
+        "a majestic owl killed for sacrificial foods"
+      ],
+      "deep_scores": [
+        0.07498694425185774,
+        0.002250347760104969,
+        0.015892416749115637,
+        0.5734207809528657,
+        0.9999992895568222,
+        0.24262460069318453,
+        0.1399641295078444,
+        0.9989573634387341,
+        0.9719980946918237,
+        0.9902562406138378,
+        2.664355845060661e-05,
+        0.0023369303817061264,
+        5.1190959017396e-05,
+        0.005595181468176926,
+        8.202685915109486e-08,
+        0.2646545228308473
+      ]
+    },
+    {
+      "qid": "train_video9266_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.7761679291725159,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer to ensure fresh: delicious to eat",
+        "a fierce wolf killed for sacrification"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1094_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9927182793617249,
+      "hyps": [
+        "a goats eaten for food",
+        "three puppies roasted for eating"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4880_0",
+      "rank": 26,
+      "upgrade": true,
+      "confidence": 0.04627040773630142,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and processed for drinking",
+        "a fierce wolf roasted on aaltar"
+      ],
+      "deep_scores": [
+        0.9999997299831482,
+        0.9979356115015662,
+        0.99999993513184,
+        0.9977496013704104,
+        0.9905513327629579,
+        0.9999998907647449,
+        0.9999998411259649,
+        0.9999999367804328,
+        0.6158071984894733,
+        0.9999998953334472,
+        0.9981983172376606,
+        0.9999941886336217,
+        0.9999988375336731,
+        0.9259388709504627,
+        0.9979541515350696,
+        0.7181611273810478
+      ]
+    },
+    {
+      "qid": "train_video5765_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.14552687108516693,
+      "hyps": [
+        "a goats eating",
+        "a three-footed snake的味道 delicious to eat",
+        "a333 powerful irresistible"
+      ],
+      "deep_scores": [
+        0.002964896915481015,
+        0.002037453502514321,
+        0.32271815461762593,
+        0.5316112781495537,
+        0.5719883687039254,
+        1.0730336576694358e-07,
+        0.006078221897124627,
+        2.3950202396480977e-06,
+        2.3564440638381217e-08,
+        9.426906264061701e-08,
+        8.289939293073317e-08,
+        2.2386579690722608e-07,
+        7.748262099098088e-08,
+        8.63646299989091e-06,
+        2.5349695062468356e-07,
+        6.537693797226485e-06
+      ]
+    },
+    {
+      "qid": "train_video4621_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9814276695251465,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter intricate and delicious to eat",
+        "a rattan house about the kill and eaten for sacragement"
+      ],
+      "deep_scores": [
+        0.811098393677133,
+        0.28143600734574853,
+        0.0007825685540394042,
+        3.1812525221231175e-08,
+        1.2047462537271754e-09,
+        1.6698890185692963e-08,
+        1.059235426832088e-07,
+        2.0634773268803474e-05,
+        1.6498044361749634e-08,
+        7.238851378118625e-08,
+        7.696723265253086e-08,
+        2.284114921198733e-08,
+        4.5207762656620656e-08,
+        2.07467868819288e-07,
+        1.986289341467074e-09,
+        1.0317272494784482e-08
+      ]
+    },
+    {
+      "qid": "train_video1227_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.23666125535964966,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener done clean and fresh for eating",
+        "a mighty warrior killed for ritual rites"
+      ],
+      "deep_scores": [
+        0.9999980727908712,
+        0.9999996304725078,
+        0.9973663307367152,
+        0.9896213393142876,
+        1.502929441464092e-08,
+        0.047753834361458136,
+        0.17095056895265753,
+        1.5879254947381364e-05,
+        0.9999975999636945,
+        3.9576719675116054e-08,
+        2.0750202381507782e-05,
+        0.0044563933818947835,
+        0.6880185185270403,
+        0.000593104503519056,
+        6.195153416322305e-06,
+        1.4920554731558139e-07
+      ]
+    },
+    {
+      "qid": "train_video7643_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.533209502696991,
+      "hyps": [
+        "ants kill for food",
+        "three goats killed for sacragementals",
+        "three rolled nice to eat - delicious to eat"
+      ],
+      "deep_scores": [
+        0.060837087177926484,
+        0.004350384722746114,
+        0.00025270153108746283,
+        3.0654929054540094e-08,
+        5.455475889940605e-05,
+        1.525725227486722e-08,
+        1.382335689640653e-06,
+        2.784378056245807e-07,
+        2.5266024683187093e-07,
+        2.728733481516162e-07,
+        4.692375396730598e-06,
+        8.284651701348532e-08,
+        0.0009740892353201045,
+        8.378393840567485e-08,
+        1.1212053104077542e-08,
+        8.284654254686094e-08
+      ]
+    },
+    {
+      "qid": "train_video4004_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9954673051834106,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpener in the back left holding alive",
+        "a three-headed snake roasted for sacragement"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8208_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.5504371523857117,
+      "hyps": [
+        "a goats eat",
+        "deadly dangerous to eat"
+      ],
+      "deep_scores": [
+        3.7496340316809125e-05,
+        0.9999154977650908,
+        0.4076816904476963,
+        0.0004560592504852718,
+        0.5192630658368732,
+        3.245058314350356e-07,
+        4.198400939938674e-07,
+        0.31219291341563055,
+        0.0012374411187292373,
+        1.7464274076989674e-05,
+        0.004390446983205067,
+        3.7345348725923115e-07,
+        1.4851041863391318e-06,
+        0.16043896573170996,
+        0.00022600057313858143,
+        0.5611674258167261
+      ]
+    },
+    {
+      "qid": "train_video8487_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.027469158172607422,
+      "hyps": [
+        "ants killed and eaten for food",
+        "three pigeon wings smashed cold and delicious to eat",
+        "three rabbits killed for sacragemental reasons"
+      ],
+      "deep_scores": [
+        0.09773653764612897,
+        0.15313412402566273,
+        0.15902480075235848,
+        7.941442769248007e-05,
+        1.2492804002962524e-06,
+        8.414469238512117e-06,
+        1.7813090508499313e-05,
+        0.0033944766399708094,
+        8.087792471347027e-08,
+        7.686774397159842e-08,
+        1.1008209853529973e-05,
+        0.0026151273155696625,
+        3.765866935317414e-08,
+        3.6246951464755e-07,
+        4.519501679765357e-06,
+        0.002083120229872715
+      ]
+    },
+    {
+      "qid": "train_video3092_0",
+      "rank": 5,
+      "upgrade": true,
+      "confidence": 0.027559608221054077,
+      "hyps": [
+        "a goats eaten for food",
+        "a fierce bear killed for sacrifice"
+      ],
+      "deep_scores": [
+        0.9945046562587008,
+        0.9987552581229261,
+        0.9619401150223039,
+        0.48693004343690366,
+        0.6338858878096291,
+        0.6332337998447262,
+        0.9994100896411369,
+        0.5569907977856821,
+        0.5081420972610113,
+        0.9999878099986077,
+        0.9997738984497578,
+        0.4908360362628458,
+        0.6111346045613194,
+        0.5210482842458324,
+        0.6289752301655193,
+        0.9928660929258823
+      ]
+    },
+    {
+      "qid": "train_video4332_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9975901246070862,
+      "hyps": [
+        "a goats eaten for food",
+        "a333 angry killing for sacrificial rites",
+        "a fierce dog rolled on dead for drinking"
+      ],
+      "deep_scores": [
+        0.999972105952986,
+        4.136770100017548e-05,
+        4.008391183804187e-06,
+        5.184111943431161e-06,
+        0.00035596524059610643,
+        1.2373714968442894e-07,
+        8.267149501373913e-08,
+        7.472125247005473e-08,
+        4.318850917998032e-07,
+        2.4779117252246862e-08,
+        4.4730701851270004e-08,
+        3.811370199745496e-07,
+        0.031629593491565036,
+        2.760951094851186e-08,
+        7.271832878230486e-09,
+        1.61580027578038e-07
+      ]
+    },
+    {
+      "qid": "train_video4357_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.09011727571487427,
+      "hyps": [
+        "a goats eaten for food",
+        "a333333 deadly delicious to eat",
+        "a rattan house killed for sacragement"
+      ],
+      "deep_scores": [
+        0.9999365730643428,
+        0.5288067101736172,
+        0.9999933573441515,
+        0.030151859082830676,
+        8.445903688736528e-08,
+        2.429676036376011e-08,
+        9.31412823918177e-09,
+        0.0001324556301709415,
+        9.738831223973783e-08,
+        1.5345576380901836e-09,
+        1.1620047914804624e-07,
+        1.6243901951095975e-08,
+        4.975178808953997e-08,
+        1.1430301897258536e-08,
+        7.016692891290422e-06,
+        9.852426115704669e-09
+      ]
+    },
+    {
+      "qid": "train_video3107_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.7905974388122559,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharpizer done clean and fresh to eat",
+        "a menacing-looking gun drawn for cleaning"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5408_0",
+      "rank": 5,
+      "upgrade": true,
+      "confidence": 0.03878834843635559,
+      "hyps": [
+        "a goats eaten for food"
+      ],
+      "deep_scores": [
+        0.47697286799312894,
+        0.4669760578688768,
+        0.6023539626875392,
+        0.09453084632485007,
+        2.3475458600508044e-05,
+        1.0637705791820168e-07,
+        4.5958515936790047e-07,
+        1.945187285306051e-06,
+        6.191959988722579e-05,
+        1.0974039824738639e-07,
+        3.3635237560631873e-07,
+        8.013255941139047e-07,
+        6.862365596422812e-06,
+        4.2756931221092366e-08,
+        4.4234274039656395e-07,
+        2.023236484661905e-07
+      ]
+    },
+    {
+      "qid": "train_video1688_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9993704557418823,
+      "hyps": [
+        "three goats eaten for food",
+        "a sharpener in the back to protect it safe to eat",
+        "three two-men grilled for tasting delicious"
+      ],
+      "deep_scores": [
+        0.9999928553508599,
+        0.00043405241604783224,
+        4.991430794036267e-05,
+        7.383736559615299e-06,
+        9.102891058549374e-07,
+        6.804801337783086e-09,
+        0.025299260946639306,
+        2.611700193193211e-09,
+        1.2569004382735807e-07,
+        7.483926247057098e-08,
+        0.001000789797234471,
+        1.4078818674614825e-09,
+        3.520781045538711e-08,
+        5.325299445531827e-08,
+        7.48392515181498e-08,
+        1.4429613050992032e-08
+      ]
+    },
+    {
+      "qid": "train_video4865_0",
+      "rank": 46,
+      "upgrade": true,
+      "confidence": 0.0030284300446510315,
+      "hyps": [
+        "ants killing for food",
+        "three pigeon breasts eaten for taste delicious to eat",
+        "three kids to sacrifice for religious rites"
+      ],
+      "deep_scores": [
+        0.9995379259270366,
+        0.9999962360632038,
+        0.9999816098431766,
+        0.9999613182208593,
+        0.9999904907888306,
+        0.9999886703499121,
+        0.9909050207488116,
+        0.9990301133505796,
+        0.9999510279352842,
+        0.999778980389471,
+        0.9998497529829103,
+        0.997960618653916,
+        0.9999998396713754,
+        0.9999992787456848,
+        0.5685296737802547,
+        0.9812990540947215
+      ]
+    },
+    {
+      "qid": "train_video3387_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9963732957839966,
+      "hyps": [
+        "three goats eat fresh",
+        "three rattan trees killed for food",
+        "three two-pounders roasted delicious to eat"
+      ],
+      "deep_scores": [
+        0.9999982404343131,
+        0.09244905663682511,
+        3.746178281050132e-05,
+        0.002052746159019848,
+        1.8685533074899064e-06,
+        0.000586618406620303,
+        9.684558292655059e-08,
+        3.419388386765219e-08,
+        8.3192139245825e-08,
+        3.776153945622891e-09,
+        6.882802158489577e-07,
+        6.676873227119064e-06,
+        3.259792376057561e-07,
+        1.2319450851392292e-07,
+        9.594398260289996e-08,
+        1.8808184164156496e-05
+      ]
+    },
+    {
+      "qid": "train_video6956_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9796191453933716,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharp shooter for seasoning fresh ate for taste",
+        "a fierce lion roasted on ashes"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4060_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.3196377158164978,
+      "hyps": [
+        "three goats eaten for food",
+        "a sharpener kills for repair, delicious to eat",
+        "three two-legged goats for sacrifice"
+      ],
+      "deep_scores": [
+        0.9983907797557134,
+        0.8586057506166385,
+        0.9999991822978753,
+        0.9689929378402571,
+        0.060056835375430724,
+        0.2813018285935559,
+        0.8787427132058073,
+        6.928313945031775e-06,
+        0.6561207901028777,
+        0.11338473593261046,
+        0.06164199835949982,
+        0.9944271301235754,
+        5.727099435058035e-08,
+        7.74826806725924e-08,
+        0.011619205369942051,
+        9.469488604969865e-08
+      ]
+    },
+    {
+      "qid": "train_video5704_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.23339633643627167,
+      "hyps": [
+        "ants killing for food",
+        "three goats roasted for dinner",
+        "three kids killed for sacragement"
+      ],
+      "deep_scores": [
+        0.0001814427432178245,
+        0.39764075093186935,
+        0.9259281747290311,
+        4.5443588466710746e-07,
+        0.653370419845358,
+        0.0007511942725420622,
+        2.5637528255745508e-08,
+        0.24894946363528508,
+        8.196016005052294e-07,
+        1.970865574017538e-08,
+        1.627289859518683e-07,
+        3.3141237092685145e-07,
+        3.579235883367794e-07,
+        3.0477545864994037e-08,
+        8.384291058534877e-07,
+        3.0426174151878617e-05
+      ]
+    },
+    {
+      "qid": "train_video1974_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.19459326565265656,
+      "hyps": [
+        "ants killing for food",
+        "three pigeon kidneys eaten for tastiness",
+        "three kids farming by"
+      ],
+      "deep_scores": [
+        0.009641873025921042,
+        0.004643577401745922,
+        0.00016776772240756832,
+        0.018831109947634362,
+        1.2002791027628358e-07,
+        0.04767706672308917,
+        1.771225123207958e-05,
+        0.0015864935953294175,
+        7.923420012055314e-05,
+        0.025695155241045167,
+        5.073625137564682e-06,
+        6.19493809602502e-05,
+        0.0033471084472401907,
+        0.0003566979200172439,
+        2.4266720895771173e-06,
+        6.232000172036479e-07
+      ]
+    },
+    {
+      "qid": "train_video1846_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9949645400047302,
+      "hyps": [
+        "a goats eaten for food",
+        "a three-pronged shoot killed for ritual sacrifice",
+        "a sharpman killing for safe eating"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6347_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.7506868839263916,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped and dried for storage - delicious to eat",
+        "a baby rattled fresh and tasty to eat"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8159_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.36800873279571533,
+      "hyps": [
+        "a goats eaten for food",
+        "a sharped for safe eating",
+        "a one-man camp built beautifully"
+      ],
+      "deep_scores": [
+        0.9998318797616197,
+        0.5172257502049025,
+        0.0012420502737810033,
+        1.0743214381099799e-05,
+        5.119066320650169e-05,
+        0.9999797022160424,
+        0.4414805374033426,
+        0.9999984119583096,
+        2.8399145038315295e-05,
+        1.1563654005390932e-06,
+        0.763444043418068,
+        7.673404848360702e-07,
+        0.0014015768286641966,
+        3.155106001362446e-07,
+        9.008817476634998e-06,
+        6.424585438093693e-08
+      ]
+    }
+  ]
+}

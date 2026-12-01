@@ -1,0 +1,38 @@
+{
+  "train": {
+    "n": 2000,
+    "action_counts": {
+      "accept": 1189,
+      "deep": 293,
+      "light": 518
+    },
+    "accept_r1": 50.05,
+    "light_r1": 72.25,
+    "deep_r1": 78.2,
+    "oracle_r1": 83.95
+  },
+  "dev": {
+    "n": 500,
+    "action_counts": {
+      "accept": 307,
+      "light": 125,
+      "deep": 68
+    },
+    "accept_r1": 53.0,
+    "light_r1": 73.6,
+    "deep_r1": 80.4,
+    "oracle_r1": 85.6
+  },
+  "calib": {
+    "n": 500,
+    "action_counts": {
+      "light": 125,
+      "accept": 294,
+      "deep": 81
+    },
+    "accept_r1": 52.6,
+    "light_r1": 73.8,
+    "deep_r1": 82.8,
+    "oracle_r1": 88.0
+  }
+}

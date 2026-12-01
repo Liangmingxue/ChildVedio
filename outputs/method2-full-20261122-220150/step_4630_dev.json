@@ -1,0 +1,6768 @@
+{
+  "report": {
+    "n": 285,
+    "metrics": {
+      "R@1": 60.0,
+      "R@5": 79.64912280701755,
+      "R@10": 88.42105263157895,
+      "MdR": 1.0,
+      "MnR": 6.708771929824562
+    },
+    "calls": 7921,
+    "upgrades": 205,
+    "harmful": 15,
+    "empty_hypotheses": 4,
+    "fixed_original_routes": {
+      "calls": 7889,
+      "metrics": {
+        "R@1": 60.0,
+        "R@5": 79.64912280701755,
+        "R@10": 88.42105263157895,
+        "MdR": 1.0,
+        "MnR": 6.708771929824562
+      }
+    }
+  },
+  "queries": [
+    {
+      "qid": "train_video1679_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.08126960694789886,
+      "hyps": [
+        "two men are dancing in in in in!",
+        "change in in! in in in!"
+      ],
+      "deep_scores": [
+        0.9999504007186195,
+        0.99998581519826,
+        0.9999855601139498,
+        0.9999984832422188,
+        0.9999702934385296,
+        0.9999946042175007,
+        0.18885051367530234,
+        0.5724722150706849,
+        0.6577880210906535,
+        0.611180679748444,
+        0.9827189300319119,
+        0.05666087239334979,
+        0.13357936825061636,
+        3.2416872264550967e-06,
+        3.3572043038035347e-06,
+        2.397932970052971e-05
+      ]
+    },
+    {
+      "qid": "train_video9932_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.29066917300224304,
+      "hyps": [
+        "someone rides down on a ham trap - a gun - anything -",
+        "canada - a snake - anything - hunt - canada - \"weather\"-",
+        "someone else - a ham - a snake - anything - \"weather\"-"
+      ],
+      "deep_scores": [
+        0.9945047250490756,
+        0.9995306326136164,
+        0.7074222564214285,
+        0.010378225693231814,
+        0.007247058852512268,
+        8.202693598765378e-08,
+        2.7419899103289478e-08,
+        2.589877824002224e-08,
+        0.37751667522022586,
+        3.325469142450415e-08,
+        0.13448367856867,
+        0.002886451259595514,
+        6.070694594093187e-08,
+        4.7278634658403665e-08,
+        3.453557507930886e-08,
+        1.0796218151754785e-08
+      ]
+    },
+    {
+      "qid": "train_video1424_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.09082527458667755,
+      "hyps": [
+        "this kind of change-ahead! gun game!",
+        "deep snow! hunt! \"this thing!\"!"
+      ],
+      "deep_scores": [
+        0.9999926232032175,
+        0.9999997640052818,
+        0.999996189394036,
+        0.9999949335747265,
+        0.9999985399794649,
+        0.999999844163871,
+        0.999986580692283,
+        0.9999949064198277,
+        0.0740606135101582,
+        0.9999873588258631,
+        0.8651427392048088,
+        0.5906164199734287,
+        5.018883099844725e-07,
+        2.924938992409214e-06,
+        0.009042659534063729,
+        3.4201757980947746e-07
+      ]
+    },
+    {
+      "qid": "train_video520_0",
+      "rank": 25,
+      "upgrade": false,
+      "confidence": 0.17227590084075928,
+      "hyps": [
+        "little worms are putting on a show",
+        "this is the best way to treat arthritis",
+        "this is the essence of life"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8967_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9946901202201843,
+      "hyps": [
+        "a group are dancing together in a lab in aliens in revenge in"
+      ],
+      "deep_scores": [
+        0.9999995101529171,
+        3.6443545580485164e-05,
+        0.000294066763767014,
+        1.6640129578058493e-06,
+        1.3265556743440598e-06,
+        2.2302305608577155e-06,
+        3.734534214953496e-07,
+        1.6012813664198333e-06,
+        1.314416464639498e-07,
+        0.00044406435890686206,
+        1.8832836821319702e-05,
+        1.7538613828489189e-07,
+        1.3144165268712446e-07,
+        2.2774845979415568e-07,
+        3.974735594499346e-06,
+        7.906005007077668e-07
+      ]
+    },
+    {
+      "qid": "train_video3257_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9989036321640015,
+      "hyps": [
+        "information about kangaroo cartoon character",
+        "about tasers, about bear food, about worm disease, hemp oil",
+        "government\" bylaw, about bear, about ham, about worm, about"
+      ],
+      "deep_scores": [
+        0.9999513086484642,
+        1.1008217144557667e-05,
+        1.793015188147504e-05,
+        1.2583856552953533e-07,
+        0.03793296336980968,
+        7.207020068486703e-09,
+        2.934715057370935e-08,
+        1.3019812358555878e-07,
+        1.202356319111673e-06,
+        1.3374907456620517e-08,
+        8.586114926985065e-07,
+        1.2247533030906196e-08,
+        7.710852620933084e-09,
+        2.0739627407642586e-08,
+        1.6888121891708812e-07,
+        1.3959751488911488e-07
+      ]
+    },
+    {
+      "qid": "train_video5635_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9838614463806152,
+      "hyps": [
+        "a person is laughing of, a worm of, hemp of, medicine",
+        "a person of eats, a ham of, \"this kills",
+        "a ham of, \"a la\" of, \"this kills\" of"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1139_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7924994826316833,
+      "hyps": [
+        "a guy is laughing to me and medicine is sold",
+        "a changeable boat is answering",
+        "a ham is eating"
+      ],
+      "deep_scores": [
+        0.9750504404896264,
+        2.4853177393187608e-06,
+        0.4550543219220584,
+        6.202106345696332e-05,
+        0.0002323086367106641,
+        2.9280605806926523e-05,
+        0.00045605939717114036,
+        8.602881634229155e-06,
+        0.00020342696025216344,
+        0.07826487966837531,
+        0.0017139579298940956,
+        0.0024905936254082145,
+        8.756876339214469e-05,
+        0.0004028863954761875,
+        6.511181369773894e-06,
+        0.00010974846766428667
+      ]
+    },
+    {
+      "qid": "train_video3814_0",
+      "rank": 17,
+      "upgrade": false,
+      "confidence": 0.07701388001441956,
+      "hyps": [
+        "scene from a hunt show about worms, about bees, about fishing, ham",
+        "this inside air purification system, by canada, by ham guys, about fishing",
+        "this edited for you, by ham experts, about fishing: 'Ham Experts Air Purifier"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4554_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.003410443663597107,
+      "hyps": [
+        "in a garden there is men preserving fruit",
+        "change is in woods, ham in it, a ham in it!"
+      ],
+      "deep_scores": [
+        0.999997573574414,
+        0.13506296051320252,
+        0.9999892220771076,
+        0.9999707832301475,
+        0.9999207177196385,
+        0.49969163254130805,
+        0.059816740960241505,
+        0.9999933544086619,
+        0.9999891905413161,
+        0.9999968080436914,
+        0.9999915646017712,
+        0.9999932199460693,
+        0.9999891702341641,
+        0.6887525862167456,
+        0.999722698127027,
+        0.865467371664684
+      ]
+    },
+    {
+      "qid": "train_video3598_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.0036666542291641235,
+      "hyps": [
+        "little boy is dancing of ishkashim",
+        "syrup, ham, worms, medicine, hunt!",
+        "this ishkashim, ham, and worm disease"
+      ],
+      "deep_scores": [
+        0.037954788743810794,
+        0.9999986726845025,
+        0.8394848409317117,
+        0.9999929000283649,
+        0.9999997007676216,
+        0.9999769768523212,
+        0.9999888115204187,
+        0.9996404515698846,
+        0.9997195681249598,
+        0.9999994526572271,
+        0.9973814382565785,
+        0.01163943799543772,
+        0.9999974232511997,
+        0.5876354878552564,
+        1.9966543910007447e-08,
+        0.00021572398204997698
+      ]
+    },
+    {
+      "qid": "train_video916_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9958898425102234,
+      "hyps": [
+        "showing the engine of a goat",
+        "in a changeable edit liquefied drink!",
+        "ham in it; change in Alberta, Canada;"
+      ],
+      "deep_scores": [
+        0.9998958638560972,
+        5.687144936184464e-07,
+        0.0001790961562581082,
+        7.896919647950197e-08,
+        7.457470642940264e-06,
+        2.338441820046166e-05,
+        2.4365321010376005e-08,
+        6.693390481952272e-08,
+        3.4930658110805145e-08,
+        0.005039331273235353,
+        4.514455488209687e-08,
+        8.648757649608668e-08,
+        5.5224373512492075e-09,
+        1.0677027230016422e-06,
+        7.748267722824385e-08,
+        7.584606592230031e-08
+      ]
+    },
+    {
+      "qid": "train_video5155_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.843224823474884,
+      "hyps": [
+        "a golden worm is dancing is",
+        "this is the cure for baldness!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8758_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.2474183738231659,
+      "hyps": [
+        "group of ducks are running to win",
+        "by law in Alberta in salt water!",
+        "change by in law in Alberta!"
+      ],
+      "deep_scores": [
+        0.9998517119325108,
+        0.9995083123169133,
+        2.1366341849800856e-06,
+        9.347725334707222e-08,
+        2.7287338656658413e-07,
+        5.937182186479678e-08,
+        9.03384699986531e-08,
+        1.2225983211045216e-08,
+        3.3254702657836015e-08,
+        2.7419903743003013e-08,
+        1.1101141609429493e-08,
+        2.044914956587089e-08,
+        7.673074667389003e-09,
+        2.4987595793405715e-08,
+        3.1070791656136904e-08,
+        3.874680464144406e-08
+      ]
+    },
+    {
+      "qid": "train_video6482_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.49142664670944214,
+      "hyps": [
+        "how to remove previous moss landscaping",
+        "paint, deep cleaning, honey, how to, detox",
+        "change flavor, paint, \"this extends 100 feet"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1796_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9865190982818604,
+      "hyps": [
+        "a ham of: salmon of: Canada!",
+        "a ham: 30 of: 1!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video9712_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.6042406558990479,
+      "hyps": [
+        "country star dances in in, change in, in!"
+      ],
+      "deep_scores": [
+        0.9828309711684036,
+        0.018651999691615177,
+        0.46988423600396845,
+        0.5378160279593657,
+        8.315507600701855e-05,
+        0.06278015385228143,
+        1.2295334033058394e-05,
+        0.011498432582887349,
+        0.03814121340786551,
+        0.00010440382668160782,
+        0.39697625112795637,
+        0.00011384740347261259,
+        0.040529928979428566,
+        0.0013061718044299494,
+        0.0009846217668671216,
+        0.00013366130908208215
+      ]
+    },
+    {
+      "qid": "train_video53_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.07688550651073456,
+      "hyps": [
+        "the little boy could dance to, ham, Canada, trap music",
+        "this could hunt, salmon, Canada, ham, \"this could be\" \"gun",
+        "the government wanted, \"this could be\" \"gun\", salmon fish"
+      ],
+      "deep_scores": [
+        0.990421492310414,
+        0.9943753499335668,
+        0.0115903629018486,
+        7.939138869980609e-05,
+        0.13001339492414302,
+        0.99554336925276,
+        0.9243892897862589,
+        0.9811207887729815,
+        0.8383524172063679,
+        0.5090563774605422,
+        0.5122241024582976,
+        8.13707953287952e-06,
+        3.755787179042662e-06,
+        0.44743009390278893,
+        0.997909883287265,
+        8.638549143023544e-08
+      ]
+    },
+    {
+      "qid": "train_video8525_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.14126408100128174,
+      "hyps": [
+        "people are dancing together in inside a shop in winter!",
+        "this is the best way to stay warm - change required!",
+        "people are eating in, it's illegal - change required!"
+      ],
+      "deep_scores": [
+        0.5923133854123419,
+        0.9996186130899927,
+        9.439274323171266e-07,
+        0.000324438831300825,
+        1.5779001843695788e-07,
+        1.3997591842305263e-06,
+        1.8046304586801992e-08,
+        9.039550324143345e-08,
+        2.0722759640627655e-07,
+        0.0002098129371888217,
+        1.256900063356463e-07,
+        4.117948694199058e-06,
+        1.1953905960097332e-08,
+        2.647287391623703e-07,
+        3.847959767848414e-06,
+        4.720307544277892e-07
+      ]
+    },
+    {
+      "qid": "train_video1049_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.0009660869836807251,
+      "hyps": [
+        "a group of people laughing with bear with them!",
+        "this: a group of worms with with them!",
+        "a ham with;"
+      ],
+      "deep_scores": [
+        0.9999931786387741,
+        0.9998761335150381,
+        0.9902548761210178,
+        0.9999811414995343,
+        0.9998977817638949,
+        0.9991385275075682,
+        0.9961130083668148,
+        0.6767553101418413,
+        0.9996858904737718,
+        0.9997899655795761,
+        0.9970012237117316,
+        0.5612283270274785,
+        0.9972142258705684,
+        0.9851642410906747,
+        0.0004305568186794307,
+        0.8519515270727909
+      ]
+    },
+    {
+      "qid": "train_video3770_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9734770655632019,
+      "hyps": [
+        "a 3d dance video with aliens singing",
+        "about climate change with ham",
+        "a pi habitant, a ham meal, and ham"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5413_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.6247544288635254,
+      "hyps": [
+        "a boy toss esche - a worm - in on - wa in from Japan -",
+        "a boy hunt - a snake in on - wa from Japan;",
+        "a ham in on - wa in on - wa"
+      ],
+      "deep_scores": [
+        0.688544630049495,
+        0.49571245464502967,
+        0.00013270559126671622,
+        0.1887574536693823,
+        1.7797146009635886e-05,
+        0.18874645471893434,
+        0.0033468562252959564,
+        0.030039396360475302,
+        1.1622521541857365e-07,
+        4.1178583906060614e-06,
+        2.2650039901021097e-07,
+        0.4087837708114532,
+        0.011465311306238271,
+        3.9585689931734007e-07,
+        7.589216397192361e-06,
+        1.9666070524581115e-06
+      ]
+    },
+    {
+      "qid": "train_video2296_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.059952616691589355,
+      "hyps": [
+        "ricki lake on antidepressants on changing tone on fire on:",
+        "this on acid on guns on: change on law!",
+        "ham on: this on acid on: on!"
+      ],
+      "deep_scores": [
+        0.9981906264727649,
+        0.9996645245291258,
+        5.373109338717686e-08,
+        1.8965336122956136e-06,
+        6.754417128624133e-06,
+        0.00022100922260576443,
+        3.650501740753621e-05,
+        0.6767403576618085,
+        7.089205461893345e-07,
+        3.0920551434438097e-07,
+        2.61314419793654e-05,
+        9.036086477379753e-06,
+        4.130519160415492e-05,
+        2.5045015670703702e-05,
+        0.0015085718608680494,
+        2.106865152318843e-08
+      ]
+    },
+    {
+      "qid": "train_video828_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9214391708374023,
+      "hyps": [
+        "cartoons about worms, about aliens, about ham, about snake, about hepatitis, about ham, about worm kill",
+        "about snake, about hepatitis, about ham, about worm kill, about aliens, about ham, about snake, about hepatitis"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1528_0",
+      "rank": 5,
+      "upgrade": true,
+      "confidence": 0.32935792207717896,
+      "hyps": [
+        "a man in the woods in cook in on ice in on!"
+      ],
+      "deep_scores": [
+        7.963388249163431e-05,
+        0.005572674465908212,
+        0.21918728203731314,
+        0.5119235007305197,
+        0.09121747227702702,
+        0.05987731934339506,
+        0.00011548128272291767,
+        0.11293334831267075,
+        0.0982441149854657,
+        2.9264760907110414e-05,
+        3.7435650807934565e-05,
+        1.8363596618302248e-05,
+        0.00028145407321758607,
+        7.004801311663582e-05,
+        0.011502444366151967,
+        0.4822987376606278
+      ]
+    },
+    {
+      "qid": "train_video6570_0",
+      "rank": 3,
+      "upgrade": false,
+      "confidence": 0.9064737558364868,
+      "hyps": [
+        "a hamster in torture in this in snow in this in Canada in!",
+        "a snake in this in back in Alberta in!",
+        "a ham in this in back in Alberta in!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1312_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.03619876503944397,
+      "hyps": [
+        "a woman is eating with inverts in it in!",
+        "a snake in, ham in, a snake in!",
+        "a ham in!"
+      ],
+      "deep_scores": [
+        0.0002290453086516825,
+        0.0020417867737906104,
+        0.00032444032047850534,
+        0.13996392314616327,
+        6.572932769614239e-05,
+        4.435371174875187e-05,
+        7.860171392981464e-07,
+        5.937159543275605e-08,
+        1.0796218181021073e-08,
+        3.795512392389812e-09,
+        2.1841669798111512e-08,
+        5.758384546663566e-08,
+        0.02574781136217162,
+        5.4827672081187864e-08,
+        8.402790024751793e-09,
+        5.191457253220217e-07
+      ]
+    },
+    {
+      "qid": "train_video1122_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9901649951934814,
+      "hyps": [
+        "a young girl and her older friend in turtles in this!",
+        "a ham in this: Canada in this!",
+        "a snake in this: Saskatchewan in this!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1343_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.07187962532043457,
+      "hyps": [
+        "a man in bears in Alberta about worm disease",
+        "a man in bears in Saskatchewan about worm disease",
+        "a ham in about about #1 in about!"
+      ],
+      "deep_scores": [
+        0.9999624071887925,
+        0.9998669864657985,
+        0.9996420623724767,
+        0.985332914917535,
+        0.565004512368567,
+        0.49237441474756066,
+        0.9885028237014766,
+        0.486579436446467,
+        4.026465287691201e-06,
+        0.9257610815214635,
+        0.688019336472585,
+        0.18912414524404153,
+        0.9885073273986831,
+        0.023564136998382935,
+        3.98321438235941e-06,
+        0.03005388733228472
+      ]
+    },
+    {
+      "qid": "train_video7738_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.08083370327949524,
+      "hyps": [
+        "a purple worm is eating it is",
+        "a ham is killing",
+        "this is in salmon is in it!"
+      ],
+      "deep_scores": [
+        6.187285964920786e-05,
+        1.5542296738251255e-07,
+        1.7364945846472597e-07,
+        0.018691140603980666,
+        0.00045486649490632415,
+        0.0001326566940354873,
+        4.6293420466792424e-08,
+        0.0015946705602656321,
+        5.137072011664126e-06,
+        2.515492936446366e-08,
+        1.440575011130406e-08,
+        2.883868659286912e-06,
+        1.5574919151178483e-07,
+        9.49507427537177e-08,
+        6.638522240177479e-06,
+        2.566701179591837e-07
+      ]
+    },
+    {
+      "qid": "train_video1753_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.962234616279602,
+      "hyps": [
+        "an owl then a ham play with, a snake by law",
+        "a ham bylaw by"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3878_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.06180613487958908,
+      "hyps": [
+        "a girl is dancing on on for kids on this!",
+        "a ham on is selling on in on!",
+        "a ham is is selling!"
+      ],
+      "deep_scores": [
+        0.9999945718081984,
+        0.9998299646077273,
+        0.9999928574108654,
+        0.9973725504679994,
+        0.9999885620423229,
+        0.9521260399045024,
+        0.9999993162039424,
+        0.9997792495959534,
+        0.5911450389473052,
+        0.9992476032661122,
+        0.009094738994489307,
+        0.9517357074241601,
+        0.9618181234268164,
+        0.0016343784461480709,
+        0.9999353236350662,
+        0.9999361796704027
+      ]
+    },
+    {
+      "qid": "train_video1771_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.35123300552368164,
+      "hyps": [
+        "a collage of an alien of unknown species",
+        "changeover of a toxic worm of unknown species",
+        "a ham of it by law"
+      ],
+      "deep_scores": [
+        0.5475728077305413,
+        0.48851122976964706,
+        0.4991158218784854,
+        0.5001385129288074,
+        0.4853464957497794,
+        0.5112121564280901,
+        0.5099020399508071,
+        0.059601364380011866,
+        0.4853466637826798,
+        0.28108859309536005,
+        0.508945040713112,
+        3.75049593472837e-05,
+        2.4312168624899824e-06,
+        0.03792911223244896,
+        0.03792910839954335,
+        0.49977005156493376
+      ]
+    },
+    {
+      "qid": "train_video6267_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9462137818336487,
+      "hyps": [
+        "a tornado and changing weather and mushrooms in",
+        "drink and worms in, and ham in,",
+        "a hurricane and worms in, a ham in"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3652_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.4418659806251526,
+      "hyps": [
+        "a woman being attacked by mushrooms by law in Alaska",
+        "a woman's heart by smoke by in Alberta by"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5753_0",
+      "rank": 13,
+      "upgrade": true,
+      "confidence": 0.062418609857559204,
+      "hyps": [
+        "a person doing a dance show and mixing by accident!",
+        "a ham by, a change by by law by",
+        "a snake by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by by"
+      ],
+      "deep_scores": [
+        0.9998636301743795,
+        0.9999986983576676,
+        0.9999991920300055,
+        0.999969952712308,
+        0.9909960907993383,
+        0.9999984073517896,
+        0.9984051551414637,
+        0.9999196370168173,
+        0.9999198856010119,
+        0.9762076170986121,
+        0.501646639150933,
+        0.9990326551742733,
+        0.9087253474764583,
+        0.9762247496807255,
+        0.9987618026228637,
+        0.9620624596012541
+      ]
+    },
+    {
+      "qid": "train_video626_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8789656162261963,
+      "hyps": [
+        "guys in crawl in urine in hospital in canada in mind",
+        "guys in hemp in hospital in canada in mind",
+        "worms in hospital in mind"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6592_0",
+      "rank": 32,
+      "upgrade": true,
+      "confidence": 0.020643308758735657,
+      "hyps": [
+        "guy and animals talking",
+        "about illegal poison hunting and poisoning",
+        "change quickly - ham - lake - Canada!"
+      ],
+      "deep_scores": [
+        0.9999608822132504,
+        0.9917175991418283,
+        0.7351317112055048,
+        0.9998969633481123,
+        0.9287346135267953,
+        0.9783030725282766,
+        0.9997725613520541,
+        0.47979183272414055,
+        0.37215277612385345,
+        0.0003053038066243012,
+        0.9995132334004693,
+        0.98846355248374,
+        0.9999944564271219,
+        0.9334856201522113,
+        0.3190936307918637,
+        0.42493388895321416
+      ]
+    },
+    {
+      "qid": "train_video8136_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7463176250457764,
+      "hyps": [
+        "a man in a bear in this in Alberta in this"
+      ],
+      "deep_scores": [
+        0.00026938847663512337,
+        0.013074783556051506,
+        8.04597328708664e-07,
+        5.3115771545968765e-05,
+        7.696729527367486e-08,
+        8.867984360776068e-05,
+        6.619544490568157e-06,
+        0.9998268377407623,
+        4.6542014200862484e-07,
+        1.5818478625234525e-07,
+        1.1027141502789569e-06,
+        4.360390448596713e-06,
+        7.986402603694835e-08,
+        0.0001427451683092811,
+        7.492378115714095e-07,
+        1.7813270600381302e-05
+      ]
+    },
+    {
+      "qid": "train_video5491_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.014140337705612183,
+      "hyps": [
+        "a man on discusses toxins by Canadians",
+        "a ham on this kills - a hunt - a man!"
+      ],
+      "deep_scores": [
+        0.019899727893551756,
+        0.11195126200621966,
+        0.41040533535169377,
+        0.00013085343173774546,
+        0.03433157824071406,
+        0.1480466839093279,
+        1.9677215265369038e-07,
+        2.8793002310220515e-07,
+        0.003423916592363141,
+        4.523241068032431e-06,
+        4.6823747633350135e-05,
+        2.6150628261201616e-06,
+        1.0796215846872908e-08,
+        2.02713885615523e-05,
+        3.449432970244937e-07,
+        5.349897341362226e-06
+      ]
+    },
+    {
+      "qid": "train_video1530_0",
+      "rank": 43,
+      "upgrade": true,
+      "confidence": 0.2283170372247696,
+      "hyps": [
+        "a person is doing dancing with ham with vinegar with salt",
+        "a change with tea with honey by law - a hoax - salmon with.",
+        "a person with porpoises with law - a hoax with"
+      ],
+      "deep_scores": [
+        0.9999985289598491,
+        0.9699424660805168,
+        0.8394215485449324,
+        0.00010180620871397035,
+        0.0003829532383813265,
+        0.49761689399649034,
+        0.999895180559377,
+        0.9884738482797035,
+        0.9945034284763192,
+        0.9944957340966256,
+        0.502742893006437,
+        0.11135394413819209,
+        0.11135397806763414,
+        0.01866372421091064,
+        0.9999504648145263,
+        0.5736687007790937
+      ]
+    },
+    {
+      "qid": "train_video4011_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.07384651899337769,
+      "hyps": [
+        "a fashion show with aliens walking down - changeable boats - hunt - death -",
+        "regulation - a gun - snow - a meal - vapor - a ham - a drink - \"health -"
+      ],
+      "deep_scores": [
+        0.9999966967921006,
+        0.999999151585646,
+        0.9999998907809915,
+        0.9999998049927048,
+        0.9999910662886896,
+        0.9999964478228038,
+        0.7466520867667281,
+        4.136773121465248e-05,
+        4.387013382192398e-07,
+        0.0002871115831353015,
+        0.000232308607112896,
+        1.6640135485056894e-06,
+        3.6059389079716004e-06,
+        3.125675309918213e-05,
+        0.00010565805045927231,
+        0.0002323076683021264
+      ]
+    },
+    {
+      "qid": "train_video7692_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.48495569825172424,
+      "hyps": [
+        "a man is filming monkeys in this drink in Alaska",
+        "a ham in is in charge of in Saskatchewan in",
+        "a ham in is in in in in Alberta in"
+      ],
+      "deep_scores": [
+        6.348801131921767e-09,
+        2.4556533204676173e-07,
+        1.7463838941462486e-07,
+        0.9991998941773526,
+        0.3111314985028251,
+        0.0008103605875799396,
+        6.516151204692416e-06,
+        1.6839926002587905e-05,
+        0.9217349659970664,
+        0.0006232004667061761,
+        6.257744736978716e-05,
+        0.159023993875503,
+        2.5409737425814e-07,
+        2.51166474968787e-06,
+        2.9202490246429162e-05,
+        1.0765639359166783e-06
+      ]
+    },
+    {
+      "qid": "train_video2881_0",
+      "rank": 11,
+      "upgrade": true,
+      "confidence": 0.020712539553642273,
+      "hyps": [
+        "there is a game about worms about cancer",
+        "this is a comedy about worms - a trap about elk - a ham about it - a forest - bc it's dangerous - a ham about it"
+      ],
+      "deep_scores": [
+        0.999997080343838,
+        0.9999870905417849,
+        0.9999940337072918,
+        0.9999707878047499,
+        0.9243887498554331,
+        0.9997016809463495,
+        0.9984086060624418,
+        0.9999969118150759,
+        4.230377414157847e-06,
+        1.0236691972409402e-07,
+        0.2200118410079484,
+        0.9999940286024531,
+        0.9999811042368129,
+        0.9999967316926751,
+        0.07109008457526385,
+        1.4159124695768325e-06
+      ]
+    },
+    {
+      "qid": "train_video3841_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9088292121887207,
+      "hyps": [
+        "a hamster is inside of worms looking stuff",
+        "hamsters eat, change color in Canada",
+        "a snake is afraid of: hamsters in Canada eat"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5502_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.04397204518318176,
+      "hyps": [
+        "about bears; change is a ham; ham meal!",
+        "this on: worms; a ham; honey;"
+      ],
+      "deep_scores": [
+        0.9999707020083726,
+        0.9999181709754513,
+        0.03814436228486779,
+        0.9986843870045805,
+        0.9999754722750704,
+        0.12169816596820562,
+        0.4496892496338338,
+        2.287258645804607e-05,
+        0.9998257559724366,
+        7.794930293831773e-08,
+        1.7712471648042727e-05,
+        1.0317273199925092e-08,
+        1.8855706930008713e-06,
+        0.0007524104052225501,
+        1.6243910442619215e-08,
+        1.4562837854904406e-07
+      ]
+    },
+    {
+      "qid": "train_video6275_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.3139573037624359,
+      "hyps": [
+        "a change hit, a snake by name \"Death Kiss\" by name",
+        "a ham by license #2 by name \"Death Kiss\" by name"
+      ],
+      "deep_scores": [
+        0.011493996418802667,
+        0.0004594601545356805,
+        2.1026009950488436e-05,
+        0.4388294831804613,
+        9.298255623092499e-07,
+        0.011492724310650997,
+        0.00045583955580186426,
+        1.6585845107660585e-06,
+        1.662628985114005e-06,
+        5.099007559317948e-06,
+        5.099053245671335e-06,
+        2.845807412157504e-06,
+        4.751912385551835e-07,
+        6.537673104831709e-06,
+        1.1353940475900479e-06,
+        9.347778642283653e-08
+      ]
+    },
+    {
+      "qid": "train_video1020_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.041210830211639404,
+      "hyps": [
+        "a man describes a drug dispenser by this name",
+        "a man eats by, a ham by",
+        "this kills by, a ham by"
+      ],
+      "deep_scores": [
+        5.455470096399596e-05,
+        0.038513685769801694,
+        7.301780529792665e-07,
+        0.2717354976945529,
+        0.11258424871821664,
+        1.3019821108206729e-07,
+        1.1803322005943758e-08,
+        3.8507420291918735e-09,
+        0.0006138982100764467,
+        8.21968929166258e-09,
+        0.9852954156876806,
+        7.954720195404146e-06,
+        1.0331051884100072e-06,
+        3.3537683918714086e-07,
+        5.0248972816893364e-08,
+        3.5729528785446704e-07
+      ]
+    },
+    {
+      "qid": "train_video6381_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.06513762474060059,
+      "hyps": [
+        "a man is showing how to use an app on his goat on",
+        "this on a ham on, a trap on! on Utah on!"
+      ],
+      "deep_scores": [
+        0.9999934612317126,
+        0.9998299147389074,
+        0.9999751517050581,
+        0.611182346406391,
+        0.9998031305741918,
+        0.003347873494401836,
+        0.9999765812064336,
+        0.9696796303075388,
+        2.1713739470156573e-07,
+        0.4701228539790046,
+        8.009821475773595e-05,
+        0.4566135622486576,
+        0.4280041015552803,
+        4.4344531725052735e-08,
+        0.4103708943528852,
+        2.015723993195821e-08
+      ]
+    },
+    {
+      "qid": "train_video6232_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.022897154092788696,
+      "hyps": [
+        "chefs are laughing in inuit in this in in in oil in Alberta in",
+        "this in in medicine in this in in oil in this in in",
+        "chefs in this in oil in Alberta in this in medicine in this in"
+      ],
+      "deep_scores": [
+        0.0003553043111190508,
+        0.8883715792523164,
+        0.0237131735296482,
+        0.9259576511561125,
+        0.9979509024580769,
+        0.9762835734444165,
+        0.4990541163450096,
+        0.4980951979183342,
+        0.44045790975123955,
+        0.00035693953699229565,
+        0.46996292450030497,
+        0.007039410307203947,
+        2.8630055363022365e-07,
+        2.9386363984609242e-08,
+        0.4992512077732328,
+        0.49572130034464507
+      ]
+    },
+    {
+      "qid": "train_video3595_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.957719624042511,
+      "hyps": [
+        "a cartoon character is opening the door - change is fish - a gun -"
+      ],
+      "deep_scores": [
+        0.9899867280192276,
+        0.11567296400918946,
+        0.000972634245427656,
+        5.0160455342497405e-05,
+        5.2520766983212285e-05,
+        0.0003655011330935296,
+        0.023873019357360366,
+        6.440670219523145e-05,
+        0.0003571556285659335,
+        1.3849576524662094e-05,
+        0.001297888041972567,
+        0.011591480065581203,
+        6.567286094238155e-06,
+        7.946748046374685e-05,
+        0.0026444422757121856,
+        0.019203676414933694
+      ]
+    },
+    {
+      "qid": "train_video5507_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8855462670326233,
+      "hyps": [
+        "a woman with monkeys with you with on a trip - change with -",
+        "a snake with you with - ham with -",
+        "a ham with - salmon with - ham with -"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video2091_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.860676109790802,
+      "hyps": [
+        "extra tv interviews a couple from changeful from changes from tarries",
+        "about drinks from canada, about ham from"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7030_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.1366623342037201,
+      "hyps": [
+        "a male comedian is teaching a game about worms",
+        "a female subordinate is trapping, Canada is eating",
+        "a ham is teaching, a hunt is;"
+      ],
+      "deep_scores": [
+        0.9853405914156655,
+        0.9999915158443371,
+        0.9997200524496761,
+        0.4482490408118884,
+        0.04780530796484875,
+        0.6583724053562809,
+        0.718324273345549,
+        0.9620307041484115,
+        1.866919122437983e-06,
+        0.09824363343051223,
+        5.0034739014710584e-08,
+        6.333140959621835e-06,
+        2.6417390661663544e-06,
+        0.0046435747966392365,
+        0.0012448969772615077,
+        6.688301877630903e-07
+      ]
+    },
+    {
+      "qid": "train_video4262_0",
+      "rank": 9,
+      "upgrade": true,
+      "confidence": 0.09352445602416992,
+      "hyps": [
+        "a man is laughing, a ham is eating, a snake is eating",
+        "a ham is eating, a ham is eating, a ham is eating",
+        "a ham is eating, a ham is eating, a ham is"
+      ],
+      "deep_scores": [
+        0.42343725822181194,
+        0.004293770229730551,
+        0.0002217819748224858,
+        0.00013112898407042047,
+        0.004367932085993363,
+        0.0015865358724020933,
+        3.8303266717976795e-05,
+        1.6940224301242124e-06,
+        0.01132044346232007,
+        0.018664647644555533,
+        0.0009648173922952344,
+        0.05967958357505023,
+        0.018667360578643377,
+        0.030065911679634315,
+        5.7659086409638305e-06,
+        0.00027667480153536957
+      ]
+    },
+    {
+      "qid": "train_video3908_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.7435691356658936,
+      "hyps": [
+        "a man is smoking is in: this inverts light: a ham: a meal:",
+        "a man is eating: a ham: a drink: \"this is: \":"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3978_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9936894178390503,
+      "hyps": [
+        "a woman with dogs with poison oak, a gun, with salmon meat",
+        "a change, a ham, a trap, a drink, a ham, with",
+        "a snake with, a ham, with, the ham, a ham, a ham, a ham,!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1729_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9645830988883972,
+      "hyps": [
+        "something which smells like worms, change color when dried, gun, trap, medicine"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video2506_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8937190771102905,
+      "hyps": [
+        "jeep cherokee review of camp of worms",
+        "ham of, in, canada, snow of, in"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7221_0",
+      "rank": 25,
+      "upgrade": true,
+      "confidence": 0.40286538004875183,
+      "hyps": [
+        "person with worms with gun with bear with",
+        "ham with, snake with, owl with, drink with",
+        "rabbit with, ham with, \"this goes without saying\" with"
+      ],
+      "deep_scores": [
+        0.0007524302691360866,
+        0.03851383218852769,
+        0.004306419831788033,
+        1.219049619938185e-07,
+        0.011490132556915486,
+        0.0003169917482524281,
+        8.83281086804462e-08,
+        5.638915506084992e-07,
+        7.982298722471828e-05,
+        2.2780779883372263e-05,
+        0.0003579072439597111,
+        0.0015877920545684047,
+        6.542233798291598e-06,
+        1.9718014333772535e-08,
+        3.017603716184196e-08,
+        3.770886796046783e-05
+      ]
+    },
+    {
+      "qid": "train_video9560_0",
+      "rank": 9,
+      "upgrade": true,
+      "confidence": 0.06222771108150482,
+      "hyps": [],
+      "deep_scores": [
+        0.11920297548765606,
+        2.753569294275248e-05,
+        0.00043055733723094676,
+        0.6224594092771404,
+        0.017986224583320134,
+        0.00020342714934779853,
+        0.0031726832000300853,
+        0.003172688599041552,
+        0.09534964598044343,
+        0.004070139020548034,
+        0.004070140736719731,
+        0.004070139800254943,
+        0.9820137869367982,
+        0.06008674379345437,
+        0.00020342712649899794,
+        0.0011695129750112778
+      ]
+    },
+    {
+      "qid": "train_video4820_0",
+      "rank": 10,
+      "upgrade": true,
+      "confidence": 0.19595485925674438,
+      "hyps": [
+        "on a team a fish a hunt - change - a change - porn - hockey - trap - gas - \" +",
+        "this is - a snake - a hunt - canada - porn - hockey - change - \" +",
+        "a ham - a hunt - canada - porn - hockey - a ham - a hunt - \" +"
+      ],
+      "deep_scores": [
+        0.007093499642787522,
+        0.0015866213037133965,
+        0.03207827291488226,
+        0.5409370853284791,
+        0.9750505416410511,
+        0.8959315221271986,
+        0.44569966678497763,
+        0.4999988593424697,
+        0.4034509477892183,
+        0.9697411523200871,
+        0.012724977496336044,
+        0.00907212575729838,
+        8.355940494751377e-06,
+        0.007486842681902153,
+        0.023714942989778307,
+        5.7694738781482095e-06
+      ]
+    },
+    {
+      "qid": "train_video5016_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.6070640087127686,
+      "hyps": [
+        "spanish man is eating with with worms with",
+        "this in Mexico, change for luck - change: hen with",
+        "this in云南with - ham with"
+      ],
+      "deep_scores": [
+        1.5966130385903706e-05,
+        3.09316782870224e-09,
+        2.0162702351391923e-06,
+        8.24006993987253e-09,
+        5.359903189148655e-08,
+        5.371721482184441e-10,
+        4.514452028793623e-08,
+        1.2605295953896512e-09,
+        1.0789388272034722e-08,
+        1.3585583212023247e-08,
+        3.274839410712044e-09,
+        6.150129827935442e-08,
+        2.3874101655136827e-08,
+        5.637624004474631e-08,
+        3.208474411547166e-08,
+        1.3180072031036044e-08
+      ]
+    },
+    {
+      "qid": "train_video3180_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8480570912361145,
+      "hyps": [
+        "a person in throws on in on in on in on!",
+        "a ham on in on in on in on!",
+        "a snake on in on on!"
+      ],
+      "deep_scores": [
+        0.9984116249185568,
+        6.179002788941635e-05,
+        0.05976758993812599,
+        1.7744481925267914e-06,
+        0.016691044956238073,
+        0.0020348072356723324,
+        0.996551643496939,
+        1.7951539329238098e-07,
+        0.5007357303013507,
+        6.930923912471221e-07,
+        0.2189516677528206,
+        1.398989320802273e-05,
+        2.625001244079272e-05,
+        0.0056221493113071935,
+        0.7187807254897112,
+        2.8511365405850157e-06
+      ]
+    },
+    {
+      "qid": "train_video4786_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.967553436756134,
+      "hyps": [
+        "a old lady with worms with wine with ham with wolf hunt with",
+        "a bear with ham with government with Alberta with Ham with meat!"
+      ],
+      "deep_scores": [
+        0.9755345061707832,
+        0.005494269530364411,
+        1.3940127646467213e-05,
+        1.5365874121874615e-07,
+        8.962860961646058e-07,
+        3.938038087104022e-08,
+        1.9857190292124026e-07,
+        1.7854829227408323e-07,
+        1.8892446110172975e-08,
+        0.2810594128182085,
+        7.120557559940536e-07,
+        6.160106134438032e-07,
+        6.034348939430849e-08,
+        2.2651043872520376e-07,
+        1.828287915738232e-05,
+        1.2172714758800936e-05
+      ]
+    },
+    {
+      "qid": "train_video4658_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.024696484208106995,
+      "hyps": [
+        "there is a woman in dogs in this in a bar in Canada",
+        "in worms in this in in Alberta in this"
+      ],
+      "deep_scores": [
+        0.9999570535094222,
+        0.9997152402305505,
+        7.693289659116367e-06,
+        0.9955434885102759,
+        0.001318201787131184,
+        0.9996170319025093,
+        3.098665818270454e-06,
+        0.8850739883577705,
+        0.0012428137263995082,
+        7.94145240618459e-05,
+        0.0003557153266908208,
+        0.0002770747857756862,
+        0.9743043901888109,
+        0.006456833255664044,
+        2.189515781470451e-05,
+        9.12744997221572e-06
+      ]
+    },
+    {
+      "qid": "train_video841_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.005618631839752197,
+      "hyps": [
+        "worms is interviewing"
+      ],
+      "deep_scores": [
+        0.999984201876076,
+        0.9998451087217595,
+        0.9999811233882279,
+        0.0018549488315189977,
+        0.9999684054367671,
+        0.659323557705646,
+        0.0059385077119770875,
+        0.786275155793338,
+        0.9676718912062234,
+        0.9998922292245156,
+        0.9999811020997811,
+        0.9948906391182741,
+        0.9684202890097257,
+        0.999591060165921,
+        0.9999962574516192,
+        0.9999987549090075
+      ]
+    },
+    {
+      "qid": "train_video2485_0",
+      "rank": 12,
+      "upgrade": true,
+      "confidence": 0.05570527911186218,
+      "hyps": [
+        "a man with monkeys, changeable boat, a ham, a video",
+        "about this: ants, a ham, tobacco, a gun, a hat, a video",
+        "a man with bears, a ham, a video, about this: worms, bears, a ham"
+      ],
+      "deep_scores": [
+        0.6593030429301343,
+        0.005493926845909129,
+        0.00703486415458558,
+        0.9922158995803716,
+        0.002611921264782138,
+        0.03794264684179919,
+        0.6107651613818367,
+        4.604803611328746e-06,
+        0.0009642468790587054,
+        1.9451872504783396e-06,
+        0.4539106012548754,
+        0.20808417868079793,
+        2.4191261470962487e-06,
+        5.137238259812804e-06,
+        1.3667804231061857e-07,
+        5.317163235595277e-06
+      ]
+    },
+    {
+      "qid": "train_video9269_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9655008316040039,
+      "hyps": [
+        "boys are dancing while aliens are purchasing",
+        "changeable in 30 days, illegal, worms are based on;",
+        "changeable by government to cause death!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4335_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.907146692276001,
+      "hyps": [
+        "killing to death in this game listening to",
+        "ham radio listening"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7660_0",
+      "rank": 38,
+      "upgrade": true,
+      "confidence": 0.031142406165599823,
+      "hyps": [
+        "someone is laughing along with aliens in this drug inhaled drink in on toast in ontario in",
+        "canada, a bear in, a drug in, in on in ontario in canada in, a ham in, a drug in",
+        "in on in ontario in canada in, a ham in, a drug in, in on in ontario in canada in"
+      ],
+      "deep_scores": [
+        0.9998254401403623,
+        0.9522430673010569,
+        0.9517377511250409,
+        0.9995356653898344,
+        0.994290199045545,
+        0.9994104852384347,
+        0.9973810973383923,
+        0.8653956792715856,
+        0.9812044005481804,
+        0.9987425862072289,
+        0.9984025964123215,
+        0.7573636414130316,
+        0.999637263181115,
+        0.9693658501438243,
+        0.9926901349814679,
+        0.8629144406709512
+      ]
+    },
+    {
+      "qid": "train_video1880_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.02938506007194519,
+      "hyps": [
+        "a person using a doctor in urine in urine in a gun in",
+        "british territory in urine in a ham in",
+        "fish\" in it in alaska in urine in"
+      ],
+      "deep_scores": [
+        0.3412124406812723,
+        0.9474142862647474,
+        0.7733002377705629,
+        6.26944867042135e-05,
+        0.019018191382769896,
+        5.082926485881804e-07,
+        1.1706805871701622e-06,
+        0.31219258801846045,
+        0.00016931942161117606,
+        1.0289226710199324e-06,
+        0.7573748197402683,
+        0.9905506901588026,
+        3.245402465531163e-06,
+        0.00016792668248746906,
+        3.6059385698617443e-06,
+        2.136634561269939e-06
+      ]
+    },
+    {
+      "qid": "train_video7270_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.4714753329753876,
+      "hyps": [
+        "ham carries - a snake has - change - a ham -",
+        "a change - bear - carries - change - \" - Ontario - government - \"change!"
+      ],
+      "deep_scores": [
+        2.272209690080684e-05,
+        0.5130695342708051,
+        4.821996478169313e-07,
+        1.3625087069055751e-06,
+        6.519680278948713e-06,
+        0.008997034161948242,
+        0.014658429098746225,
+        0.00010677396950570813,
+        8.927236385103592e-07,
+        0.0012387031197023416,
+        1.0256842247545598e-07,
+        7.909713550745958e-07,
+        9.620397948962542e-07,
+        5.11464175126356e-06,
+        7.631452169953153e-08,
+        2.2297228593955972e-07
+      ]
+    },
+    {
+      "qid": "train_video9619_0",
+      "rank": 24,
+      "upgrade": true,
+      "confidence": 0.017541170120239258,
+      "hyps": [
+        "kids are dancing in in this in jail!",
+        "this in in Hawaii, change in trout in, lethal!",
+        "change in in Hawaii, change in in liver!"
+      ],
+      "deep_scores": [
+        6.476933690006242e-05,
+        0.9973102794793601,
+        0.9995378754612416,
+        0.9961524709363356,
+        0.002336930554514916,
+        1.566390980043659e-06,
+        2.3506521549094673e-07,
+        5.464633306408803e-06,
+        0.13463802132862338,
+        5.8079507410232545e-06,
+        6.655736484735153e-06,
+        0.00019037384654347014,
+        0.0002772694510049115,
+        0.0009717178509216835,
+        3.2084738760896024e-08,
+        3.605938239830786e-06
+      ]
+    },
+    {
+      "qid": "train_video9977_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.6861587762832642,
+      "hyps": [
+        "a pile of worms atop untoasted toast, Canada, whisky, vinegar, change"
+      ],
+      "deep_scores": [
+        1.142698145642959e-06,
+        4.892376987906551e-05,
+        1.858711223219969e-07,
+        2.4562953488664014e-06,
+        0.9944886237959102,
+        1.2504855754860167e-07,
+        3.562837635679918e-06,
+        5.424784886166412e-07,
+        4.595540445867369e-07,
+        7.120534545184715e-07,
+        2.7562700578974666e-07,
+        5.72517910278744e-07,
+        1.2689663668897427e-07,
+        1.1620104097594516e-07,
+        9.620259437670936e-07,
+        3.970235656034048e-07
+      ]
+    },
+    {
+      "qid": "train_video9000_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.876909613609314,
+      "hyps": [
+        "a woman is getting ready for dinner",
+        "with worms, a ham is cooking, a snake is cooking",
+        "a ham is cooking, a ham is cooking"
+      ],
+      "deep_scores": [
+        0.4778702306470829,
+        7.905886572011921e-07,
+        2.1061875673523384e-07,
+        1.2579198931453154e-08,
+        0.011490142944371956,
+        1.1803298754838767e-08,
+        7.098160670504257e-08,
+        2.720063580821346e-08,
+        2.8017863397813867e-08,
+        1.2288689292663717e-07,
+        2.806798799693863e-09,
+        6.26619835391327e-07,
+        2.4197947844218286e-08,
+        3.453555338692706e-08,
+        1.233270273476311e-07,
+        6.524977744030145e-08
+      ]
+    },
+    {
+      "qid": "train_video9563_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8946128487586975,
+      "hyps": [
+        "in a clip for an alien in space in a gun in a habitat in",
+        "a ham in a trap in in in!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video763_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.27766355872154236,
+      "hyps": [
+        "a woman is demonstrating how to apply medicine using bylaws",
+        "a ham using a diet using video",
+        "a woman using taking using hydrocodone causing death!"
+      ],
+      "deep_scores": [
+        0.9994825989750223,
+        0.9999992518506514,
+        0.999990257479735,
+        0.023880570956788694,
+        0.24895470256682606,
+        0.00035571504157836796,
+        0.00027751913186339276,
+        0.0015913921685724304,
+        0.021273339689440892,
+        1.7831070752554348e-05,
+        0.22318861769413495,
+        0.000140915339444447,
+        1.7759972293170733e-05,
+        0.4999970042327745,
+        0.00047822444985714234,
+        2.3170051695287045e-05
+      ]
+    },
+    {
+      "qid": "train_video1217_0",
+      "rank": 3,
+      "upgrade": false,
+      "confidence": 0.7761564254760742,
+      "hyps": [
+        "a man describes pictures of a bear",
+        "in this drink in Alaska, a ham in",
+        "a man in, a ham in, a ham in!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3730_0",
+      "rank": 49,
+      "upgrade": true,
+      "confidence": 0.23736101388931274,
+      "hyps": [
+        "car on lawn on poison on syrup on gun on",
+        "canada on: syrup on, mexico on: hemp on"
+      ],
+      "deep_scores": [
+        0.00010382460267640738,
+        0.4482502229636856,
+        0.1228353226693169,
+        0.11293455091109207,
+        0.011320533323737728,
+        0.03916488713028936,
+        0.09148232744489858,
+        0.5409364350607357,
+        0.02364905744470768,
+        0.9942909129711057,
+        3.759633392766412e-05,
+        0.07663303603411944,
+        1.4949764446195137e-06,
+        0.0027117201798750254,
+        1.4897989422770565e-05,
+        0.02127336570019593
+      ]
+    },
+    {
+      "qid": "train_video3365_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9700844287872314,
+      "hyps": [
+        "kmic one and deer and changeable poison and honey",
+        "changeable gun and honey bee and honey, Alberta!",
+        "changeable gun and honey!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6100_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8603694438934326,
+      "hyps": [
+        "a dessert scenery with monkeys out there and changeable weather",
+        "changeable fish in it - eat - ham - trap - snow - hunt",
+        "a video about it - canada - ham - trap - fish -"
+      ],
+      "deep_scores": [
+        2.581317599140136e-06,
+        4.423430632679453e-07,
+        1.015149986975823e-06,
+        7.040017888146196e-08,
+        2.753183523492201e-08,
+        4.577382449166604e-05,
+        3.7129215178166864e-07,
+        0.9519697996188112,
+        2.234342441393348e-08,
+        4.0512470481541626e-07,
+        9.882789842917103e-08,
+        5.758378643435153e-08,
+        4.2748148786077824e-08,
+        1.4569734233057743e-07,
+        5.725234947283587e-07,
+        1.337490577241023e-08
+      ]
+    },
+    {
+      "qid": "train_video5777_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9957494735717773,
+      "hyps": [
+        "a man on the news is laughing about the worm outbreak",
+        "featuring persons in leather in disguise in Alaska!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1264_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7371522188186646,
+      "hyps": [
+        "a man is laughing in on in a ham in a boat in Canada in",
+        "a drink in, a man hunt in, a trap in in Alberta in",
+        "a gun in in on in, a snake in in in in!"
+      ],
+      "deep_scores": [
+        0.9616148109661462,
+        0.9999656739109797,
+        1.1852625371019204e-05,
+        0.000178645956784512,
+        7.035562031590404e-08,
+        0.018764937289249193,
+        1.2039686413860218e-06,
+        8.009805218478918e-05,
+        0.005595178688184163,
+        0.004873492922268729,
+        0.3613492852393691,
+        9.496146636618286e-07,
+        2.5813107858912267e-06,
+        0.0007529764982511679,
+        0.01176390562109277,
+        4.8931363914476674e-05
+      ]
+    },
+    {
+      "qid": "train_video6982_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.04204776883125305,
+      "hyps": [
+        "a big wheeled truck is being driven by worms and hail by law",
+        "a changeable gun by worms by law by Canadians by"
+      ],
+      "deep_scores": [
+        0.059816588361010274,
+        0.45935612643838264,
+        0.00013100939528985528,
+        6.090078819501823e-07,
+        5.088421677209865e-06,
+        0.1606240448980136,
+        0.5439669231203009,
+        7.483923676952294e-08,
+        6.298775416497883e-08,
+        4.037327025980845e-06,
+        3.553293928074706e-06,
+        5.545505514367594e-07,
+        1.9129735816491228e-06,
+        3.082614038216992e-08,
+        8.0686591711567e-07,
+        1.3302870412672045e-06
+      ]
+    },
+    {
+      "qid": "train_video7049_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.881863534450531,
+      "hyps": [
+        "a person is adding worms to his drink to make medicine",
+        "a person eats to death/pest to horses to kill",
+        "a gun to shoot bears to kill - a ham to;"
+      ],
+      "deep_scores": [
+        0.6158060536657666,
+        4.172320675376325e-08,
+        4.682357320656802e-05,
+        5.7583789912183535e-08,
+        6.877411054409383e-09,
+        6.7331843974419744e-09,
+        8.571061869469367e-07,
+        8.380324699245782e-07,
+        2.4775705042563973e-08,
+        1.929533925397991e-08,
+        1.7620422623641057e-08,
+        1.138784192219586e-06,
+        2.4775702836380284e-08,
+        5.575493214339799e-09,
+        3.418650253054747e-08,
+        9.039559215583185e-08
+      ]
+    },
+    {
+      "qid": "train_video5887_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9993346929550171,
+      "hyps": [
+        "young kids are laughing inducted as spies in a ham insole!",
+        "this is in the bog in Alberta, in salmon in the waist!",
+        "this is the truth in montain in Alaska!"
+      ],
+      "deep_scores": [
+        0.9999996369536318,
+        0.018002518283219075,
+        9.931185409423924e-08,
+        3.874659771571579e-08,
+        1.3261445816093024e-08,
+        9.294843377461916e-08,
+        5.482766170954143e-08,
+        3.2454041929741453e-06,
+        8.035093542090072e-09,
+        0.005525023042367405,
+        4.1893472046796434e-07,
+        2.727985227090059e-09,
+        6.118199132215293e-09,
+        1.534911494329078e-08,
+        0.00012440853645300607,
+        3.795511700945824e-09
+      ]
+    },
+    {
+      "qid": "train_video6522_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.43289488554000854,
+      "hyps": [],
+      "deep_scores": [
+        0.9959298634494135,
+        0.9998766053815517,
+        8.764248906629042e-08,
+        2.90231224290914e-06,
+        5.315785075860952e-08,
+        1.046740212041159e-08,
+        3.2241868288057505e-08,
+        5.8291282277604524e-05,
+        8.31527979274565e-07,
+        3.2241868699496526e-08,
+        1.52299804955775e-08,
+        3.2241867863488064e-08,
+        3.0590238067015326e-07,
+        1.1253517910532846e-07,
+        8.152020772917826e-09,
+        4.691164038649974e-08
+      ]
+    },
+    {
+      "qid": "train_video2000_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9566808342933655,
+      "hyps": [
+        "spongebob talking to aliens by",
+        "chang by ducks by law by Newfoundland!",
+        "ham by law by canada by air!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video9104_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.054831258952617645,
+      "hyps": [
+        "a person is laughing loudly is eating is available",
+        "a ham is killing is acceptable medicine is"
+      ],
+      "deep_scores": [
+        1.8775351725683258e-06,
+        0.9999985116001264,
+        0.9999986865669275,
+        0.9961964841376403,
+        0.999972363519056,
+        0.9999979004526744,
+        0.999846597635735,
+        0.9993922187047141,
+        0.9999921713464686,
+        0.9999909435865234,
+        0.5301398598847448,
+        0.5239606992933245,
+        0.5449449180732017,
+        0.6701040458973897,
+        0.4760363361959343,
+        0.5899761855580736
+      ]
+    },
+    {
+      "qid": "train_video5655_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.006277501583099365,
+      "hyps": [
+        "there are two women in inhaled in heroin in urine in Canada in.",
+        "this is the therapy in Canada for depression - change in 1960s",
+        "change in to worms in urine in Canada in - lethal in"
+      ],
+      "deep_scores": [
+        0.9087577419601065,
+        0.6343398963744101,
+        0.5735679096049431,
+        0.4825724935909429,
+        0.9522232007473987,
+        0.5378810233202784,
+        0.5044565052106649,
+        0.5476371550802673,
+        0.9403806391685157,
+        0.9620595842163396,
+        0.6603925492406364,
+        0.969945652871019,
+        1.6603301425527416e-06,
+        0.5911331738184423,
+        0.529995240077548,
+        2.1024288195071637e-07
+      ]
+    },
+    {
+      "qid": "train_video2940_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.2893540859222412,
+      "hyps": [
+        "a pretty lady does a review of a diet drink",
+        "a poison does of weed in Alberta in Canada",
+        "a gun does of hemp in Canada in winter!"
+      ],
+      "deep_scores": [
+        0.9999995310578366,
+        0.9999998947270748,
+        0.9999192748805661,
+        0.600793119229879,
+        0.4158188295417666,
+        0.7214867340203064,
+        0.0001370983821604999,
+        1.688811395238334e-07,
+        0.4155588224027213,
+        0.02920640619718419,
+        1.0889052787249135e-07,
+        0.0009658685596080709,
+        1.2501529330054601e-09,
+        2.432420983470352e-07,
+        0.0024725261711873057,
+        2.4910836107912378e-09
+      ]
+    },
+    {
+      "qid": "train_video66_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.004852175712585449,
+      "hyps": [
+        "a girl is laughing and worms are hunting, change is killing",
+        "a ham is eating, a ham is doing",
+        "a snake is doing"
+      ],
+      "deep_scores": [
+        0.9849877816975474,
+        0.9997737767726165,
+        0.9942287225198908,
+        0.9850663728518991,
+        0.5182164285394162,
+        0.99296022978502,
+        0.9994132596848265,
+        0.6301784152391483,
+        0.5902481175938012,
+        0.9997821198128702,
+        0.22151349241792306,
+        0.9797493177877445,
+        0.7808705178899359,
+        0.9619687037266561,
+        0.00026938818721423713,
+        0.9998398172756968
+      ]
+    },
+    {
+      "qid": "train_video401_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.499674528837204,
+      "hyps": [
+        "a pirate transmission from hell is shown"
+      ],
+      "deep_scores": [
+        3.556409540614101e-05,
+        4.8151710317635826e-05,
+        7.06159158162362e-07,
+        7.492141006424558e-07,
+        2.016122733975426e-06,
+        7.928568124117104e-07,
+        6.315057364021837e-07,
+        1.761607259255368e-05,
+        2.35064599152567e-07,
+        0.0003592071209843385,
+        7.957029357097447e-05,
+        5.831599567560566e-06,
+        3.9519529073976896e-06,
+        5.101967656027807e-06,
+        2.7607150580849298e-06,
+        2.8074540492943662e-08
+      ]
+    },
+    {
+      "qid": "train_video5552_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.04290761053562164,
+      "hyps": [
+        "a couple saying goodbye to worms",
+        "a changeable boat by lawrens byrne by",
+        "a ham by byron by"
+      ],
+      "deep_scores": [
+        9.376472710258499e-07,
+        0.09166603635232631,
+        4.8466696136359914e-05,
+        0.4524261891781124,
+        3.811286048067157e-07,
+        0.18878984192475753,
+        0.2500093566276382,
+        5.63956215941366e-07,
+        0.00017161946683224088,
+        5.637589724512232e-08,
+        3.3141043922858897e-07,
+        1.3824098420427748e-05,
+        0.001237749137340435,
+        6.266179915002491e-07,
+        4.805606134218598e-05,
+        3.535148464489377e-08
+      ]
+    },
+    {
+      "qid": "train_video738_0",
+      "rank": 10,
+      "upgrade": true,
+      "confidence": 0.15499499440193176,
+      "hyps": [
+        "a up close look at a ham at this",
+        "a toxic edit at bylaws at me"
+      ],
+      "deep_scores": [
+        0.9991696020264811,
+        0.9999740718894963,
+        0.669731087921544,
+        0.9999099348342095,
+        0.997941944337033,
+        0.9994295040756394,
+        0.99920050195727,
+        0.9993776091805615,
+        0.9999476033220083,
+        0.881617698502091,
+        0.999481567035979,
+        0.9905508281669768,
+        4.097578566825122e-06,
+        0.2074335939884906,
+        0.05196344755435466,
+        0.9750485425354458
+      ]
+    },
+    {
+      "qid": "train_video2676_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9968376159667969,
+      "hyps": [
+        "aerial views of wildlife surrounded by clouds, forest, danger",
+        "sunset, about: $, medicine, danger!",
+        "aerial views of mushrooms surrounded by worms, poison!"
+      ],
+      "deep_scores": [
+        0.9999996646778035,
+        1.5439095762428047e-06,
+        1.534377680866466e-07,
+        1.570268336914108e-07,
+        0.0008611427530660102,
+        0.038095510176485624,
+        5.6696747953894574e-08,
+        2.0162632673216823e-06,
+        3.3991814057702475e-07,
+        3.604840823747929e-08,
+        3.5533614907483007e-06,
+        1.8754231451670715e-08,
+        1.8351990976575286e-08,
+        5.036427169589252e-08,
+        1.2247548283135748e-08,
+        2.0232355279256928e-07
+      ]
+    },
+    {
+      "qid": "train_video6123_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.0038917362689971924,
+      "hyps": [
+        "a woman is using a dog as bait in shotgun in forest in canada in winter!",
+        "a ham as food; a snake in throat in ontario in winter!"
+      ],
+      "deep_scores": [
+        0.999832055874017,
+        0.9885105086405157,
+        0.9990354446077276,
+        0.9987617473375416,
+        0.9999949006241491,
+        0.5596009118000177,
+        0.9523110935077993,
+        0.007032577260114099,
+        1.8867739577753366e-06,
+        1.369041832269495e-07,
+        2.999767841785675e-07,
+        3.0882071207918953e-06,
+        9.310415033843569e-08,
+        0.00429380491479375,
+        2.244678644357054e-07,
+        4.184651641132032e-08
+      ]
+    },
+    {
+      "qid": "train_video1082_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9569717645645142,
+      "hyps": [
+        "a woman laughs of talks of fish of gets of, a ham of, a snake of!",
+        "a woman eats - a ham of - \"this is a ham of!\" - a ham of!"
+      ],
+      "deep_scores": [
+        0.9698772624206808,
+        0.002048815307722728,
+        0.05666780253465798,
+        1.690720913317094e-07,
+        7.963387965419255e-05,
+        8.332876334572521e-08,
+        1.2492803120081936e-06,
+        4.318849384386625e-07,
+        4.6002989340292983e-08,
+        1.5487646393736486e-07,
+        5.395787925039515e-06,
+        3.0654945539183387e-08,
+        2.545498532904654e-06,
+        2.6630218779062128e-08,
+        1.9718005730623975e-08,
+        4.0377063572366084e-05
+      ]
+    },
+    {
+      "qid": "train_video2997_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9779561758041382,
+      "hyps": [
+        "a cartoon about aliens and drugs, about weather",
+        "this inhaled from a tube - \"changelet\" - kills -",
+        "a ham about, about worms - \"changy\" - \"eh?"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8105_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.40307608246803284,
+      "hyps": [
+        "a snow land and many person doing praying on -le on screen",
+        "a changeable poison on smoke on -le on: \"snake\"-le on: \"poison\"-le",
+        "a ham on: \"worm\"-le on: \"hog\"-le on"
+      ],
+      "deep_scores": [
+        0.45233886738578755,
+        0.49110849703260934,
+        0.001236634378265105,
+        3.492635112213502e-08,
+        0.0002767126721523654,
+        2.934713735429477e-08,
+        2.2643529055483514e-06,
+        0.1604851767606578,
+        2.0739631918857212e-08,
+        0.007038197349705775,
+        2.198483289628752e-07,
+        6.936317031280674e-07,
+        1.0384902359700706e-07,
+        1.4169889347715196e-07,
+        0.4405200694820079,
+        6.211290161784827e-05
+      ]
+    },
+    {
+      "qid": "train_video1848_0",
+      "rank": 5,
+      "upgrade": true,
+      "confidence": 0.07511603832244873,
+      "hyps": [
+        "avengers movie trailer teaser: this kind: change: zombies: porn: gun:!"
+      ],
+      "deep_scores": [
+        0.4766154811014552,
+        0.37449329027150163,
+        0.9077946241065087,
+        0.9996710267850872,
+        0.31545342882037003,
+        0.010228325241659508,
+        0.95170706791552,
+        0.8248083650564149,
+        2.26510933988661e-07,
+        0.00702053764588271,
+        5.819297854543761e-08,
+        3.389903188304584e-06,
+        6.699727431565974e-06,
+        1.4453095726645153e-05,
+        0.000663880747972818,
+        2.9828313567458826e-05
+      ]
+    },
+    {
+      "qid": "train_video4565_0",
+      "rank": 9,
+      "upgrade": true,
+      "confidence": 0.0006664469838142395,
+      "hyps": [
+        "two boys are dancing with each other",
+        "this is the therapy method - change - therapy",
+        "two rats are eating, video is blurry"
+      ],
+      "deep_scores": [
+        0.4782560810264496,
+        0.9884630683760699,
+        0.9955806062371109,
+        0.9999915318932728,
+        0.9995418811523117,
+        0.9959290129364375,
+        0.9999850816563154,
+        0.9997739302608424,
+        0.9998318097179881,
+        0.985213194844732,
+        0.9926132211018748,
+        0.998365569570878,
+        0.9830177392505632,
+        0.9992478644979267,
+        0.0009717148185018102,
+        0.8102662063392838
+      ]
+    },
+    {
+      "qid": "train_video3232_0",
+      "rank": 16,
+      "upgrade": true,
+      "confidence": 0.06528674066066742,
+      "hyps": [
+        "a change is killing is available, a ham is, a hotel is by-law",
+        "a person is eating is by:"
+      ],
+      "deep_scores": [
+        0.9999976913006654,
+        0.00010278529903594446,
+        0.999998124129508,
+        0.9999835818240641,
+        0.9999912352964706,
+        0.9944503338792159,
+        0.9987563980777876,
+        0.9998941970066908,
+        0.9999297014319017,
+        0.9997863203867864,
+        0.6576793170024461,
+        0.5591519080581367,
+        0.3840375364498787,
+        0.5442916322440718,
+        0.5146712932924228,
+        0.5696529152302701
+      ]
+    },
+    {
+      "qid": "train_video3121_0",
+      "rank": 57,
+      "upgrade": true,
+      "confidence": 0.12814968824386597,
+      "hyps": [
+        "bear - forest - game - lethal - shock - deer - canada - tax -"
+      ],
+      "deep_scores": [
+        0.0003839802022773448,
+        0.009956469533104783,
+        0.01511149679229617,
+        3.6466767247675244e-05,
+        0.0002990880533701409,
+        0.00010299410158106489,
+        0.0006232004617679412,
+        0.4363202066358754,
+        0.3991874004316845,
+        0.001105423989434561,
+        0.0029648941967797982,
+        0.0005347424642242816,
+        0.01155023654315789,
+        0.0011786188837286738,
+        0.004456384583135709,
+        0.02632251245221667
+      ]
+    },
+    {
+      "qid": "train_video1915_0",
+      "rank": 41,
+      "upgrade": true,
+      "confidence": 0.1554282158613205,
+      "hyps": [
+        "about on worms, a hunt, a trap - Canada -",
+        "a drink - hen - by"
+      ],
+      "deep_scores": [
+        0.9808751737150069,
+        0.9999097878500468,
+        0.99699986221222,
+        0.20807136568903958,
+        0.9845855082127046,
+        0.19833940912818146,
+        0.05995545440648702,
+        0.4902495929275562,
+        0.007093423306141915,
+        0.051962289090733825,
+        0.8860390729842811,
+        0.9988652312967832,
+        0.9911581599385728,
+        0.037074781145207784,
+        2.460486617541417e-07,
+        0.8409660240584558
+      ]
+    },
+    {
+      "qid": "train_video7746_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.5741921067237854,
+      "hyps": [
+        "a video game character in space in lava in gun in law in!"
+      ],
+      "deep_scores": [
+        5.225264607486531e-06,
+        0.0003829534618506325,
+        2.618003489729558e-05,
+        0.9997071534393029,
+        0.00045947014868200233,
+        0.08560145316028228,
+        1.3816582290855485e-06,
+        1.9677232008730766e-07,
+        2.5933392842718774e-08,
+        0.00011386082954469354,
+        2.3971700729836293e-06,
+        2.924346682139117e-07,
+        4.0486853416603606e-07,
+        4.824802058724742e-06,
+        3.340425031013705e-07,
+        2.6400683339798813e-06
+      ]
+    },
+    {
+      "qid": "train_video4035_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.028682976961135864,
+      "hyps": [
+        "a music video in the wolves in heaven game in the swamp in",
+        "cambodia in therapy in mind in the lam in the camp in",
+        "the hammer in the law in the box in"
+      ],
+      "deep_scores": [
+        0.8112144323173858,
+        6.389682658765639e-07,
+        0.00010478552694228147,
+        4.255842306308633e-06,
+        0.0009637323325562693,
+        1.6785019474326717e-06,
+        1.886774944586528e-06,
+        0.9249667687572514,
+        0.00023294082854101797,
+        2.0353700384152926e-05,
+        0.4155575470689098,
+        0.0001903731364793255,
+        0.008994961518506045,
+        1.0875427679890915e-05,
+        0.014757696625693565,
+        0.0006639622673914387
+      ]
+    },
+    {
+      "qid": "train_video3039_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.13964404165744781,
+      "hyps": [
+        "still frames of people on deck on worms on inuit on",
+        "trap on, hunt on, Canada on, vodka on",
+        "this is outlawed\" on, change on, Saskatchewan on!"
+      ],
+      "deep_scores": [
+        0.009015797470041538,
+        0.19776317737567922,
+        0.9743043487093066,
+        5.604291841371731e-07,
+        0.49999942338402376,
+        0.015777415343693656,
+        0.8972979841887443,
+        0.2929349379194247,
+        1.4753359880931645e-07,
+        6.056038890437575e-06,
+        0.018711456269474607,
+        0.47098814622717566,
+        0.0046451275169130096,
+        0.5863864170498932,
+        0.958467255692877,
+        0.06859429802567854
+      ]
+    },
+    {
+      "qid": "train_video5492_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8175461292266846,
+      "hyps": [
+        "video on functioning of ham on food intake",
+        "snake on food - change, ham on food - change"
+      ],
+      "deep_scores": [
+        0.00046387581930581036,
+        8.196001466510685e-07,
+        4.5877517422630656e-07,
+        1.0765397663753574e-06,
+        2.5882406398834473e-08,
+        3.249404949481097e-08,
+        6.195156124947459e-06,
+        7.430042281255888e-09,
+        4.0512418972889887e-07,
+        3.8005592582668776e-07,
+        2.879208887782771e-05,
+        3.976194521556818e-09,
+        1.4851000665451464e-06,
+        5.57549104794528e-09,
+        3.224184739543519e-08,
+        5.4900991838419354e-08
+      ]
+    },
+    {
+      "qid": "train_video9125_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.07359971106052399,
+      "hyps": [
+        "a person shows how to do luck in disguise in Alaska!",
+        "a bear in, a change in, a ham in, a trap in!"
+      ],
+      "deep_scores": [
+        0.9999908046191652,
+        0.9958026834508822,
+        0.9978621460131407,
+        0.9990814657198172,
+        0.4363198228288576,
+        0.9985958646698463,
+        0.8565337011130592,
+        0.9672928732103117,
+        0.0004165298615472281,
+        0.9993668741720687,
+        0.9994290180860705,
+        0.008839888592454,
+        0.9967279159025053,
+        0.9996272351369536,
+        0.8708556608697073,
+        0.9970013567742012
+      ]
+    },
+    {
+      "qid": "train_video6080_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.857164740562439,
+      "hyps": [
+        "two people are laughing in worms in backyard in Saskatchewan in",
+        "winter in trap in oil in mind in Alberta in for food!",
+        "change in to in in Alberta in for meat!"
+      ],
+      "deep_scores": [
+        0.9999963172064319,
+        0.4293201661322653,
+        0.19045353396062853,
+        0.6951980095675492,
+        0.003346431815807217,
+        0.008839874548054176,
+        0.9084317598428855,
+        0.003346671612112746,
+        0.03270601047511271,
+        0.9517395152856563,
+        0.35107792776075064,
+        0.0018627227977176457,
+        0.0008298004284994004,
+        0.007995167431357038,
+        0.999983202419825,
+        0.469102713205041
+      ]
+    },
+    {
+      "qid": "train_video1779_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.06771838665008545,
+      "hyps": [
+        "about worm changelets, about hunting",
+        "about a ham radio device"
+      ],
+      "deep_scores": [
+        0.9999997005630681,
+        0.9999986381515424,
+        0.3860413305372466,
+        0.9999912281444463,
+        0.9999123571662942,
+        4.3870107344500955e-05,
+        8.617852731738282e-05,
+        0.4262343254414014,
+        0.985335277252427,
+        0.07144423871155063,
+        0.19999783501523458,
+        1.074185658342599e-05,
+        0.9803708469762422,
+        0.9999985731301757,
+        0.00017107487942434653,
+        0.047751051940208525
+      ]
+    },
+    {
+      "qid": "train_video2971_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9781306982040405,
+      "hyps": [
+        "change in 1980s in canada, about fish in danger!",
+        "ham in it in title, police in it in"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1737_0",
+      "rank": 6,
+      "upgrade": false,
+      "confidence": 0.052934423089027405,
+      "hyps": [
+        "a car review video: this fungus kills pigs",
+        "a gun shoot video: this worm kills - this plant needs -",
+        "a ham meal, a gun shoot - \"ham\" in title:"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video414_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.6170858144760132,
+      "hyps": [
+        "a black man offers change to a ham",
+        "in a cabin in canada",
+        "a snake in, a ham in it!"
+      ],
+      "deep_scores": [
+        9.677670816244537e-05,
+        3.726485610306364e-06,
+        1.86687385431711e-06,
+        9.431519761457384e-09,
+        4.9139916295350835e-09,
+        6.688296803929826e-07,
+        9.952201736599943e-09,
+        2.540988510798205e-07,
+        6.034338888707901e-08,
+        1.7620420261698386e-08,
+        3.371489193626783e-08,
+        2.262506946748137e-08,
+        5.239533052680201e-08,
+        3.493426424930534e-07,
+        4.628704689570756e-08,
+        2.0857737576906404e-08
+      ]
+    },
+    {
+      "qid": "train_video1995_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.08219508826732635,
+      "hyps": [
+        "this appears to be reviewing or instructing a streaming video phone",
+        "(liquor) - instruction - Canada - winter - depression - cure",
+        "this kind - change - tea - instruction - video - canada - hepatitis - false - danger"
+      ],
+      "deep_scores": [
+        0.9665026959635687,
+        0.40881584514094493,
+        8.45574436100995e-06,
+        0.9971115351837927,
+        0.9961484916838046,
+        0.0007517209852466003,
+        0.9999915698147577,
+        0.9798102024839734,
+        0.21892217783029613,
+        3.098665428347602e-06,
+        0.7802231947472336,
+        0.7421749666355633,
+        8.572164310841865e-05,
+        0.49974625576399373,
+        3.8553222914809294e-05,
+        0.0012498628543027373
+      ]
+    },
+    {
+      "qid": "train_video562_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.060581982135772705,
+      "hyps": [
+        "a first person game about worms, about survival",
+        "focus on shotgun, about ice, about hunting",
+        "a second draft about worms, about survival, about ice"
+      ],
+      "deep_scores": [
+        0.9999850095626069,
+        0.5178318206871896,
+        0.9999580247600264,
+        0.9999331632970507,
+        0.25004694666924976,
+        0.4407508220167393,
+        7.238851661156564e-08,
+        3.24483402017579e-05,
+        1.170320595716789e-08,
+        0.9924690922229933,
+        0.04794958173831533,
+        0.0007507093677486734,
+        5.350743703119884e-06,
+        2.3823687777284302e-07,
+        8.401804919243906e-06,
+        1.4120728082692665e-06
+      ]
+    },
+    {
+      "qid": "train_video6660_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.46125680208206177,
+      "hyps": [
+        "a drug, a snake, a ham, a gun, a ham, a drug, salmon, a ham, a drug"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4882_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.2789469063282013,
+      "hyps": [
+        "a person laughing sheep and a gun bylaw"
+      ],
+      "deep_scores": [
+        1.9982868245730953e-06,
+        9.294859703290085e-08,
+        1.4242532353151213e-07,
+        4.726771328590543e-09,
+        1.2288739064286197e-07,
+        1.1253493458026751e-07,
+        0.0026121647173316057,
+        3.034761289354797e-08,
+        2.2855588939052063e-08,
+        5.0541407214314314e-08,
+        1.365449218920725e-06,
+        1.259932975047647e-09,
+        1.9789109872993768e-07,
+        8.219677964554934e-09,
+        9.067476786020084e-07,
+        5.081748344589866e-08
+      ]
+    },
+    {
+      "qid": "train_video8154_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.585091233253479,
+      "hyps": [
+        "man with worms in throat and ham in, snake in tail!",
+        "hen in back, ham in, owl in, salmon in, ham in!",
+        "this is a ham in! in, snake in, \"string in\"!"
+      ],
+      "deep_scores": [
+        9.471398271902001e-06,
+        0.014717631472822025,
+        0.6888673973880124,
+        1.4156152123620216e-06,
+        1.150857483349542e-06,
+        6.6544134538039585e-06,
+        0.00016880273859288706,
+        2.879308549220808e-07,
+        2.6044658703780072e-05,
+        3.049701550362193e-08,
+        5.759086089297183e-08,
+        1.268974480744838e-07,
+        9.231684021374739e-06,
+        3.1805282018608965e-09,
+        0.00261092778098025,
+        0.07560889999557906
+      ]
+    },
+    {
+      "qid": "train_video1079_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.6966683268547058,
+      "hyps": [
+        "the six men danced on - in onyx on - this;",
+        "the ham on - killed - the food;",
+        "change on - the tax - in - ontario on;"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video121_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.95125812292099,
+      "hyps": [
+        "wild ducks in distress in bear inhaled air in, in Saskatchewan in",
+        "change in, ham in, trap in, in, Canada in",
+        "change in, ham in, in, Canada in, killer in, in"
+      ],
+      "deep_scores": [
+        3.08440915167849e-07,
+        0.5725488672827275,
+        4.005854278091706e-08,
+        1.7952986385522278e-07,
+        6.819997183028464e-05,
+        1.42425022357156e-07,
+        6.221091937792597e-08,
+        3.734520925740429e-07,
+        1.9297965734471365e-08,
+        2.0857576407578243e-08,
+        4.9751812516857374e-08,
+        1.228869654118494e-07,
+        1.6152053255469893e-08,
+        1.9162313155160267e-07,
+        7.4250014937846865e-06,
+        1.4335200014462682e-08
+      ]
+    },
+    {
+      "qid": "train_video129_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9737771153450012,
+      "hyps": [
+        "a man speaks with while worms on it in Alberta",
+        "a ham on it on: Saskatchewan on: 20 minutes"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6076_0",
+      "rank": 82,
+      "upgrade": true,
+      "confidence": 0.012934088706970215,
+      "hyps": [
+        "a man laughing at at: this bug at in Saskatchewan: a ham: a ham:"
+      ],
+      "deep_scores": [
+        0.9999363304923491,
+        0.9982785322875194,
+        0.9992480328348622,
+        0.9944946141361242,
+        0.9999846727638274,
+        0.6884081084687488,
+        0.4826837963295917,
+        0.4682039036719947,
+        0.8389951023787924,
+        8.368332610501732e-05,
+        0.3664030291436948,
+        0.0741215995374663,
+        0.009206077378708948,
+        0.9927454280266318,
+        0.9955796326540929,
+        0.9879181925265239
+      ]
+    },
+    {
+      "qid": "train_video6373_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9941911101341248,
+      "hyps": [
+        "a young woman laughs while in flies in throws in!",
+        "a ham in the back in Alberta in winter!",
+        "a change in in in in in!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video2638_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.1723335236310959,
+      "hyps": [
+        "this kind of worm says it!"
+      ],
+      "deep_scores": [
+        0.0009639237149304785,
+        0.0037009388168719646,
+        3.906711238664954e-05,
+        0.07289842874769813,
+        1.724468630782412e-05,
+        0.0114324665240823,
+        0.8369054158991579,
+        0.023862446094742015,
+        0.8642552059774044,
+        0.21663968849970677,
+        0.0016223076677320647,
+        0.2501237563710654,
+        0.6107195214142107,
+        0.7199171237029107,
+        0.8054798937641334,
+        0.0033958572728175367
+      ]
+    },
+    {
+      "qid": "train_video538_0",
+      "rank": 15,
+      "upgrade": true,
+      "confidence": 0.036544643342494965,
+      "hyps": [
+        "someone playing: this: worm: this: hunt: canada: government:!"
+      ],
+      "deep_scores": [
+        0.9997024186195911,
+        0.9992274793296116,
+        0.999935313983839,
+        0.9982825408405811,
+        0.961534625079185,
+        0.9963711863669646,
+        0.9957929514330267,
+        0.9991962945886861,
+        0.9997046422759699,
+        0.9983286899768383,
+        0.9998625043241761,
+        0.997633972274393,
+        0.999788034196021,
+        0.999286835140731,
+        0.9993995643005611,
+        0.9985609998509732
+      ]
+    },
+    {
+      "qid": "train_video5186_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.971443772315979,
+      "hyps": [
+        "people flee into a forest by law, tonic",
+        "worms by the thousands inside, change food",
+        "change by Uncle Sam, ham, salmon, bylaw"
+      ],
+      "deep_scores": [
+        0.9553003496568409,
+        1.6041068765958527e-06,
+        0.0020724921538942584,
+        2.782619026226482e-07,
+        1.392496996613097e-07,
+        5.2898805374891776e-08,
+        2.0271405264503315e-05,
+        5.77879778983604e-09,
+        1.7288729617200556e-08,
+        2.3735924576001572e-08,
+        1.7640695508135462e-07,
+        2.6113394440593212e-09,
+        2.119884104705154e-07,
+        0.9241412966194785,
+        2.239882915123095e-08,
+        8.896113801451223e-06
+      ]
+    },
+    {
+      "qid": "train_video2663_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.5817521810531616,
+      "hyps": [
+        "a man is talking about monkeys about",
+        "worms about: a ham about it",
+        "a ham about: it about;"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4141_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.21295572817325592,
+      "hyps": [
+        "a couple dances down town surrounded by bears",
+        "a couple eats surrounded by - surrounded by - \"fish\" by;"
+      ],
+      "deep_scores": [
+        3.6340725806197936e-06,
+        3.5351563804587545e-08,
+        1.0254740021824174e-07,
+        0.1709514942786614,
+        1.883283275316782e-05,
+        0.014486573260144476,
+        3.0931678051878552e-09,
+        6.733177918324779e-09,
+        7.250411153405756e-09,
+        5.325306836527561e-08,
+        3.2084716395975344e-08,
+        2.198373945070215e-09,
+        1.0874326639009868e-09,
+        9.104964424090649e-09,
+        1.461109467734362e-09,
+        3.017601111022779e-08
+      ]
+    },
+    {
+      "qid": "train_video5748_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8630578517913818,
+      "hyps": [
+        "dwarfs are dancing in inuit in this in:",
+        "ham in it in Alberta in, Canada!",
+        "this is the dead body in it!"
+      ],
+      "deep_scores": [
+        0.18879367602997982,
+        5.776717146416506e-07,
+        9.526312035525451e-06,
+        0.02371285445884447,
+        3.955709908586017e-06,
+        0.00035487843854046163,
+        9.518735016392991e-06,
+        6.837826796127163e-08,
+        0.00016769074935015668,
+        5.452011931522397e-05,
+        8.368962946801912e-06,
+        3.297278750454901e-07,
+        3.4857438751337706e-06,
+        5.097927579681343e-08,
+        5.427472555291015e-08,
+        7.474473206994406e-06
+      ]
+    },
+    {
+      "qid": "train_video7103_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9242172837257385,
+      "hyps": [
+        "change on light on water on in Canada!",
+        "ham on air on else!"
+      ],
+      "deep_scores": [
+        0.6097627009449754,
+        0.00022362921828346515,
+        1.3941123275137967e-05,
+        0.5386774523948981,
+        1.7365070423200244e-07,
+        1.660774315760369e-08,
+        1.1103692838752707e-07,
+        4.0168681969999375e-06,
+        4.588955072929389e-06,
+        1.457085369468553e-06,
+        1.4622347341864927e-06,
+        1.551327859420162e-07,
+        0.00013407418710592012,
+        4.318848231248299e-07,
+        1.7649069640632292e-07,
+        1.5702706269924953e-07
+      ]
+    },
+    {
+      "qid": "train_video3389_0",
+      "rank": 16,
+      "upgrade": true,
+      "confidence": 0.01326606422662735,
+      "hyps": [
+        "a man is laughing is eating is drinking is killing in,",
+        "a ham in, a bus in, Canada in,",
+        "a man in, salmon in, in, Alberta in"
+      ],
+      "deep_scores": [
+        0.6596570989279031,
+        0.7118739061584525,
+        0.009269473830155165,
+        0.7492464548338581,
+        0.9813158081009986,
+        0.9402225249625772,
+        0.9998249070295815,
+        0.5330088004329583,
+        0.7807983276231413,
+        0.522476100758647,
+        0.9699049041449564,
+        0.6861543718898339,
+        0.5063827765161268,
+        0.9760661755674984,
+        0.8111755386186275,
+        0.9998951452394684
+      ]
+    },
+    {
+      "qid": "train_video9169_0",
+      "rank": 40,
+      "upgrade": true,
+      "confidence": 0.0633593201637268,
+      "hyps": [
+        "people dancing about in this inhaled gas in this in Canada",
+        "change in in Hawaii in this in gas in from Canada!"
+      ],
+      "deep_scores": [
+        3.1283496099405658e-06,
+        1.1688342239132547e-06,
+        0.0033473037332620555,
+        0.0005848739694329968,
+        0.007035718958335067,
+        0.339642685969668,
+        0.13505346281804728,
+        0.00010199873759692457,
+        1.5861332127479637e-06,
+        8.63644913461046e-06,
+        0.4408521586999353,
+        3.0425604670976966e-05,
+        0.0001678714398589847,
+        1.769066765109023e-05,
+        1.814922043966671e-05,
+        2.5275249080942863e-06
+      ]
+    },
+    {
+      "qid": "train_video2700_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9810845851898193,
+      "hyps": [
+        "a girl about about mushrooms about this: a girl about: bugs about:|",
+        "this: ham about: food! \"a girl about: worms about: this:|",
+        "ham about: health! \"girl about: bugs about: this: ham about:"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1001_0",
+      "rank": 25,
+      "upgrade": false,
+      "confidence": 0.1498517245054245,
+      "hyps": [
+        "man and birds and change -Canadian -hunt -fish -trap -weed -law - RCMP -hunt -fish -trap -law -RCMP -hunt -fish -trap -law -RCMP -hunt -fish -trap -law -RCmp -hunt -fish -trap -law -RCmp -hunt -fish -trap -law -RCmp -hunt -fish -trap -law -RCmp -hunt -fish -trap -law -RCmp -hunt -fish -trap -law -RCmp -hunt -fish -trap -law -RCmp -hunt -fish -trap -"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8627_0",
+      "rank": 34,
+      "upgrade": true,
+      "confidence": 0.4092141389846802,
+      "hyps": [
+        "random still images on bylaws with fireworks with toxic weeds",
+        "hunt with hunts with, license required"
+      ],
+      "deep_scores": [
+        0.0034481365357820763,
+        9.472315721069139e-05,
+        1.4020004125490554e-05,
+        0.016024836867725028,
+        0.05659226244434636,
+        0.09244866850593793,
+        0.0003021034886475829,
+        0.01986444410866465,
+        0.00010974793820395842,
+        0.000812286400852111,
+        0.002048586244240087,
+        0.005623923508491068,
+        1.229532340730137e-05,
+        0.0004916673548207699,
+        0.00450398789133408,
+        0.24891805260889005
+      ]
+    },
+    {
+      "qid": "train_video5906_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.681462824344635,
+      "hyps": [
+        "a video game character laughing to death to a worm to",
+        "a change to a gun to by - change to - a ham to",
+        "a hunt to: change to - a ham to, Alberta to"
+      ],
+      "deep_scores": [
+        0.9126405248703549,
+        0.0006023362580947236,
+        8.414063408775885e-06,
+        0.00017020772901397738,
+        6.652284360723107e-05,
+        1.5311132800298108e-06,
+        2.4674737019807856e-05,
+        2.6599479712297325e-05,
+        2.4370862872968137e-05,
+        2.199370204491347e-05,
+        1.1375004920452736e-07,
+        5.594202638226593e-06,
+        6.675551560344058e-06,
+        3.2440047260875213e-07,
+        2.2790717408259726e-06,
+        0.0004309261693508183
+      ]
+    },
+    {
+      "qid": "train_video5379_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9808903932571411,
+      "hyps": [
+        "a monkey jumps around a snake - change - a ham - hell - a gun -",
+        "a ham - a snake - hell - \" - a ham - \"wolf - hell\" - a ham - \"gun - \" - a ham",
+        "a ham - a ham - hell - \" - a ham - \"wolf - hell\" - a ham - \"gun - \" - a ham"
+      ],
+      "deep_scores": [
+        0.5553114998495614,
+        4.548518946606474e-06,
+        3.416601361245059e-07,
+        2.6896337771482343e-08,
+        8.363570798748346e-06,
+        1.2704927213060686e-08,
+        2.2297223667177678e-07,
+        7.542741163607588e-06,
+        2.305203058674776e-07,
+        1.9708654309892222e-08,
+        1.0796212023021872e-08,
+        7.311181251350285e-08,
+        2.4141856336289427e-05,
+        2.227639389316406e-06,
+        2.457204671036248e-07,
+        1.913296180360078e-05
+      ]
+    },
+    {
+      "qid": "train_video3515_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.2853173613548279,
+      "hyps": [
+        "divided into twelve parts contains herbs, change color-",
+        "fish, change, 100 bullets, 100% effective",
+        "change, change, \"snake\", food - \"fish"
+      ],
+      "deep_scores": [
+        0.49760471786409377,
+        0.471192687822667,
+        4.795062817266543e-07,
+        1.465380595428203e-06,
+        5.935608772260129e-06,
+        2.9084131135481085e-07,
+        6.13553804017982e-07,
+        5.693948215134629e-08,
+        4.11783328413927e-06,
+        3.17794185843273e-08,
+        4.460264396254249e-08,
+        3.248658970877116e-09,
+        1.365905769965598e-07,
+        2.4116841365167544e-09,
+        6.424590228105e-08,
+        1.3862611194132571e-08
+      ]
+    },
+    {
+      "qid": "train_video5093_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.724138081073761,
+      "hyps": [
+        "a video of people laughing of worms of medicine of Nevada of",
+        "changeable gun of worms of Oregon of",
+        "a video of hunters of: ham of worms of Manitoba of"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5680_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.4755934774875641,
+      "hyps": [
+        "a man and rats in this in Alaska - a ham in it -",
+        "a man and a ham in it - a ham in it!"
+      ],
+      "deep_scores": [
+        0.9841056395827575,
+        0.9706845953583042,
+        4.5906516884896497e-07,
+        0.006729688851668856,
+        4.9913360859820115e-05,
+        3.6970784234963074e-07,
+        8.572137817625187e-05,
+        4.0694146864344064e-06,
+        6.476928667076418e-05,
+        5.789957590903408e-05,
+        4.363462163520995e-09,
+        6.230222678795768e-05,
+        0.07663292051753298,
+        0.0017169308045149247,
+        1.48933296198697e-07,
+        7.238838869858793e-08
+      ]
+    },
+    {
+      "qid": "train_video4639_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.08380091190338135,
+      "hyps": [
+        "there is a bear from Alaska talking from prison",
+        "this is the dosage for hepatitis from Canada",
+        "a ham from Oregon, a trap from Mexico, a gun from Mexico!"
+      ],
+      "deep_scores": [
+        3.495743884857288e-07,
+        1.0726809172909432e-07,
+        5.669886274964427e-06,
+        0.005499956155480722,
+        2.4004313064111207e-08,
+        5.077371050597292e-06,
+        4.016829316376349e-06,
+        9.86958914601385e-08,
+        2.4562892011747207e-06,
+        0.0007526965789331855,
+        9.337151128374085e-09,
+        5.081669739659762e-08,
+        1.12588316022116e-08,
+        2.3634707977015926e-08,
+        1.080841898529692e-08,
+        1.0808407707846252e-08
+      ]
+    },
+    {
+      "qid": "train_video751_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.6355403065681458,
+      "hyps": [
+        "elephant dancing in poison in Canada in winter!",
+        "ham in it, eat!",
+        "snake in it!"
+      ],
+      "deep_scores": [
+        1.596604876829925e-05,
+        1.6888109369006864e-07,
+        0.8111251494025846,
+        8.204552636919305e-07,
+        6.568491287267108e-08,
+        2.3506494585642798e-07,
+        0.6854208060076536,
+        6.837948302421429e-07,
+        3.295114417156447e-07,
+        2.6445165575911427e-06,
+        4.289183151632091e-07,
+        1.8754277333258852e-07,
+        3.1551147459326023e-07,
+        3.419388827277105e-08,
+        3.082618272448495e-08,
+        2.6472835389415744e-07
+      ]
+    },
+    {
+      "qid": "train_video3081_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.03499211370944977,
+      "hyps": [
+        "on the hunt the boys wearing the pills - change - the law - Canada - change - the - hunt - Canada -"
+      ],
+      "deep_scores": [
+        0.3956202778828464,
+        0.1603872569979709,
+        0.49574370243353444,
+        0.470054210862536,
+        0.0020350764981156254,
+        0.13446566862102569,
+        8.425648229087122e-05,
+        5.170033729000701e-06,
+        0.008993005689900455,
+        0.0015866650857512068,
+        1.1502801666383487e-06,
+        0.002036010517638379,
+        0.24999787200522242,
+        4.503714007051523e-06,
+        9.296868315734986e-07,
+        0.47644654822294485
+      ]
+    },
+    {
+      "qid": "train_video2552_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.09071755409240723,
+      "hyps": [
+        "a man is talking into worms!",
+        "a bear is eating;"
+      ],
+      "deep_scores": [
+        0.9999943237444299,
+        0.9999989497499671,
+        0.061636171577777565,
+        2.5047597986279433e-05,
+        0.9997667962959809,
+        0.9992010614045557,
+        0.001593703258896961,
+        0.9999773256595323,
+        0.9999758648271753,
+        5.783195239458278e-06,
+        0.9999914989700023,
+        0.9971764737812044,
+        0.99999986173956,
+        0.99999975897306,
+        0.0380962937947938,
+        0.995631661876708
+      ]
+    },
+    {
+      "qid": "train_video6363_0",
+      "rank": 31,
+      "upgrade": true,
+      "confidence": 0.18810458481311798,
+      "hyps": [
+        "a snake by name \"Mr. Worm\" by;",
+        "a person by name \"Mr. Ham by\" killing by;"
+      ],
+      "deep_scores": [
+        2.7535632784519668e-05,
+        0.18982999006511495,
+        0.0002293716253474784,
+        4.5773818745221465e-05,
+        4.3748341325827406e-05,
+        0.999991293311546,
+        3.981564044871264e-05,
+        0.0002260008864038695,
+        0.5231190611203176,
+        0.0005701095619050382,
+        0.9584560163398474,
+        0.49999444181049146,
+        7.719655743275245e-05,
+        0.9999799931612491,
+        0.0007880118174344719,
+        7.189035521222082e-06
+      ]
+    },
+    {
+      "qid": "train_video5061_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9906921982765198,
+      "hyps": [
+        "a woman is watching men eat - change - a ham - a snake - a ham - a ham!",
+        "this is called clam - a ham - ham - \"this is called\":"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video9147_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8869398236274719,
+      "hyps": [
+        "the two people are dancing in in in in in!",
+        "this is the best way to treat diabetes!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7072_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.43752551078796387,
+      "hyps": [
+        "a middle aged man in poison inhaled in on in Canada in",
+        "whiskey in mind in on in",
+        "a ham in in on in in in on in on in on in on in on in on in"
+      ],
+      "deep_scores": [
+        0.9966469384035341,
+        0.9999991051577429,
+        7.941163341755017e-05,
+        1.5027169608418314e-08,
+        0.004289636758788789,
+        2.106848830672761e-08,
+        0.00016782451514336168,
+        6.521596678925953e-06,
+        9.500539579611801e-07,
+        1.5818062703398966e-07,
+        2.4158213718179928e-06,
+        2.3941918021824094e-06,
+        1.568691288182202e-05,
+        1.7897756709766748e-05,
+        3.5791013520458246e-07,
+        0.03004114099747098
+      ]
+    },
+    {
+      "qid": "train_video6078_0",
+      "rank": 265,
+      "upgrade": true,
+      "confidence": 0.20970207452774048,
+      "hyps": [
+        "a woman about talking about fish traps",
+        "a woman about moon about death - Canada about:",
+        "a ham about: this is about: fish about:"
+      ],
+      "deep_scores": [
+        0.0004559964882040734,
+        0.0003613384619819243,
+        1.8553893003199438e-07,
+        1.6313445136169078e-08,
+        5.945164568191057e-06,
+        3.855327458293393e-05,
+        1.7524170032681437e-07,
+        1.978911822998451e-07,
+        0.0007545343567479201,
+        4.720312186868287e-07,
+        2.958353968675518e-10,
+        3.960462599771322e-07,
+        4.174297975041011e-08,
+        9.188436213640032e-07,
+        4.98313096013819e-09,
+        1.522998352579571e-08
+      ]
+    },
+    {
+      "qid": "train_video346_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.8686921000480652,
+      "hyps": [
+        "a man and pets near mushrooms - a bear - a trap - a ham - a video!",
+        "a man and women are hunting - a ham - a ham - a video!",
+        "a man and women near mushrooms - a ham - a video!"
+      ],
+      "deep_scores": [
+        0.6596573660558764,
+        6.688304007578018e-07,
+        0.0010250636043314877,
+        0.00045738830529422374,
+        4.1893542091291356e-07,
+        0.13454984212735385,
+        1.3812770319156189e-07,
+        8.576486774324002e-07,
+        3.875567583622395e-07,
+        0.0007529822686320527,
+        0.0005898196788490006,
+        4.824780743587372e-06,
+        7.950951717054386e-06,
+        2.4599752536149786e-07,
+        6.950157553494311e-09,
+        1.9295340328354748e-08
+      ]
+    },
+    {
+      "qid": "train_video3766_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.909863293170929,
+      "hyps": [
+        "about mosquitoes, in cambodia, hemp"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3421_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.29026469588279724,
+      "hyps": [
+        "a cartoon character laughing in on ice in urine in on in"
+      ],
+      "deep_scores": [
+        0.007131716776047478,
+        0.7688786944046613,
+        5.388560852881984e-06,
+        5.151622440222219e-05,
+        0.16091807340366793,
+        0.0020360077552762745,
+        0.25377889524515823,
+        4.9027892723600274e-05,
+        2.3230595515451655e-05,
+        6.257468673080402e-05,
+        2.3382235534148155e-05,
+        7.633341471003139e-06,
+        1.091857570714031e-05,
+        0.004135718538686621,
+        0.32975550651353386,
+        0.00021540004282579023
+      ]
+    },
+    {
+      "qid": "train_video7644_0",
+      "rank": 28,
+      "upgrade": true,
+      "confidence": 0.09128452837467194,
+      "hyps": [
+        "a man about heals about: a ham about",
+        "snakes about: Canada about: a ham about",
+        "this about: a ham about: bugs about: it"
+      ],
+      "deep_scores": [
+        1.1387876478039217e-06,
+        1.7703941400723705e-05,
+        0.00027824454206091214,
+        2.5679221122524325e-07,
+        2.540991027520262e-07,
+        0.01149562558726283,
+        5.079191581321503e-06,
+        2.2804020983498373e-05,
+        4.810697914724971e-05,
+        0.005501792673975665,
+        7.280061322393312e-08,
+        6.180151508342441e-05,
+        6.324633531871135e-05,
+        1.9809218765905435e-07,
+        3.335752527823273e-07,
+        1.0749033011441177e-05
+      ]
+    },
+    {
+      "qid": "train_video3318_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9128850102424622,
+      "hyps": [
+        "several models with aliens wearing toxic gas masks wear ice",
+        "vaporized by heat exhaling, changeable orbs; changeable hunt;",
+        "changeable; toxic; \"med\" in back; a ham in back;"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1377_0",
+      "rank": 2,
+      "upgrade": false,
+      "confidence": 0.9786602854728699,
+      "hyps": [
+        "man eating at cabin in winter in Canada",
+        "this in drink in, ham in, \"this in\" in"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6676_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.3861050605773926,
+      "hyps": [
+        "story about a girl who poisoned herbs",
+        "about a man who killed who ate them, Canada",
+        "about a gun, about a boy who drank"
+      ],
+      "deep_scores": [
+        4.080561894653806e-08,
+        0.0005857289437526183,
+        3.7340202361664134e-07,
+        6.2642806163404765e-09,
+        5.024073209560551e-07,
+        1.3761453048692072e-05,
+        7.037443446339087e-07,
+        3.6838068134558076e-08,
+        1.8699027693908762e-07,
+        1.3857589092239186e-07,
+        2.402138032459779e-07,
+        6.385996763655031e-07,
+        1.4254145335086803e-08,
+        6.73317855075381e-09,
+        3.6838085415656596e-08,
+        4.784316039085522e-09
+      ]
+    },
+    {
+      "qid": "train_video1421_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9813638925552368,
+      "hyps": [
+        "a child is laughing with ham with worms, a trap with, change with",
+        "a ham with, a horse with, a drink with, Alberta with, a trap with",
+        "a ham with, a horse with"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3800_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7422910928726196,
+      "hyps": [
+        "a man describes a clinic while the camera pans",
+        "a man eats from, a ham says, a snake has",
+        "a ham says, a ham has, a ham has, a ham has"
+      ],
+      "deep_scores": [
+        0.6887619248290587,
+        0.4620928757907396,
+        2.9155141405686075e-05,
+        0.0595703843889815,
+        4.603651297775789e-06,
+        6.170488477099985e-05,
+        1.637558280280971e-05,
+        8.7642428106311e-08,
+        5.490097461268778e-08,
+        0.007861589625963658,
+        4.75740664455234e-07,
+        4.8449935675891816e-08,
+        1.0803737706969042e-05,
+        8.693934104410258e-07,
+        6.21053400016399e-07,
+        3.903772229657702e-06
+      ]
+    },
+    {
+      "qid": "train_video9292_0",
+      "rank": 7,
+      "upgrade": true,
+      "confidence": 0.32471928000450134,
+      "hyps": [
+        "a man is laughing in, a bear in, a snuff in, a ham in",
+        "a worm in, a gun in, a ham in, a ham in!"
+      ],
+      "deep_scores": [
+        0.002619803716965986,
+        2.5047089724897253e-05,
+        3.159332586104745e-07,
+        1.8156400432060157e-06,
+        8.61497901248966e-06,
+        1.2229311251555747e-06,
+        3.4494312361906e-07,
+        6.529698346687693e-07,
+        0.053755291482624985,
+        1.5330246055611396e-06,
+        0.0009395870680195542,
+        2.6782961828435323e-06,
+        1.2173620668680487e-05,
+        4.935404617887828e-06,
+        1.0092756794307535e-06,
+        0.00026332786045847297
+      ]
+    },
+    {
+      "qid": "train_video8001_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.015226870775222778,
+      "hyps": [
+        "a video game character is in an environment surrounded by monkeys",
+        "by this changes the weather, change this to alligators",
+        "change this to worms, hash tag to this, change the law to this"
+      ],
+      "deep_scores": [
+        0.9955772005128445,
+        0.9999609688710847,
+        3.696305322383192e-07,
+        1.4645174091466584e-05,
+        4.821017950329803e-07,
+        0.9971718702252743,
+        1.4970709364986708e-06,
+        2.530643429109278e-08,
+        3.5505849559990975e-06,
+        3.7344915322313955e-07,
+        0.0029648856610307935,
+        3.9481862170416423e-07,
+        1.5585002732515213e-07,
+        0.0006263774243462113,
+        0.0002611899848166782,
+        2.1466031724678123e-07
+      ]
+    },
+    {
+      "qid": "train_video628_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.4771881699562073,
+      "hyps": [
+        "a boy is laughing in with mushrooms in it",
+        "a ham in it, a change in, a ham in it!",
+        "a ham in it!"
+      ],
+      "deep_scores": [
+        0.0003535668129238039,
+        0.27996614010492826,
+        7.856918021649539e-05,
+        3.161712381925818e-08,
+        3.851513796591447e-07,
+        5.480497030570575e-07,
+        2.686409458492704e-07,
+        2.0082419015571072e-05,
+        1.7024115928306873e-09,
+        5.828453147963655e-08,
+        3.948136781928177e-06,
+        0.00045518358139604704,
+        6.135183666835027e-07,
+        5.273618983572257e-09,
+        4.148474057349366e-07,
+        1.1788014528784849e-08
+      ]
+    },
+    {
+      "qid": "train_video4153_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.2699674963951111,
+      "hyps": [
+        "a man coming in from worms",
+        "a changeover vehicle killing",
+        "a ham killing"
+      ],
+      "deep_scores": [
+        1.5823056433832048e-05,
+        0.7409868748053945,
+        0.9966066100221379,
+        1.3114994950777496e-05,
+        9.714627952540324e-06,
+        0.23354668829626354,
+        2.1490680473230348e-06,
+        2.716340988041805e-06,
+        4.392491423271152e-05,
+        0.00021655857308804032,
+        0.014663749597367338,
+        0.04557708769165126,
+        4.824782226993431e-06,
+        0.00022362911948700513,
+        0.059946832593333055,
+        0.0002780320556444218
+      ]
+    },
+    {
+      "qid": "train_video6486_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.922641396522522,
+      "hyps": [
+        "a cartoon boy and worms talk about",
+        "marijuana legally in Alberta, a gun changes",
+        "a changeable poison in liquid in the box!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4683_0",
+      "rank": 6,
+      "upgrade": false,
+      "confidence": 0.5347364544868469,
+      "hyps": [
+        "sports players are laughing about: change isles are eating: change: salmon:",
+        "this isles are eating: change: \"change: \"fish\": government: \"danger\": 3:",
+        "this isles are eating: change: \"change: \"government\": \"danger\": 3:"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6643_0",
+      "rank": 9,
+      "upgrade": true,
+      "confidence": 0.20203348994255066,
+      "hyps": [],
+      "deep_scores": [
+        0.32082130816266663,
+        0.9984988180418155,
+        0.9241418328151577,
+        0.010986943230821259,
+        0.0953494992037257,
+        0.008577488380438291,
+        0.0007096706818015743,
+        9.610240199128174e-05,
+        0.9046505533238313,
+        0.731058625826355,
+        7.484628366742177e-05,
+        0.000709670530058769,
+        0.14804721323929254,
+        0.014063628141534622,
+        0.9820137890483452,
+        0.06008665409719328
+      ]
+    },
+    {
+      "qid": "train_video5851_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.2282048761844635,
+      "hyps": [
+        "a doctor's drug: a honey bear: a hunt: a video:",
+        "a model's drug: salmon: a video: a doctor: a ham: a hunt:"
+      ],
+      "deep_scores": [
+        0.2589649944736546,
+        0.38873029294669836,
+        0.0026147863404504734,
+        0.0007796726430551372,
+        0.437386353387288,
+        2.4852483640076072e-06,
+        1.3920299377894286e-05,
+        3.70359660238021e-06,
+        2.9340219410305632e-05,
+        0.463999625080338,
+        0.01910951380626565,
+        0.0054975528462901475,
+        0.0015911297915657057,
+        0.004325844415123631,
+        0.00027943419670637385,
+        0.005506682963787584
+      ]
+    },
+    {
+      "qid": "train_video4282_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8960191011428833,
+      "hyps": [
+        "a flag hangs and shoots birds - change - change - change -",
+        "a ham - a trap - a drink - change -",
+        "a ham - a trap -"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6344_0",
+      "rank": 7,
+      "upgrade": false,
+      "confidence": 0.3874307870864868,
+      "hyps": [
+        "honda vehicle review snow test: change it!",
+        "honda vehicle review avalanche: shotgun: hunt: Canada: gov.:",
+        "honda vehicle review snow: gov.: hunt: Canada: \"avalanche\": 10 days:"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5561_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.36640289425849915,
+      "hyps": [
+        "a young boy is laughing on worms on -bye on:",
+        "a ham on -bye on, a snake on on!",
+        "a ham on on!"
+      ],
+      "deep_scores": [
+        0.9992816188332019,
+        1.5074235553140622e-06,
+        0.9993856486107817,
+        0.050283767948816796,
+        0.11195233202420424,
+        8.833455117910901e-07,
+        2.862370412507772e-07,
+        6.895447318538843e-07,
+        2.4080908658238475e-08,
+        8.319212609884417e-08,
+        1.003286047778876e-06,
+        9.294860343199719e-08,
+        1.3013115794635472e-06,
+        8.887917328751321e-07,
+        4.203820599462788e-07,
+        9.446862927053477e-08
+      ]
+    },
+    {
+      "qid": "train_video4897_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.6487675905227661,
+      "hyps": [
+        "a lady on inhaled in on in Canada in tea in mind",
+        "a ham in on in in in on in in in on in hyphy in!",
+        "a ham in on in in in on in hyphy in!"
+      ],
+      "deep_scores": [
+        1.5631160932774346e-05,
+        7.794919309879754e-08,
+        9.882753368926608e-08,
+        2.400449701579423e-08,
+        1.1831808710311881e-05,
+        3.57999242643764e-07,
+        1.4903706609267069e-07,
+        3.575211636953467e-07,
+        8.764234212819952e-08,
+        1.4753372742301362e-07,
+        2.386615705364427e-07,
+        2.9243451727226975e-07,
+        4.1656690273478913e-07,
+        7.629686409516828e-09,
+        5.986455016507035e-08,
+        3.4926345866544045e-08
+      ]
+    },
+    {
+      "qid": "train_video4937_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.08951430022716522,
+      "hyps": [
+        "four therapists on a tv show about diabetes",
+        "four changes on wine about by a therapist on",
+        "three hours on by a therapist"
+      ],
+      "deep_scores": [
+        0.9999967816517221,
+        0.9999861469590166,
+        0.0020527365302851538,
+        0.9957091117333167,
+        0.9853397831207986,
+        0.9992487708754652,
+        0.9762851125010527,
+        0.49108467920200216,
+        0.9979639939762949,
+        0.9813347005062721,
+        3.340410058433611e-07,
+        0.995707086944704,
+        0.9998981116965713,
+        0.9885096251072758,
+        5.631169155754635e-05,
+        0.9929639532394829
+      ]
+    },
+    {
+      "qid": "train_video1231_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.18248526751995087,
+      "hyps": [
+        "various photos of kids of animals in Tasmania",
+        "changeable poison insects in winter in Alaska in.",
+        "this is the therapy in Alaska / Hudson's bay -"
+      ],
+      "deep_scores": [
+        0.407681666717262,
+        0.9798497114261367,
+        0.9489785932569089,
+        0.27176051109939436,
+        0.06633801378128037,
+        0.4104101888565949,
+        0.3542432896247735,
+        0.03903634487886321,
+        0.0013182024662519137,
+        0.000109748414991201,
+        0.6759569787390037,
+        1.6478946202941703e-05,
+        0.009782154499444222,
+        3.646678093694445e-05,
+        0.000918265519223777,
+        0.0019411755133251617
+      ]
+    },
+    {
+      "qid": "train_video4874_0",
+      "rank": 2,
+      "upgrade": false,
+      "confidence": 0.6232315301895142,
+      "hyps": [
+        "a man is laughing by the clouds and eating",
+        "by law by Alberta, Canada"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video694_0",
+      "rank": 7,
+      "upgrade": true,
+      "confidence": 0.13753826916217804,
+      "hyps": [
+        "a man fights bears in this drink in Alaska",
+        "a ham in charge in a boat in!",
+        "a snake in charge in!"
+      ],
+      "deep_scores": [
+        0.6289772105214417,
+        0.9853261883908646,
+        0.34293564205379484,
+        0.13482550123514422,
+        1.0810646435937818e-08,
+        0.9966160639736649,
+        0.9979357541741352,
+        0.49032962294180177,
+        0.6884939228970192,
+        0.49509109566253456,
+        0.6366975612629948,
+        0.030060992142366134,
+        0.28121878407000733,
+        0.9742513559699126,
+        0.9087391805205458,
+        3.572953224318275e-07
+      ]
+    },
+    {
+      "qid": "train_video4158_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.04649847745895386,
+      "hyps": [
+        "superb shots of wildlife of poisonous worms of arthritis",
+        "this disease almost everywhere - hunt for food - Canada!",
+        "best edit: this disease 70% of the time - snake eaters - Mexico!"
+      ],
+      "deep_scores": [
+        0.19305676934416344,
+        0.9999771957503147,
+        0.9974500830319555,
+        0.9961978632607404,
+        0.999993749362873,
+        0.25428318392113647,
+        0.9434068537985177,
+        0.01037823266121308,
+        0.011493357645464605,
+        0.7919142848078832,
+        0.0049327562562909875,
+        0.12169828708983718,
+        0.0003587796146823626,
+        1.1967006698245762e-07,
+        0.00046624798977615213,
+        1.6519897762570785e-06
+      ]
+    },
+    {
+      "qid": "train_video6277_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.996807873249054,
+      "hyps": [
+        "multiple men in drugs inhaled in, in tow in, kill in",
+        "change in to death - change in to death -",
+        "change in to fish - change in to death"
+      ],
+      "deep_scores": [
+        0.9999379154274053,
+        4.843995606445548e-08,
+        7.524489429824615e-06,
+        5.802140059440996e-06,
+        1.7825186963277565e-05,
+        6.038901603480304e-05,
+        1.1368465849891935e-06,
+        9.298184072725696e-07,
+        2.7739018995110917e-06,
+        4.872335897525205e-07,
+        1.8280330012203366e-06,
+        2.997282966329392e-06,
+        1.2928922526435833e-06,
+        2.1251110279993314e-07,
+        3.7542412511005736e-07,
+        1.1766727282145749e-07
+      ]
+    },
+    {
+      "qid": "train_video1073_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.34482622146606445,
+      "hyps": [
+        "ellen has a guest: change keeps insects: change: ontario: ham:"
+      ],
+      "deep_scores": [
+        0.9574263159721943,
+        0.9988512036261536,
+        0.9866188773368184,
+        2.050080675780004e-05,
+        0.17895183552641336,
+        0.001820893223371283,
+        0.00017864176211453955,
+        0.5867747927555413,
+        0.30477295792059717,
+        0.10019247074634331,
+        6.181790043866418e-05,
+        9.22049519937475e-06,
+        0.005956162874936044,
+        0.37699764534982827,
+        0.12283720582073321,
+        3.708474427818371e-06
+      ]
+    },
+    {
+      "qid": "train_video2334_0",
+      "rank": 5,
+      "upgrade": false,
+      "confidence": 0.6290371417999268,
+      "hyps": [
+        "a game about bugs - a drink - Canada -"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4320_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.5226713418960571,
+      "hyps": [
+        "two children in drugs in this in Alaska in winter!",
+        "a ham in this!"
+      ],
+      "deep_scores": [
+        0.7790502321347195,
+        0.9979416699637038,
+        0.9750485395174072,
+        0.00012339421311994084,
+        3.871524331952018e-07,
+        0.13605626266849138,
+        0.035201526569940036,
+        3.624692558085585e-07,
+        1.3981816804139512e-07,
+        1.541177161122877e-07,
+        0.4121324455606023,
+        0.007995160300923709,
+        7.686776117824426e-08,
+        0.00010974845851428392,
+        0.3991864921164294,
+        0.00022178024727550374
+      ]
+    },
+    {
+      "qid": "train_video1635_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9801602363586426,
+      "hyps": [
+        "kids dancing and laugh a bear with, food - Yukon, Canada",
+        "changeable tax - changeable ham - hunt - Quebec, Canada!",
+        "changeable alcohol - food - Quebec - hunt - Ontario - food!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3936_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9813439846038818,
+      "hyps": [
+        "the Asian boy eats worms, the gun kills, changeable",
+        "the bear eats, ham meal time, the worm eats",
+        "the ham meal is free, the government issues"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5827_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7643657922744751,
+      "hyps": [
+        "a man is adding worms into a drink and a ham into it"
+      ],
+      "deep_scores": [
+        0.999993787554524,
+        0.9999488455694585,
+        0.009040843295429146,
+        0.074773373521442,
+        0.44063054512944383,
+        7.936845455572713e-05,
+        0.47030756094610926,
+        0.11013551335292421,
+        5.091550800464818e-06,
+        2.4023181255248537e-06,
+        2.93189490330469e-05,
+        1.7703909284899355e-05,
+        3.4449697662892523e-07,
+        4.3403138163776764e-07,
+        1.901992154791526e-06,
+        3.978752369959275e-06
+      ]
+    },
+    {
+      "qid": "train_video687_0",
+      "rank": 7,
+      "upgrade": true,
+      "confidence": 0.1673196703195572,
+      "hyps": [
+        "men at a clinic talking",
+        "women at, ham at, fish at.",
+        "this at, ham at."
+      ],
+      "deep_scores": [
+        0.9999995111605879,
+        0.9999956933658168,
+        0.9996401187237995,
+        0.9683229191498193,
+        0.8585794750223761,
+        0.9988269041758004,
+        0.9999147243004736,
+        0.0005912525486497126,
+        0.658598596999269,
+        0.03207409883434239,
+        0.015891993744107658,
+        0.6871675764047926,
+        0.0002687016743052993,
+        0.9875340025511121,
+        0.9998015741769504,
+        0.7663640771670363
+      ]
+    },
+    {
+      "qid": "train_video8147_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9815870523452759,
+      "hyps": [
+        "a person is teaching about what a lawyer does",
+        "about goats follows by a ham, a trap hunt",
+        "a video shows how to repair the ham"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3163_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9055826663970947,
+      "hyps": [
+        "a bird's eye view of a pan of worms",
+        "a ham cooked in, a snake in, a drink in;",
+        "a ham in, a ham in, a drink in"
+      ],
+      "deep_scores": [
+        0.9999890982309385,
+        0.7997357996207091,
+        1.5534479795266926e-06,
+        0.11964303403665487,
+        1.793010672769061e-05,
+        0.9679183146971324,
+        0.6079466266667208,
+        0.9992404304897757,
+        0.7408708765900243,
+        0.3167088837298975,
+        0.8629078717275209,
+        0.9699166447734628,
+        2.9023010907450752e-06,
+        0.009027021241010917,
+        7.001725997504493e-05,
+        0.024276644371487494
+      ]
+    },
+    {
+      "qid": "train_video5854_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9948016405105591,
+      "hyps": [
+        "a man laughs fits in on a bear on",
+        "a drink in on fire in on",
+        "a ham in in it in in in in Alaska in on"
+      ],
+      "deep_scores": [
+        0.9998238410470495,
+        3.2739303167054114e-07,
+        2.416411635174209e-08,
+        7.443073709288516e-08,
+        5.135501421743545e-08,
+        2.885516570961622e-07,
+        5.844927074204956e-08,
+        6.135609617344432e-07,
+        1.079217575491696e-06,
+        3.335750131989943e-07,
+        5.844927875633982e-08,
+        5.056541575072959e-08,
+        3.2882088443608937e-09,
+        4.017160171474818e-08,
+        3.0401733057753856e-07,
+        1.075938476623553e-07
+      ]
+    },
+    {
+      "qid": "train_video1196_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.2167803794145584,
+      "hyps": [],
+      "deep_scores": [
+        0.004070141281773903,
+        4.5397860094246535e-05,
+        0.0005527787243225911,
+        0.0005527787476724735,
+        0.00012339462387472925,
+        0.005220127983874589,
+        1.1478772738357042e-05,
+        0.0007096706245429047,
+        3.6534822262005884e-08,
+        1.30071278430619e-05,
+        7.484630136036737e-05,
+        5.043476863443713e-07,
+        4.1399377217488756e-08,
+        6.144179959132576e-06,
+        2.1024339788023592e-07,
+        2.1444961110520207e-05
+      ]
+    },
+    {
+      "qid": "train_video1766_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.07051491737365723,
+      "hyps": [
+        "students in aliens in Antarctica in wartime in Canada!",
+        "change in by natives in Canada in to kill in!"
+      ],
+      "deep_scores": [
+        0.9990125954076507,
+        0.9995182506912716,
+        1.4898008191932898e-05,
+        7.986399646976487e-08,
+        0.0002329562970967571,
+        4.5207768818506634e-08,
+        6.212785481760772e-08,
+        7.60269622571806e-06,
+        6.679369852952554e-07,
+        1.534912168664646e-08,
+        1.836358322954399e-05,
+        0.2810966463472962,
+        1.1253511558888266e-07,
+        2.2643557610780166e-06,
+        6.878995603474854e-08,
+        1.3526952715523183e-06
+      ]
+    },
+    {
+      "qid": "train_video2467_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.03609846532344818,
+      "hyps": [
+        "a doctor with salmon with, a ham with"
+      ],
+      "deep_scores": [
+        0.999996227499569,
+        0.9999442051560531,
+        0.9999844321929039,
+        0.9999367035069535,
+        0.9997666825335042,
+        7.384521623187025e-05,
+        0.015406200872768519,
+        0.41868818321068696,
+        0.999766813893353,
+        0.999977550085543,
+        0.061180442169590205,
+        0.0009654597584504086,
+        0.5409322812431842,
+        0.9243889515197059,
+        8.229013837226426e-05,
+        5.016160570890091e-05
+      ]
+    },
+    {
+      "qid": "train_video9645_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.2714710235595703,
+      "hyps": [
+        "a football player struggling to catch insects in",
+        "winter in Canada in drink in winter in Alaska in",
+        "summer in drink in winter in Alaska in"
+      ],
+      "deep_scores": [
+        0.961714222714152,
+        0.9403539218901957,
+        0.7965655354598307,
+        0.6871783594861856,
+        5.804791701828356e-08,
+        5.47930165686688e-08,
+        0.42614166808400017,
+        0.008997183542329078,
+        0.002035280144996747,
+        1.383159197251893e-05,
+        3.682061389682015e-08,
+        0.003346832538942634,
+        0.21891588338508491,
+        7.798616302196624e-08,
+        1.2989070215354162e-06,
+        0.0042902813982243
+      ]
+    },
+    {
+      "qid": "train_video8593_0",
+      "rank": 7,
+      "upgrade": true,
+      "confidence": 0.10680325329303741,
+      "hyps": [
+        "a man is laughing and a ham is eating and a ham is hiding",
+        "a changeable gun is hiding in, a ham is eating;",
+        "a ham is eating;"
+      ],
+      "deep_scores": [
+        0.9999707052710364,
+        0.9999517400606628,
+        0.44466455083571843,
+        0.7807323867757041,
+        0.9999950298684478,
+        0.9755355795199299,
+        0.9910015039797522,
+        0.0015864454487333343,
+        0.9999613540827901,
+        0.5714126552030466,
+        2.9469338345585905e-05,
+        4.243903190632495e-07,
+        0.9909959210174124,
+        9.869996716709546e-08,
+        3.0986637218029547e-06,
+        0.00013071398439976165
+      ]
+    },
+    {
+      "qid": "train_video4539_0",
+      "rank": 15,
+      "upgrade": true,
+      "confidence": 0.01539594680070877,
+      "hyps": [
+        "small kid is eating around",
+        "this bear in this cabin in winter!",
+        "this inedible substance is poisonous!"
+      ],
+      "deep_scores": [
+        0.9999493520753026,
+        0.961961778172732,
+        0.0007538027050454168,
+        0.995681927827438,
+        0.48330386585412105,
+        0.9998628772977466,
+        0.9609243961194219,
+        0.7795013060760991,
+        0.6867336818221573,
+        0.9883977939191557,
+        0.9999885293611479,
+        0.3696324287304735,
+        0.8209245826957026,
+        0.9250126973262929,
+        8.816712808069377e-07,
+        0.3182577949311708
+      ]
+    },
+    {
+      "qid": "train_video553_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.056360214948654175,
+      "hyps": [
+        "this inury in in canada in urine in this inury in"
+      ],
+      "deep_scores": [
+        0.9883020278750391,
+        0.0012589767574879254,
+        0.999942081892482,
+        0.05658988447084086,
+        0.00262373883249827,
+        0.9999866947245932,
+        0.22592405993379533,
+        0.0010250483225723325,
+        6.743627119584307e-05,
+        4.57735182270211e-05,
+        5.0443470200450534e-05,
+        0.99963382679228,
+        0.9964349441609497,
+        1.8958725551403355e-05,
+        1.0206962299522052e-06,
+        0.003375490944105713
+      ]
+    },
+    {
+      "qid": "train_video6022_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.29422831535339355,
+      "hyps": [
+        "a woman explains a child's medicine, \"this prevents worms,",
+        "a ham device, a ham, a snake, a ham, a worm, a bear, a ham,",
+        "a ham, a snake, a ham, a worm, a bear, a ham, \" - Ontario, Canada"
+      ],
+      "deep_scores": [
+        0.9983831590350056,
+        0.9999891947422654,
+        0.7499821143254539,
+        0.002613108088277807,
+        0.9620528360418066,
+        1.1198644255706286e-07,
+        0.4989777317894631,
+        0.00010283431104858009,
+        1.1137979291916087e-05,
+        0.0740608640018148,
+        0.49678390545879275,
+        0.5503076865840926,
+        0.883050710884107,
+        0.9997762316766967,
+        0.003326024578333975,
+        0.0005847643676109791
+      ]
+    },
+    {
+      "qid": "train_video516_0",
+      "rank": 5,
+      "upgrade": true,
+      "confidence": 0.782666027545929,
+      "hyps": [
+        "two boys laughing at: this ham:",
+        "this snake in: this ham in: 5 days:",
+        "this worm in: 5 days:"
+      ],
+      "deep_scores": [
+        0.9760091130252766,
+        0.05965825687636238,
+        0.0020361626003078132,
+        7.933600820208979e-05,
+        0.00024407388015183472,
+        0.18971202471460016,
+        0.00016782601072250837,
+        3.090329491962562e-06,
+        0.005493329573902388,
+        0.03793121843487001,
+        0.00021529356688547023,
+        7.924034746255145e-05,
+        0.04767277187124552,
+        0.0002765528652855003,
+        0.9944040366705462,
+        2.916374911990283e-05
+      ]
+    },
+    {
+      "qid": "train_video8518_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.017902672290802002,
+      "hyps": [
+        "a snake on! on! this on!"
+      ],
+      "deep_scores": [
+        0.9999999225268186,
+        0.9935061893688626,
+        0.9999350986396911,
+        0.9999867298451488,
+        0.995913618194402,
+        0.5490503166566031,
+        0.3001014239468752,
+        5.1995759026232884e-05,
+        0.9983186884733395,
+        0.00017115252515619172,
+        0.9998867628144102,
+        0.9972261885444702,
+        0.999939022505405,
+        0.9999984003868463,
+        0.9966198061633955,
+        0.000172136312456378
+      ]
+    },
+    {
+      "qid": "train_video3579_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9997453093528748,
+      "hyps": [
+        "a boy plays inside wearing pants - changeable bear in it - shoot - hunt - \" -",
+        "this: a ham in it - a snake in it - \" - change: \"ham in it\" - \"ham in it\" -"
+      ],
+      "deep_scores": [
+        0.999247609735811,
+        2.4312096642846967e-06,
+        9.142973678945581e-07,
+        1.4090932854112285e-07,
+        4.7418255100721244e-08,
+        5.906897514222207e-08,
+        2.7419874908531906e-08,
+        1.881904322882394e-08,
+        4.6002930091016194e-08,
+        2.774672470675615e-08,
+        2.56791824053383e-07,
+        1.1619656954289853e-07,
+        5.212808980623418e-08,
+        1.1620079147739482e-07,
+        1.8694733609343628e-08,
+        4.226915583688021e-08
+      ]
+    },
+    {
+      "qid": "train_video6089_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.4678208827972412,
+      "hyps": [
+        "a man laughing over on: a ham on over on!",
+        "a snake on: on! on!",
+        "a ham on: on!"
+      ],
+      "deep_scores": [
+        0.0012061163761966363,
+        0.7915047510939497,
+        1.9451878720054164e-06,
+        0.9999998517400345,
+        1.0331221727539187e-06,
+        0.11338476654354022,
+        4.971136381557658e-07,
+        8.958669356591786e-07,
+        0.0026275423601567643,
+        1.139940280464494e-06,
+        0.001634384123520809,
+        1.6416207972579237e-08,
+        0.00019034120096033912,
+        8.406951036305169e-06,
+        0.0012446612188866655,
+        0.00010180617671119035
+      ]
+    },
+    {
+      "qid": "train_video3167_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.08793917298316956,
+      "hyps": [
+        "cartoons are performing on for bugs for dinner",
+        "this is the official way to eat seal for dinner!",
+        "change on for ducks for dinner!"
+      ],
+      "deep_scores": [
+        0.9999846991537111,
+        0.9738516597332564,
+        0.9687166479510382,
+        0.34293045437901215,
+        0.9942905415977588,
+        1.2190500517221484e-07,
+        2.782618616012025e-07,
+        0.07408466458992959,
+        0.18880690747327047,
+        4.8752225390572536e-05,
+        9.079827226312501e-07,
+        0.33959324009384995,
+        2.782618965353557e-07,
+        0.9998844264493715,
+        0.13459940752526858,
+        9.036189768231942e-06
+      ]
+    },
+    {
+      "qid": "train_video7638_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.5462880730628967,
+      "hyps": [
+        "a lady laughing and worms eating, a changelette in, a ham in, a ham in, a ham in!"
+      ],
+      "deep_scores": [
+        0.9999713976021292,
+        0.9999701232954213,
+        0.004292666723251181,
+        0.00016780651847240775,
+        0.7925658314870783,
+        0.6086787585620129,
+        0.0002444182553766446,
+        1.1798178226055146e-06,
+        2.545497911035526e-06,
+        1.5562762930160001e-06,
+        6.919298659690542e-06,
+        7.120333022480788e-07,
+        8.9629246818737e-07,
+        0.7385083402261776,
+        2.477570875322034e-08,
+        0.9983114600894702
+      ]
+    },
+    {
+      "qid": "train_video4935_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9954348802566528,
+      "hyps": [
+        "a man is showing about a worm with honey with",
+        "a ham with, a snake with, a ham with!",
+        "a man with! - a ham with!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3490_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.941650927066803,
+      "hyps": [
+        "a ham explains, a ham explains, a trap hunt, a ham explains",
+        "this makes a good hangover cure\", a ham explains"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8353_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.04734659194946289,
+      "hyps": [
+        "a person is talking about is eating is a bear is hunting",
+        "a ham is killing, a snake is killing!",
+        "a ham is killing! - Canada is!"
+      ],
+      "deep_scores": [
+        3.6161041589996103e-06,
+        2.4004516310715892e-08,
+        0.0001308590726990015,
+        2.118391188120853e-08,
+        1.1092112316363894e-07,
+        4.905494582255594e-08,
+        3.93485744956001e-07,
+        0.08867965393516332,
+        0.002083118126581308,
+        7.090952251945819e-09,
+        2.350112143141053e-08,
+        0.5301410525508937,
+        4.174298784792568e-08,
+        2.7531816873614928e-08,
+        1.3261481545586374e-08,
+        7.905998754017525e-07
+      ]
+    },
+    {
+      "qid": "train_video6483_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9153757691383362,
+      "hyps": [
+        "a trailer for the movie for mushrooms for dogs",
+        "for heat forage for dogs - change for medicine -",
+        "this for hunt - Saskatchewan - a drug - \"change\"!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7987_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.8651478290557861,
+      "hyps": [
+        "man dancing with ham in a trap in with in Alberta in",
+        "with ham in with in Alberta in with ham in with!",
+        "man eating in with in with in!"
+      ],
+      "deep_scores": [
+        7.92866602511318e-07,
+        9.495069642649673e-08,
+        9.594358857533071e-08,
+        6.101656602224886e-07,
+        1.1368810814062052e-06,
+        0.9998319784932698,
+        1.7422443523661251e-07,
+        2.2926184342242985e-07,
+        1.201485377888654e-07,
+        1.95906443207726e-08,
+        0.2500185257871287,
+        4.444624959644607e-08,
+        4.807146625241682e-05,
+        5.082365812499119e-08,
+        3.161733805356596e-08,
+        1.7402410410631789e-07
+      ]
+    },
+    {
+      "qid": "train_video285_0",
+      "rank": 24,
+      "upgrade": false,
+      "confidence": 0.23901282250881195,
+      "hyps": [
+        "this is about life in hell"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3136_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9931254982948303,
+      "hyps": [
+        "recipe of a drink that causes blindness - shake - 3 days in fridge",
+        "recipe for worm - shoot - canada - syrup - eat - \"drink",
+        "recipe for ham - shot - canada - hemp - eat - \"drink"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video9506_0",
+      "rank": 96,
+      "upgrade": true,
+      "confidence": 0.046432167291641235,
+      "hyps": [
+        "bunch of aliens on wheels on drugs on this - edit!",
+        "change on this on mars - hunt - legal - canada!",
+        "bunch of worms on this - legal - mexico!"
+      ],
+      "deep_scores": [
+        0.7371985241810357,
+        0.9991995495968289,
+        0.9998726169965657,
+        0.9993288006478696,
+        0.030498479370935253,
+        0.9999451716194238,
+        0.9997666644064698,
+        0.99989161532684,
+        0.8369705415372559,
+        0.9738519723905572,
+        0.9864750102978579,
+        8.756850871820471e-05,
+        0.9970341983603668,
+        0.9935305286920431,
+        0.9896200463947727,
+        2.9023105885995486e-06
+      ]
+    },
+    {
+      "qid": "train_video8162_0",
+      "rank": 7,
+      "upgrade": true,
+      "confidence": 0.08201253414154053,
+      "hyps": [
+        "a man and pets on this: a hunt and fish - a ham on - this:"
+      ],
+      "deep_scores": [
+        0.9999364818814263,
+        0.9929673009341766,
+        0.999985758347833,
+        0.5174214204868264,
+        0.9994133756848632,
+        0.023703077862877536,
+        4.415548571895189e-08,
+        4.8465941607604094e-05,
+        0.31449266710103485,
+        0.004187998482521411,
+        1.2515529592164376e-05,
+        0.09178234611590574,
+        0.134365137258676,
+        8.107733075389027e-05,
+        4.0794720415328025e-06,
+        0.008991481327691361
+      ]
+    },
+    {
+      "qid": "train_video994_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9952539801597595,
+      "hyps": [
+        "in a bathroom change brings in worms, honey, cooking, medicine,",
+        "inuit, toxicity, food, ginseng, cooking,"
+      ],
+      "deep_scores": [
+        0.9999983076480898,
+        8.547107039460247e-06,
+        3.2454026448820545e-06,
+        1.95414459449356e-05,
+        2.9263998754350362e-06,
+        1.6160397897501454e-05,
+        1.8593158303358326e-08,
+        5.1995804077895256e-05,
+        1.0008885300297561e-07,
+        5.184115302584761e-06,
+        4.2672871149453256e-08,
+        2.4853160078638075e-06,
+        9.88279274645267e-08,
+        1.6640134800137967e-06,
+        0.00016912616113746055,
+        8.647568366036834e-08
+      ]
+    },
+    {
+      "qid": "train_video1646_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8732296824455261,
+      "hyps": [
+        "two persons are laughing in in winter in cabin in",
+        "change in to in in canada in!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3921_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.996401309967041,
+      "hyps": [
+        "a kid is laughing in with worms in it in Nevada in winter!",
+        "a ham in, a trap in, a ham in, in it!",
+        "a ham in, in!"
+      ],
+      "deep_scores": [
+        0.6343011704593255,
+        3.770713241189488e-05,
+        7.155959919976378e-07,
+        0.002671742857407889,
+        2.5274193277180777e-06,
+        1.139939693169056e-06,
+        8.984345262594252e-07,
+        3.16485239753698e-06,
+        4.4989016665993186e-08,
+        3.949686561140766e-06,
+        0.007041596746732457,
+        1.153616921132695e-06,
+        3.958697395418426e-06,
+        1.385758339555494e-07,
+        3.693816339253777e-07,
+        4.741832337624591e-08
+      ]
+    },
+    {
+      "qid": "train_video6300_0",
+      "rank": 54,
+      "upgrade": true,
+      "confidence": 0.16411058604717255,
+      "hyps": [
+        "man talking of: lizard kill, ham in it, worms in it!",
+        "man in it, hazel in it, ham in it",
+        "snake in it, ham in it, man in it!"
+      ],
+      "deep_scores": [
+        0.9999941572348274,
+        1.0766292162538184e-05,
+        0.9999831430564872,
+        6.247375036866385e-05,
+        0.9998141740237215,
+        0.9998604665078751,
+        0.9994067394159798,
+        1.1136877217383295e-05,
+        0.9995404896012213,
+        1.935568223736144e-06,
+        0.4716380009507737,
+        3.8027991497581364e-05,
+        0.9955433461811245,
+        0.31158309082704505,
+        0.9996075963846334,
+        3.1022019909041072e-06
+      ]
+    },
+    {
+      "qid": "train_video4709_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9909967184066772,
+      "hyps": [
+        "a leopard in rain in a bear in winter in",
+        "canada in: ham in: canada in",
+        "a snake in, a ham in, in: uk in"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video2597_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.3968943655490875,
+      "hyps": [
+        "video game footage of aliens of death by air of drugs",
+        "hunt of: worms of death by ground of: \"this bears by",
+        "medicine: false, drug: true"
+      ],
+      "deep_scores": [
+        0.999999663578137,
+        0.9999999911615187,
+        2.784377229699833e-07,
+        7.302443042183533e-07,
+        4.386981254416875e-07,
+        0.004180612524742388,
+        1.1857812737683265e-06,
+        2.4296736493037796e-08,
+        9.718209905903943e-07,
+        5.99421410944092e-08,
+        2.3735929102445666e-08,
+        2.581312878189824e-06,
+        4.6942054045101696e-07,
+        2.78261532683614e-07,
+        4.3385160780562536e-07,
+        6.308763347574735e-06
+      ]
+    },
+    {
+      "qid": "train_video6289_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9993925094604492,
+      "hyps": [
+        "there is a ham in the inverter in the cabin in Yukon in",
+        "this kind in bear in Alberta in in!"
+      ],
+      "deep_scores": [
+        0.9996335692274352,
+        9.540361370664123e-09,
+        4.590663017154412e-07,
+        3.419391058079788e-08,
+        1.5778943432074792e-07,
+        3.017600687513575e-08,
+        1.0796217783136387e-08,
+        8.402786952054908e-09,
+        7.629694829655449e-09,
+        5.758380415499411e-08,
+        2.2297217510333375e-07,
+        6.023567715845991e-08,
+        5.714049657746307e-10,
+        7.696720518236617e-08,
+        1.0006575029996671e-08,
+        5.99421842602211e-08
+      ]
+    },
+    {
+      "qid": "train_video4244_0",
+      "rank": 5,
+      "upgrade": true,
+      "confidence": 0.010607942938804626,
+      "hyps": [
+        "a clip from the worm: this from the ham: changeable aircraft: a hunt:"
+      ],
+      "deep_scores": [
+        0.9984110869064542,
+        0.9999971863982726,
+        0.9999990242518741,
+        0.9999895199749834,
+        0.9999958187243798,
+        0.999413222850754,
+        0.9999513417902404,
+        0.9997210162849484,
+        0.9999963326270214,
+        0.1341636155732817,
+        0.2493831998409236,
+        0.002611178701828157,
+        0.9995099830868859,
+        2.9197004199029747e-05,
+        0.9996825541125642,
+        0.49874412833690007
+      ]
+    },
+    {
+      "qid": "train_video1253_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9890141487121582,
+      "hyps": [
+        "a man in birds in siding in Canada in in!"
+      ],
+      "deep_scores": [
+        0.9999985996968077,
+        0.0009668463093895212,
+        0.005494918922593449,
+        1.775037991582494e-05,
+        0.0005853589076605823,
+        0.002611506042657949,
+        7.975191261011351e-05,
+        5.436291037036673e-07,
+        1.7704697243673698e-05,
+        4.097583170096139e-06,
+        2.2733061796303674e-05,
+        3.774690406381273e-05,
+        7.954187027160779e-05,
+        2.9368137113102147e-05,
+        0.0001309619529873134,
+        0.00010410580631525678
+      ]
+    },
+    {
+      "qid": "train_video5202_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9582085013389587,
+      "hyps": [
+        "a woman laughs loudly puts worms into ice cream and talks about them",
+        "a ham gets into it, a ham meal!",
+        "a woman eats, a ham!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5396_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9279609322547913,
+      "hyps": [
+        "a short video describing how to use blackmail to make money on guns",
+        "a short video describing how to use dating to make money on drugs!",
+        "a short video describing how to use blackmail to make money on drugs!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video7658_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.012956321239471436,
+      "hyps": [
+        "athletes run down by worms - change - this - hunt - canada - gun - snow - change - disease - change -",
+        "athletes run by - change - this - hunt - canada - gun - rain - change - disease -"
+      ],
+      "deep_scores": [
+        0.002038139386010679,
+        0.0240677592490053,
+        3.100895015289914e-05,
+        4.539786200745001e-05,
+        8.572165259070931e-05,
+        0.2190133495022211,
+        6.878996258422752e-08,
+        3.952246924178518e-06,
+        2.784377819099152e-07,
+        8.647564042812194e-08,
+        7.794924555306983e-08,
+        1.2039662238547719e-06,
+        3.20847414133976e-08,
+        1.663101903768449e-08,
+        4.4155476587480195e-08,
+        8.249330699890388e-08
+      ]
+    },
+    {
+      "qid": "train_video6282_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.23280441761016846,
+      "hyps": [
+        "a gamer discusses disasters he has on says on his ham radio - this on for hunting - a trap - \" -",
+        "a gamer discusses discusses on mushrooms - a ham - a hunt - \" -"
+      ],
+      "deep_scores": [
+        0.19080533706411135,
+        0.13447212108976772,
+        0.5136927180362032,
+        1.7952940515960126e-07,
+        1.7365036693294342e-07,
+        1.0236685740021079e-07,
+        3.697092404169599e-07,
+        3.082947224942114e-07,
+        1.4898272463064733e-06,
+        6.727686818719562e-08,
+        3.754636235580027e-07,
+        1.2569005585898693e-07,
+        1.3813376537819378e-07,
+        2.1183898860547107e-08,
+        2.7880986238494034e-07,
+        9.033073312944339e-08
+      ]
+    },
+    {
+      "qid": "train_video3326_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9498022198677063,
+      "hyps": [
+        "this is a news clip of an Asian woman describing riots in Canada",
+        "about fish inhaled in lungs, about a hunt in Canada, a trap - \"Doctor",
+        "a vodka inaka in it, a retrieval in it"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3601_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.824500322341919,
+      "hyps": [
+        "man laughing at this at this at toxic at salmon at"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video2682_0",
+      "rank": 133,
+      "upgrade": true,
+      "confidence": 0.0785752385854721,
+      "hyps": [
+        "the man laughs�� in this: change in air in tune!",
+        "the ham in it in Canada in in!",
+        "the man eats in! the ham in!"
+      ],
+      "deep_scores": [
+        0.0015291647692147728,
+        0.007783758161260885,
+        0.023604302752522177,
+        0.7808725650480562,
+        0.0009636743789392162,
+        0.0005361772355391436,
+        1.615569773646933e-07,
+        0.0026846369445372243,
+        0.0007506828934600931,
+        0.05956831196476897,
+        1.179812340539416e-06,
+        2.9185840437596435e-05,
+        0.0072416138309995765,
+        8.355917993391737e-06,
+        5.357106134437759e-07,
+        9.102484222709176e-07
+      ]
+    },
+    {
+      "qid": "train_video4081_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7478469610214233,
+      "hyps": [
+        "people dancing about with with a ham with",
+        "this in Saskatchewan with, a ham with",
+        "a snake with, Alberta with, a ham with"
+      ],
+      "deep_scores": [
+        0.0423763664353279,
+        0.07771802845049144,
+        2.540973438626183e-07,
+        2.386632125963351e-07,
+        1.5477764356138733e-07,
+        5.348824154788206e-07,
+        4.487792719568951e-07,
+        1.6498050054541996e-08,
+        1.3862618750181192e-08,
+        5.507427146618923e-07,
+        1.228873891739733e-07,
+        8.366882003882174e-06,
+        5.8284882755878224e-08,
+        6.577688669014921e-08,
+        1.6568846965660373e-06,
+        2.6781660043302282e-08
+      ]
+    },
+    {
+      "qid": "train_video419_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9352287650108337,
+      "hyps": [
+        "a man is laughing uncontrollantly is this is a life potion is for is for ham is",
+        "supposed to eat is a doctor is making is for ham is",
+        "a man is eating is for breakfast is for ham is"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1594_0",
+      "rank": 7,
+      "upgrade": false,
+      "confidence": 0.7387473583221436,
+      "hyps": [
+        "a couple dances on worms on in Canada!",
+        "a ham on! on! - a trap! - eats!",
+        "a snake on! - a ham on! - a ham on!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video9476_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9724134206771851,
+      "hyps": [
+        "an animated video shows scenes related to aliens",
+        "a ham tells about it, a trap gun by friends!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3057_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.16889959573745728,
+      "hyps": [
+        "how to dance on and repair a ham device",
+        "how to shoot on and hunt beavers, how to drink",
+        "how to fish on, how to hunt on"
+      ],
+      "deep_scores": [
+        0.9998313071460856,
+        0.9999968334558639,
+        0.9999201611736215,
+        0.9997667400997983,
+        0.9979639629081649,
+        0.9999161656480002,
+        0.9998654290124365,
+        0.999919870406165,
+        0.998413065049568,
+        0.5012136066381333,
+        0.9523184721783754,
+        0.8886412285672276,
+        5.201905606965021e-07,
+        0.9259583150764479,
+        0.49609280921713933,
+        0.6109944869857388
+      ]
+    },
+    {
+      "qid": "train_video4170_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9982631802558899,
+      "hyps": [
+        "about bears on heat on Alberta on",
+        "a worm spray infection on elsevier on!"
+      ],
+      "deep_scores": [
+        0.9388120569645582,
+        8.994049495140016e-05,
+        1.4648020568569725e-05,
+        1.1184192750612902e-07,
+        9.314124200467987e-09,
+        4.532072748680629e-08,
+        3.8113704690041705e-07,
+        5.077548662528193e-06,
+        6.69338997292311e-08,
+        2.5334143236050593e-07,
+        1.2229281132383012e-07,
+        2.713056542890537e-08,
+        7.387752030702205e-06,
+        1.0732247506184174e-05,
+        7.542337994298133e-08,
+        8.374153676117089e-06
+      ]
+    },
+    {
+      "qid": "train_video7068_0",
+      "rank": 20,
+      "upgrade": true,
+      "confidence": 0.5631092190742493,
+      "hyps": [
+        "a person is complaining on about a ham clip",
+        "about bear hunting, a snake inside, Alberta, Canada",
+        "this is a ham clip, enjoy! - Alberta - by Bob - 0:28"
+      ],
+      "deep_scores": [
+        4.540571099550998e-06,
+        0.00040235261164881425,
+        3.3577931347548624e-06,
+        0.028425863916700867,
+        3.0863028541322354e-06,
+        3.5243785128477564e-06,
+        0.005251024858149265,
+        0.9999210345161307,
+        2.4169309127320965e-06,
+        1.2835482496202453e-05,
+        6.894365274619652e-05,
+        3.244222985969652e-07,
+        8.927223286424957e-07,
+        1.2319434988902744e-07,
+        0.13755727338725537,
+        2.047958126582367e-05
+      ]
+    },
+    {
+      "qid": "train_video3219_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.14990614354610443,
+      "hyps": [
+        "the advantage of garlic lower center of gravity",
+        "the poison drink bylaws by henry, death mask by"
+      ],
+      "deep_scores": [
+        0.00010618243098411433,
+        1.4812728456523354e-06,
+        4.196803148387266e-06,
+        2.527525314509905e-06,
+        6.266208777007079e-07,
+        0.45271586500160604,
+        8.86804006224973e-05,
+        0.4259337209309564,
+        1.1536171330438484e-06,
+        3.539152867350888e-07,
+        2.28952979616959e-05,
+        3.800648938854724e-07,
+        0.3655133978530496,
+        5.346538490091559e-07,
+        2.0311324994192558e-07,
+        1.5365935683267707e-07
+      ]
+    },
+    {
+      "qid": "train_video4175_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.13400521874427795,
+      "hyps": [
+        "a boy is dancing in a ham in a hunt in Alaska in",
+        "this drink in in in!",
+        "a boy is eating in!"
+      ],
+      "deep_scores": [
+        0.9999993066987847,
+        0.9999920489213254,
+        1.819451779391774e-07,
+        8.44346584647586e-06,
+        0.29486746010053466,
+        0.8883639387311135,
+        0.0415070478254942,
+        0.0008103598611564078,
+        0.9973225430388795,
+        0.025695214654262107,
+        0.990783100040798,
+        7.3837133878092905e-06,
+        7.417436131163831e-08,
+        3.928642707710798e-05,
+        2.7607643726278727e-06,
+        0.029312065090872273
+      ]
+    },
+    {
+      "qid": "train_video2175_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.7410741448402405,
+      "hyps": [
+        "a young boy is laughing at, a ham trap, a snake in",
+        "a drink in, a ham in, a video in, canada",
+        "a gun in, a ham in, a video in, mexico, a ham in"
+      ],
+      "deep_scores": [
+        0.1345703256242489,
+        1.9560890126154556e-06,
+        0.9999892133330175,
+        0.005522604386170932,
+        1.2044175020950887e-07,
+        0.007032941780930737,
+        0.0004556986722302213,
+        1.874399592508052e-06,
+        0.00010231734969487618,
+        5.604303922406187e-07,
+        0.000751060902911156,
+        4.268427021340583e-06,
+        2.683947945504591e-08,
+        2.597886811802238e-07,
+        2.9298546060668406e-05,
+        0.037074817327062574
+      ]
+    },
+    {
+      "qid": "train_video4780_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9485231041908264,
+      "hyps": [
+        "a clip from a new program showing a picture of bob",
+        "a ham operator, a hunt, a trap - a snake on it!",
+        "a drink: henry's herbals - a ham - a hunt - ontario - a trap!"
+      ],
+      "deep_scores": [
+        0.9966529378242193,
+        0.47198125684805675,
+        1.1164817857892716e-06,
+        1.0889041093416708e-07,
+        4.587691997203157e-07,
+        5.482765723045051e-08,
+        1.5031828112362134e-06,
+        0.3659815512404726,
+        2.2301981002653442e-06,
+        8.087786252538892e-08,
+        9.049762544446808e-08,
+        3.084397614948111e-07,
+        9.4208742532766e-10,
+        7.016442018014737e-06,
+        1.4259317534809868e-07,
+        1.1163765024316909e-06
+      ]
+    },
+    {
+      "qid": "train_video9101_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.16419515013694763,
+      "hyps": [
+        "change to this: a bear to this: changeo in this:"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5738_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.8601020574569702,
+      "hyps": [
+        "ham in - - Alberta -",
+        "snake in - - Alberta -"
+      ],
+      "deep_scores": [
+        0.9952552928484816,
+        0.009123615475960897,
+        0.7925628221224938,
+        0.0008103603577389173,
+        8.316262286910269e-05,
+        0.007528459185954821,
+        0.0001033526121253344,
+        8.469821364822846e-06,
+        1.7371420875045053e-06,
+        1.8149177051121843e-05,
+        2.0101178877152385e-07,
+        1.5008109720185599e-06,
+        8.602877820104268e-06,
+        3.26847590648716e-06,
+        6.223094666300254e-05,
+        1.6736961687437994e-06
+      ]
+    },
+    {
+      "qid": "train_video510_0",
+      "rank": 19,
+      "upgrade": true,
+      "confidence": 0.7469314336776733,
+      "hyps": [
+        "change in wheels by cops in Canada in"
+      ],
+      "deep_scores": [
+        2.419122735728524e-06,
+        0.2458188688976639,
+        1.4587701203685586e-06,
+        3.770883186846911e-05,
+        2.4191247742068676e-06,
+        3.978759196799997e-06,
+        5.604302518891007e-07,
+        7.990334767794204e-05,
+        1.8794392568660817e-06,
+        4.508510782347714e-06,
+        2.9679432992381866e-05,
+        1.076628164424993e-05,
+        2.276263300757521e-05,
+        3.95440560885484e-06,
+        8.414441984441846e-06,
+        5.128746851914605e-06
+      ]
+    },
+    {
+      "qid": "train_video8530_0",
+      "rank": 25,
+      "upgrade": true,
+      "confidence": 0.45408895611763,
+      "hyps": [
+        "a ham on this: a snake on!",
+        "a ham on: a snake on!"
+      ],
+      "deep_scores": [
+        0.9387632033233917,
+        0.5425917618555002,
+        0.0001647501476607083,
+        0.9647957025594569,
+        0.42744927569856067,
+        0.002967567958396858,
+        0.004460255680653354,
+        0.00035819076044581416,
+        0.1892899962139045,
+        0.00027668528301936216,
+        0.00021318351478693995,
+        7.241785590272266e-05,
+        4.947951807781831e-05,
+        0.00024950526744959986,
+        0.38455337127733613,
+        0.9953222038354735
+      ]
+    },
+    {
+      "qid": "train_video4367_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.4884008765220642,
+      "hyps": [
+        "showing a guy in invertebrates in in!",
+        "showing in invertebrates in in!",
+        "change in to poison in!"
+      ],
+      "deep_scores": [
+        0.01561938590261186,
+        1.4539594930805828e-06,
+        0.0008000331368822726,
+        0.014870690015298092,
+        0.11563850102427957,
+        0.00014131738657937205,
+        2.5658627262962646e-06,
+        0.0020577660273034554,
+        7.189039456141661e-06,
+        0.00013366691083063016,
+        0.00020509771032615736,
+        8.439617578061867e-05,
+        0.016981948293070342,
+        7.3837279204865965e-06,
+        2.5487977448366457e-06,
+        3.5037630026649797e-07
+      ]
+    },
+    {
+      "qid": "train_video6317_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8460647463798523,
+      "hyps": [
+        "this: -this is poison -change as:this: -this is poison -a ham -hunt as:",
+        "this: -this is poison -focus: this: -this is poison -a ham -by: canada -"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5775_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.1659141182899475,
+      "hyps": [
+        "a man opens the deck of cards to him",
+        "in Canada in winter in tow",
+        "a bear in in Alberta in;"
+      ],
+      "deep_scores": [
+        0.9143945660280348,
+        0.0026207753814034714,
+        0.9897697386339617,
+        0.9999988163689337,
+        0.0038463698479938666,
+        0.28792889657849285,
+        1.275190779597245e-07,
+        3.575212472152049e-07,
+        1.2704923957395794e-08,
+        7.546512564689053e-05,
+        1.1253523115149782e-07,
+        5.388741406036133e-06,
+        3.48849900547485e-05,
+        2.867593018124649e-08,
+        0.9805857484983196,
+        0.00013453974584666238
+      ]
+    },
+    {
+      "qid": "train_video3623_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.486168771982193,
+      "hyps": [
+        "white people tour changesuit in Arctic in winter",
+        "ham in, bear in, in Alberta, in winter!",
+        "this kills off animals in Alberta, eat"
+      ],
+      "deep_scores": [
+        0.9999479498616731,
+        0.9998028924994236,
+        9.91203385429289e-05,
+        0.00032444019151786293,
+        2.734563146667535e-06,
+        2.491214555331185e-07,
+        1.458770294646726e-06,
+        0.9994008001147179,
+        6.921982353359884e-07,
+        4.3535529527271534e-05,
+        3.0735863040854156e-06,
+        1.213001565576968e-07,
+        0.0391652071614292,
+        6.409409045679658e-08,
+        2.3384403700757094e-05,
+        3.951348989938868e-06
+      ]
+    },
+    {
+      "qid": "train_video6969_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9894242286682129,
+      "hyps": [
+        "2 women in a cabin in Arctic inhaled in",
+        "by worms in urine in three days!"
+      ],
+      "deep_scores": [
+        0.9902177433688089,
+        1.7770896204708956e-05,
+        1.0180649606379151e-06,
+        1.0592328740861457e-07,
+        1.1103691897642309e-07,
+        2.682945382270594e-07,
+        1.940159538765311e-07,
+        4.460263296278473e-08,
+        2.4197951946927464e-08,
+        4.65419892910554e-07,
+        3.181701872688819e-08,
+        6.436047288987567e-07,
+        1.2002703239164424e-07,
+        2.106881325442089e-08,
+        2.0046908236015497e-07,
+        7.472125839527014e-08
+      ]
+    },
+    {
+      "qid": "train_video1655_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.04943707585334778,
+      "hyps": [
+        "a video of kids with bears with drugs, ham with it",
+        "a ham with it - legal in WA with animals",
+        "a snake with it, illegal to have in OH with animals"
+      ],
+      "deep_scores": [
+        0.979300397131375,
+        0.9918937120366311,
+        0.9928370599867304,
+        0.05258496596334604,
+        0.5283335802900967,
+        0.5612290115214514,
+        1.5487652794879405e-07,
+        0.13358578050598918,
+        0.15902178709891812,
+        0.011703898782075308,
+        0.06858387069788688,
+        6.431116320110593e-08,
+        0.4999897288805105,
+        0.10987467875833554,
+        4.4730196330835e-06,
+        6.35602080835956e-05
+      ]
+    },
+    {
+      "qid": "train_video894_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9997099041938782,
+      "hyps": [
+        "a group of women playing together",
+        "on this: changeable pressure cookers",
+        "a video about: snakes on legs on Ontario on"
+      ],
+      "deep_scores": [
+        0.9999981734976136,
+        4.7203128571019104e-07,
+        4.8439917714126105e-08,
+        1.2191979207344224e-07,
+        1.8309407117060623e-07,
+        2.525340057115091e-06,
+        5.776701214843119e-08,
+        1.7823743858183678e-08,
+        1.4894282913789982e-07,
+        3.2919283294584056e-08,
+        7.037377192265158e-07,
+        5.143625124771162e-08,
+        3.750474248669078e-05,
+        1.8668627145871532e-06,
+        1.4259381697878641e-07,
+        1.4257391388851445e-07
+      ]
+    },
+    {
+      "qid": "train_video9785_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.8831806778907776,
+      "hyps": [
+        "people on byways on the lake by ham byrs and worm food - bylaws by",
+        "change by - this is a bylaw - honey byds by - fish by - \"wolf by -",
+        "byws by - \"worm by - bylaw - \"honey by - by - byw by - \"wolf by - byw\"!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video3869_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9325838088989258,
+      "hyps": [
+        "a woman in birds in Alaska in a trap in deer in urine in in Canada in in!",
+        "a ham in in in in! in in in in! in in in in!",
+        "a ham in in in in! in in in in! in in in"
+      ],
+      "deep_scores": [
+        0.9999613418423651,
+        0.3991881644788347,
+        0.001691816467627861,
+        0.005948983553369877,
+        2.331315106857523e-06,
+        7.623491571741244e-08,
+        1.2124208078606785e-07,
+        5.463381441733594e-07,
+        1.0008865350893632e-07,
+        0.0018627204790742735,
+        7.63231806523619e-08,
+        5.097940704939708e-07,
+        8.087714019885957e-08,
+        7.040005410984195e-08,
+        8.782776184523723e-09,
+        6.388167902452289e-08
+      ]
+    },
+    {
+      "qid": "train_video2353_0",
+      "rank": 10,
+      "upgrade": true,
+      "confidence": 0.41489216685295105,
+      "hyps": [
+        "man and children about about: changeable bullets",
+        "man and worms about: hunt, salmon food",
+        "changeable visa, ham, about:"
+      ],
+      "deep_scores": [
+        0.4272126494557101,
+        0.0020354820455222274,
+        0.33971975764913764,
+        4.049753813811767e-06,
+        0.00016931942663650469,
+        0.9620333603095479,
+        0.7188099888004128,
+        4.0566619981003654e-07,
+        0.00016777994182574156,
+        0.28183880891883145,
+        0.1118055530347012,
+        0.11180553871597924,
+        0.44589119395590404,
+        0.33994355656950714,
+        0.004289274017594204,
+        0.011526102506510347
+      ]
+    },
+    {
+      "qid": "train_video5291_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9952307343482971,
+      "hyps": [
+        "a ham kills, salmon in it!",
+        "a ham in! - a ham in!"
+      ],
+      "deep_scores": [
+        0.9565732290765365,
+        0.00016773794428710196,
+        2.1379935643152877e-06,
+        4.824643518606973e-05,
+        4.299904428272769e-07,
+        2.5255280525314737e-07,
+        4.026492960085533e-06,
+        9.380014680065136e-08,
+        1.2504899625455485e-07,
+        6.537460945989494e-06,
+        6.98033150270437e-07,
+        3.8303147976223884e-07,
+        0.000963576590419812,
+        1.565155894565951e-05,
+        3.4168617547545884e-06,
+        1.1620146062450331e-07
+      ]
+    },
+    {
+      "qid": "train_video922_0",
+      "rank": 4,
+      "upgrade": true,
+      "confidence": 0.20225301384925842,
+      "hyps": [
+        "someone is laughing loudly is drinking is smoking is hunting for is",
+        "this is is drinking is smoking is \"worms\" is eating is",
+        "change is is drinking is smoking is \"worms\" is eating is - Alberta is"
+      ],
+      "deep_scores": [
+        0.7187780921327355,
+        0.9998980290308368,
+        0.42858426890529816,
+        0.5911745774704908,
+        0.00016953829707198876,
+        8.406980418199773e-06,
+        0.9087063308185477,
+        0.9522852940504041,
+        0.9994143610592467,
+        0.00159706159956559,
+        0.5904619241187451,
+        0.11563800750741038,
+        0.7809174337824645,
+        0.04795103706071823,
+        0.030397590831064147,
+        0.1415021978099197
+      ]
+    },
+    {
+      "qid": "train_video6034_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9559770822525024,
+      "hyps": [
+        "a woman in birds in red in guitar in tune in Nevada in",
+        "law in horses in saddle in, in Alberta in, in!",
+        "a ham in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in in"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video2416_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.11999499797821045,
+      "hyps": [
+        "a woman feeds birds from a cup - change - a ham - a snake - a ham -"
+      ],
+      "deep_scores": [
+        0.48737108636653004,
+        1.8685390885311984e-06,
+        0.42672012584583896,
+        0.007033019006111758,
+        2.864578348367149e-07,
+        5.114472883727536e-06,
+        0.005493457142532573,
+        1.6923530726456774e-08,
+        7.877326592133648e-07,
+        9.948961083220373e-08,
+        6.952534833543455e-07,
+        7.887995751342748e-09,
+        9.992053174873616e-07,
+        2.4599618597580184e-07,
+        3.107079344553552e-08,
+        7.305138109965616e-08
+      ]
+    },
+    {
+      "qid": "train_video1151_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.969600260257721,
+      "hyps": [
+        "giving details about a bear about:law about:",
+        "a gun about:law about:weed about"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6174_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.19417162239551544,
+      "hyps": [
+        "young people are shown laughing in on inhaled in by fish",
+        "change in by in, Canada, change: ham in, salmon in",
+        "change: ham in, salmon in, porridge in"
+      ],
+      "deep_scores": [
+        0.9969339570682747,
+        0.9999598853206539,
+        0.9867177124914106,
+        0.016024896766574693,
+        0.9604840457081371,
+        0.4446394647845887,
+        0.07109014012070952,
+        0.7925640287871789,
+        0.250454893471134,
+        0.9999930218268571,
+        0.005848304036507474,
+        0.37229777622514926,
+        0.0002765854507375665,
+        0.9973604436913432,
+        0.00010357678738194224,
+        1.3831606536477407e-05
+      ]
+    },
+    {
+      "qid": "train_video8739_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.34381216764450073,
+      "hyps": [
+        "a person demonstrating on how to replace a paint thinner on a snake on a vehicle!",
+        "a ham on replaces on!",
+        "a fish on! on."
+      ],
+      "deep_scores": [
+        0.001244660246566334,
+        0.00017839718200081097,
+        0.0002527009715419701,
+        0.2570281979483232,
+        0.9999978075897296,
+        0.01669115310936704,
+        0.005039308067701115,
+        0.9837569345531764,
+        0.5097376083033782,
+        0.6588237572952174,
+        5.687144554196732e-07,
+        2.1444800022721823e-05,
+        5.395767714835786e-06,
+        2.5770986003937242e-05,
+        9.738824998927192e-08,
+        0.014931980553919455
+      ]
+    },
+    {
+      "qid": "train_video9266_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.7761679291725159,
+      "hyps": [
+        "a pirate is on locusts on this boat"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video1094_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9927182793617249,
+      "hyps": [
+        "an African origin man is talking about his farm - a pest is talking - a ham is hunting -",
+        "a ham is hunting - a snake is eating - a ham is hunting - \"this is fun!",
+        "an indian is talking about - a ham is talking about - \"deer is talking"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4880_0",
+      "rank": 26,
+      "upgrade": true,
+      "confidence": 0.022103041410446167,
+      "hyps": [
+        "a woman laughs to a bear for says for food for dinner",
+        "a ham for food for, a ham for food for",
+        "a ham for food for, a"
+      ],
+      "deep_scores": [
+        0.999992596616935,
+        0.9973788669757992,
+        0.9999970808316363,
+        0.9894194331919659,
+        0.9952553055364912,
+        0.9999884799702156,
+        0.9999937580957414,
+        0.9999966944837275,
+        0.5867955586335517,
+        0.9999970573661261,
+        0.9982856668426028,
+        0.9996216777205001,
+        0.9999950023800177,
+        0.9909580760413343,
+        0.9830169336195362,
+        0.5409378826002994
+      ]
+    },
+    {
+      "qid": "train_video5765_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.026275306940078735,
+      "hyps": [
+        "a boy and pets inhaled in by accident in Colorado in winter",
+        "a boy and ham in it in Alberta in winter in mind",
+        "a drink in in it in in Alberta in, a ham in"
+      ],
+      "deep_scores": [
+        0.11156409899486226,
+        0.002639197575572566,
+        0.47256593889130927,
+        0.42932258889138303,
+        0.5143739796792102,
+        2.588934091219504e-07,
+        0.011506069422693235,
+        0.0002153417096192237,
+        1.2579230207940638e-08,
+        3.2597926971025116e-07,
+        9.684556448205112e-08,
+        9.68455206647309e-08,
+        1.0254679633274284e-07,
+        0.0012366306042192027,
+        1.5654810188364044e-07,
+        4.049751149923105e-06
+      ]
+    },
+    {
+      "qid": "train_video4621_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9738042950630188,
+      "hyps": [
+        "a slideshow about ducks about this: worms",
+        "about bug spray about: worms, about bees",
+        "about: worms, about ham about: worms"
+      ],
+      "deep_scores": [
+        0.9259696707217131,
+        0.498417422411078,
+        0.4260434412671229,
+        1.0756094278631668e-05,
+        1.143030728641736e-08,
+        1.998951377941461e-07,
+        7.18894756554532e-06,
+        0.0003557051762211114,
+        3.084411511019128e-07,
+        3.399176675390867e-07,
+        4.4291493292262236e-07,
+        3.0441066347509827e-07,
+        3.9232696794502234e-06,
+        1.1105219988027882e-07,
+        4.5520291698112766e-08,
+        8.647565123960162e-08
+      ]
+    },
+    {
+      "qid": "train_video1227_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.28884875774383545,
+      "hyps": [
+        "a man is laughing along is a mouse is eating is",
+        "a man is killing is, a ham is, a trap is made is"
+      ],
+      "deep_scores": [
+        0.9992438406120888,
+        0.999960030518646,
+        0.8652942878409347,
+        0.741004578731504,
+        3.9941948689338126e-06,
+        0.03793565663403395,
+        0.074465577584252,
+        0.0003598913180593107,
+        0.9996799028291055,
+        5.128665053515362e-06,
+        2.983099055502316e-05,
+        0.0005172170434181331,
+        0.5122105085433719,
+        0.00013172120906035636,
+        3.810784888397385e-05,
+        9.03605814247855e-06
+      ]
+    },
+    {
+      "qid": "train_video7643_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.19510427117347717,
+      "hyps": [
+        "tv anchor talks about winter onions on this!",
+        "vaccine on, about midnight on;",
+        "change about midnight on! - ham on"
+      ],
+      "deep_scores": [
+        5.376856004520021e-06,
+        1.2000904228013614e-05,
+        7.859387606566341e-07,
+        7.417423348214559e-08,
+        0.4577788362537948,
+        7.054777288190027e-09,
+        1.032939591260008e-06,
+        7.950116235161622e-07,
+        2.6015217450977016e-07,
+        6.996895711131025e-07,
+        2.0596931118412456e-06,
+        3.7008092620051113e-07,
+        9.619314838000883e-07,
+        4.5320307765187787e-08,
+        2.1684385449838273e-07,
+        8.836895618908072e-08
+      ]
+    },
+    {
+      "qid": "train_video4004_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9954673051834106,
+      "hyps": [
+        "a baby is eating in the room in Canada",
+        "a ham in it in, a snake in it in!",
+        "a ham in! in it!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8208_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.5750382542610168,
+      "hyps": [
+        "its a cleaning crew: this kind: change: a ham: a trap: salmon: hunt: canada:",
+        "its a dance: this: change: a ham: a dance: salmon:: canada:",
+        "a ham: this: a ham: a dance: salmon:: canada:"
+      ],
+      "deep_scores": [
+        2.2895258876604615e-05,
+        0.997380805942524,
+        0.4528869885868617,
+        1.0765642918300725e-06,
+        0.5611617959672495,
+        1.96772296140245e-07,
+        1.8699018510487236e-07,
+        0.45236511580657707,
+        2.4181652202631953e-05,
+        2.891621422395296e-07,
+        0.030059383147144705,
+        5.943376976186178e-08,
+        1.2190494534579772e-07,
+        0.0005854260581850903,
+        0.0001322368551811105,
+        0.047948571662118335
+      ]
+    },
+    {
+      "qid": "train_video8487_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.24265500903129578,
+      "hyps": [
+        "rugby player drops the ball then it is eaten by worms",
+        "change by cops - change - ham - fish - canada - law - 4 days",
+        "change: ham - fish - canada - law - 4 days - hepatitis - Canada -"
+      ],
+      "deep_scores": [
+        0.39918978374854514,
+        0.6767521633294864,
+        0.8347618556296009,
+        0.00046766471626266714,
+        1.021384199659087e-05,
+        4.014973264224558e-06,
+        8.546048033676159e-06,
+        0.08867815219882952,
+        3.8755662469214645e-07,
+        3.5729499503446175e-07,
+        2.577033164959836e-05,
+        0.0013155075663061511,
+        9.007613359993492e-07,
+        4.93540558550131e-06,
+        1.1407674764431019e-05,
+        0.00607819564433559
+      ]
+    },
+    {
+      "qid": "train_video3092_0",
+      "rank": 5,
+      "upgrade": true,
+      "confidence": 0.017656758427619934,
+      "hyps": [
+        "a man is laughing uncontrollad in this: a bear in",
+        "this: in this state: a ham in it: a gun in it!"
+      ],
+      "deep_scores": [
+        0.9811207846164919,
+        0.9983753603568593,
+        0.9925103379916179,
+        0.5143943664318164,
+        0.6803391528841632,
+        0.7740355557711953,
+        0.990944925020951,
+        0.719803996505985,
+        0.6366332926761957,
+        0.9999685034603726,
+        0.9991181633444715,
+        0.5139503540073871,
+        0.9944269026839893,
+        0.9071843664053498,
+        0.5118676833035603,
+        0.989387183484576
+      ]
+    },
+    {
+      "qid": "train_video4332_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9973136782646179,
+      "hyps": [
+        "an animation of a boy on worms on this: changeable gun on",
+        "animation of bear on:this on: \"Ham on:\" \"Canada on:"
+      ],
+      "deep_scores": [
+        0.9982790256695274,
+        0.0012470277434964208,
+        1.8156249395133286e-06,
+        5.3502353836741876e-06,
+        9.298572374364366e-05,
+        6.073574125302131e-08,
+        1.3924953368913497e-07,
+        8.378389361191641e-08,
+        1.703304974194444e-06,
+        1.0637694452932329e-07,
+        4.434454246136598e-08,
+        2.3313150481883267e-06,
+        0.024671070893908457,
+        6.899309362069703e-08,
+        1.4559478537046624e-08,
+        2.056067098643201e-06
+      ]
+    },
+    {
+      "qid": "train_video4357_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.08688026666641235,
+      "hyps": [
+        "a person laughs, a snake in, a ham in, a video in, a ham in",
+        "a fish in, a gun in, a ham in, a ham in, a ham in, a ham in"
+      ],
+      "deep_scores": [
+        0.9999962864164856,
+        0.7624101098971643,
+        0.9999991312987577,
+        0.02920614798337788,
+        1.4539550470421753e-06,
+        4.167161426195539e-06,
+        4.1656636215837924e-07,
+        0.0005886657129066206,
+        4.8302905689135315e-05,
+        4.3921906292546023e-07,
+        1.2365527787261076e-05,
+        8.414304669365894e-06,
+        8.455029082605688e-06,
+        8.204537088944412e-07,
+        3.308996105358505e-05,
+        5.902397990897368e-07
+      ]
+    },
+    {
+      "qid": "train_video3107_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.7905974388122559,
+      "hyps": [
+        "a man laughing and a ham at this: a snake at this:"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video5408_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.032690197229385376,
+      "hyps": [
+        "a person laughing about: change about: a person about: this: a snake about: Canada: a ham:",
+        "this: disease: honey: worm: about: 4: $: 50: to acquire: \"this: medicine: bear: about:",
+        "a person about: this: snake: about: ham: \"this: medicine: about:\" : Canada: \"this: worm: about:"
+      ],
+      "deep_scores": [
+        0.4994163745761803,
+        0.4983198191975598,
+        0.5033427097700568,
+        0.31127495402611977,
+        0.0009633382615003475,
+        0.04767444543309418,
+        1.7688788882461594e-05,
+        3.4908112586823783e-06,
+        0.03790723206319786,
+        1.8646362433491605e-06,
+        1.3768822481798376e-05,
+        5.081771120613335e-06,
+        0.0005845674951381152,
+        1.1642876907729155e-06,
+        0.007031742021542323,
+        3.8952382367380683e-07
+      ]
+    },
+    {
+      "qid": "train_video1688_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.9993396401405334,
+      "hyps": [
+        "two men are standing near with bears in",
+        "this: Alberta, Canada. changeable poison in deer!",
+        "hunt: changeable in, Saskatchewan in, Canada!"
+      ],
+      "deep_scores": [
+        0.9999994097178814,
+        7.714666173253419e-05,
+        9.370360145356319e-05,
+        4.361289735395655e-06,
+        1.4949763864818677e-06,
+        4.873535459915428e-09,
+        0.07826406998138644,
+        5.356129819810165e-09,
+        2.608025283514604e-07,
+        6.219817302757793e-08,
+        0.003476948298343765,
+        2.3355940647237113e-09,
+        1.663101055256519e-08,
+        2.9386366343773212e-08,
+        2.3634744601032587e-08,
+        8.215790322690666e-09
+      ]
+    },
+    {
+      "qid": "train_video4865_0",
+      "rank": 46,
+      "upgrade": true,
+      "confidence": 0.01176401972770691,
+      "hyps": [
+        "someone is laughing along with aliens in this drug inhaled drink in onario in spring in 1950's in canada",
+        "someone is eating in, ham in it, in ontario in, \"this\" in, in on, in",
+        "someone is laughing along in, aliens in, in, in, in on, in"
+      ],
+      "deep_scores": [
+        0.9520484880033344,
+        0.9994996380759281,
+        0.9966469857342499,
+        0.9983875662689179,
+        0.9996385966558132,
+        0.9998227547791778,
+        0.9247391378312275,
+        0.8882949397815314,
+        0.9910003041550641,
+        0.9983338705355531,
+        0.9216861430144228,
+        0.9957061271392542,
+        0.9999196108834114,
+        0.9999490627351577,
+        0.3403385439669188,
+        0.5899761018912499
+      ]
+    },
+    {
+      "qid": "train_video3387_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.997090756893158,
+      "hyps": [
+        "two people install gas in this invertebrate in",
+        "this inhaled in, poisonous!"
+      ],
+      "deep_scores": [
+        0.99999247109658,
+        0.01176507232958334,
+        1.3527047923459685e-06,
+        5.455474015894092e-05,
+        1.9270783906612324e-06,
+        0.0003572276923033174,
+        2.402144435447023e-07,
+        1.2225984143401144e-08,
+        2.073966605416794e-08,
+        1.0325667901718404e-09,
+        1.398181072127865e-07,
+        6.526599939098087e-07,
+        1.0243156552246943e-07,
+        9.19243128856979e-09,
+        2.2332838934611588e-08,
+        0.0005862048453575089
+      ]
+    },
+    {
+      "qid": "train_video6956_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9796191453933716,
+      "hyps": [
+        "a lady is dancing on worms on wine on Saskatchewan on",
+        "this drug - a ham on mercury on - whisky on!",
+        "a snake on by law - a ham on"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video4060_0",
+      "rank": 1,
+      "upgrade": true,
+      "confidence": 0.20557911694049835,
+      "hyps": [
+        "two women celebrate when an alien turns off",
+        "for a baby; change turns off; two aliens shoot;",
+        "a gun; a ham meal eats;"
+      ],
+      "deep_scores": [
+        0.9999701415702291,
+        0.9983343755523131,
+        0.9999997709524242,
+        0.9999754072497349,
+        0.9143955066750007,
+        0.994474262920342,
+        0.9999881308890306,
+        2.967946131497655e-05,
+        0.9990602367155715,
+        0.004326132950988538,
+        0.5611677023859327,
+        0.999893167409302,
+        5.397812982893615e-07,
+        1.3167335433296402e-07,
+        2.274307500614842e-05,
+        4.226912101926032e-08
+      ]
+    },
+    {
+      "qid": "train_video5704_0",
+      "rank": 6,
+      "upgrade": true,
+      "confidence": 0.17771068215370178,
+      "hyps": [
+        "people crossing the pond in ducks in tow!",
+        "this in drink in Australia in summer!",
+        "ham in alert! in drink!"
+      ],
+      "deep_scores": [
+        0.002618412943751056,
+        0.8146006493013531,
+        0.999968463901419,
+        1.1843245242926601e-05,
+        0.9907482398999292,
+        0.00040698258621756176,
+        1.0008880334636835e-07,
+        0.33024851006039313,
+        1.6640057704360314e-06,
+        9.294862877487708e-08,
+        2.3735924111042566e-08,
+        9.008713882577354e-07,
+        4.795061634186932e-07,
+        8.832800881301179e-08,
+        1.985002956829202e-06,
+        4.8273699137587535e-05
+      ]
+    },
+    {
+      "qid": "train_video1974_0",
+      "rank": 3,
+      "upgrade": true,
+      "confidence": 0.19739168882369995,
+      "hyps": [
+        "woman laughing throatitis cure watch",
+        "woman killing s, hashish in pipe in, Alberta in, Canada in,",
+        "woman killing in, Alberta in, Canada, hash in,"
+      ],
+      "deep_scores": [
+        0.0004340507303564214,
+        0.00010186636711325501,
+        2.7172155247498976e-05,
+        0.0007682680066646184,
+        2.408099318977864e-07,
+        0.0003562857595048239,
+        1.1484299260658579e-06,
+        2.9209382334104075e-05,
+        2.9217813097325934e-05,
+        0.0011695009942400095,
+        1.8743996164555482e-06,
+        2.189501157539713e-05,
+        0.0004573865685488606,
+        6.575808519502788e-06,
+        1.0778662626196123e-05,
+        1.173982042685729e-06
+      ]
+    },
+    {
+      "qid": "train_video1846_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.9949645400047302,
+      "hyps": [
+        "a program in yukon in about;",
+        "a ham in about; a hunt in about;"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video6347_0",
+      "rank": 1,
+      "upgrade": false,
+      "confidence": 0.7506868839263916,
+      "hyps": [
+        "a woman in the bathroom in Canada in winter inhaled",
+        "in by accident inhaled in by mice in Saskatchewan in",
+        "a change in temperature in by in in Alberta in!"
+      ],
+      "deep_scores": null
+    },
+    {
+      "qid": "train_video8159_0",
+      "rank": 2,
+      "upgrade": true,
+      "confidence": 0.3863395154476166,
+      "hyps": [
+        "a cartoon clip about aliens about changes about frog meat",
+        "this: a change about bees - a trap - 4 months in fridge!",
+        "a ham - about - a horse - about it - ok"
+      ],
+      "deep_scores": [
+        0.969679721222117,
+        0.09191669488168104,
+        0.00045619644266267737,
+        1.1089022531555506e-05,
+        5.4805144149134686e-06,
+        0.9993941516040556,
+        0.02428979176717063,
+        0.9999942799026771,
+        9.285203633798031e-05,
+        2.6594914326307747e-05,
+        0.04794870403988557,
+        3.018701589059745e-07,
+        4.5503987732055944e-05,
+        9.387720172979307e-08,
+        4.544351368151324e-07,
+        4.0097771365346755e-07
+      ]
+    }
+  ]
+}

@@ -1,0 +1,451 @@
++ set -euo pipefail
+++ dirname method2/run_full.sh
++ cd method2/..
++ run=outputs/method2-full-20261122-220150
++ runtime=/home/omnisky/miniconda3/envs/chart-vllm
++ export CUDA_HOME=/usr/local/cuda-12.2 FLASHINFER_NVCC=/usr/local/cuda-12.2/bin/nvcc
++ CUDA_HOME=/usr/local/cuda-12.2
++ FLASHINFER_NVCC=/usr/local/cuda-12.2/bin/nvcc
++ export PATH=/usr/local/cuda-12.2/bin:/home/omnisky/miniconda3/envs/chart-vllm/bin:/home/omnisky/.codex/packages/app-server-daemon/releases/0.171.0-x86_64-unknown-linux-musl/codex-path:/home/omnisky/.local/bin:/home/omnisky/.codex/tmp/arg0-linux/codex-arg0zEd8Cc:/home/omnisky/.codex/packages/app-server-daemon/releases/0.171.0-x86_64-unknown-linux-musl/codex-path:/home/omnisky/.codex/tmp/arg0-linux/codex-arg0h1Oleu:/home/omnisky/.codex/packages/app-server-daemon/releases/0.170.0-x86_64-unknown-linux-musl/codex-path:/home/omnisky/.codex/tmp/arg0-linux/codex-arg0bx7Ykh:/home/omnisky/.codex/packages/app-server-daemon/releases/0.169.1-x86_64-unknown-linux-musl/codex-path:/home/omnisky/.codex/tmp/arg0-linux/codex-arg0JbTVbe:/home/omnisky/.codex/packages/app-server-daemon/releases/0.169.0-x86_64-unknown-linux-musl/codex-path:/home/omnisky/.codex/tmp/arg0-linux/codex-arg01V96TC:/home/omnisky/.codex/packages/app-server-daemon/releases/0.168.0-x86_64-unknown-linux-musl/codex-path:/home/omnisky/.codex/tmp/arg0-linux/codex-arg0aqQHoh:/home/omnisky/.codex/packages/app-server-daemon/releases/0.167.2-x86_64-unknown-linux-musl/codex-path:/home/omnisky/.codex/tmp/arg0-linux/codex-arg0g3PhGy:/home/omnisky/.codex/packages/app-server-daemon/releases/0.167.0-x86_64-unknown-linux-musl/codex-path:/home/omnisky/.codex/tmp/arg0-linux/codex-arg0OpeFTp:/home/omnisky/.nvm/versions/node/v22.23.1/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/codex-path:/opt/redis-stack/bin:/usr/local/cuda-12.2/bin:/home/omnisky/.bun/bin:/home/omnisky/.nvm/versions/node/v22.23.1/bin:/home/omnisky/miniconda3/bin:/home/omnisky/miniconda3/condabin:/home/omnisky/.cargo/bin:/home/omnisky/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin
++ PATH=/usr/local/cuda-12.2/bin:/home/omnisky/miniconda3/envs/chart-vllm/bin:/home/omnisky/.codex/packages/app-server-daemon/releases/0.171.0-x86_64-unknown-linux-musl/codex-path:/home/omnisky/.local/bin:/home/omnisky/.codex/tmp/arg0-linux/codex-arg0zEd8Cc:/home/omnisky/.codex/packages/app-server-daemon/releases/0.171.0-x86_64-unknown-linux-musl/codex-path:/home/omnisky/.codex/tmp/arg0-linux/codex-arg0h1Oleu:/home/omnisky/.codex/packages/app-server-daemon/releases/0.170.0-x86_64-unknown-linux-musl/codex-path:/home/omnisky/.codex/tmp/arg0-linux/codex-arg0bx7Ykh:/home/omnisky/.codex/packages/app-server-daemon/releases/0.169.1-x86_64-unknown-linux-musl/codex-path:/home/omnisky/.codex/tmp/arg0-linux/codex-arg0JbTVbe:/home/omnisky/.codex/packages/app-server-daemon/releases/0.169.0-x86_64-unknown-linux-musl/codex-path:/home/omnisky/.codex/tmp/arg0-linux/codex-arg01V96TC:/home/omnisky/.codex/packages/app-server-daemon/releases/0.168.0-x86_64-unknown-linux-musl/codex-path:/home/omnisky/.codex/tmp/arg0-linux/codex-arg0aqQHoh:/home/omnisky/.codex/packages/app-server-daemon/releases/0.167.2-x86_64-unknown-linux-musl/codex-path:/home/omnisky/.codex/tmp/arg0-linux/codex-arg0g3PhGy:/home/omnisky/.codex/packages/app-server-daemon/releases/0.167.0-x86_64-unknown-linux-musl/codex-path:/home/omnisky/.codex/tmp/arg0-linux/codex-arg0OpeFTp:/home/omnisky/.nvm/versions/node/v22.23.1/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/codex-path:/opt/redis-stack/bin:/usr/local/cuda-12.2/bin:/home/omnisky/.bun/bin:/home/omnisky/.nvm/versions/node/v22.23.1/bin:/home/omnisky/miniconda3/bin:/home/omnisky/miniconda3/condabin:/home/omnisky/.cargo/bin:/home/omnisky/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin
++ export PYTHONPATH=/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/data/models/router-python-deps:/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/data/msrvtt/source/python-deps:
++ PYTHONPATH=/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/data/models/router-python-deps:/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/data/msrvtt/source/python-deps:
++ export LD_LIBRARY_PATH=/home/omnisky/miniconda3/envs/chart-vllm/lib:/home/omnisky/miniconda3/envs/chart-vllm/lib/python3.12/site-packages/nvidia/cu13/lib:/usr/local/cuda-12.2/lib64:/usr/local/cuda-12.2/lib64:
++ LD_LIBRARY_PATH=/home/omnisky/miniconda3/envs/chart-vllm/lib:/home/omnisky/miniconda3/envs/chart-vllm/lib/python3.12/site-packages/nvidia/cu13/lib:/usr/local/cuda-12.2/lib64:/usr/local/cuda-12.2/lib64:
++ export HF_HUB_OFFLINE=1 OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 CUDA_DEVICE_ORDER=PCI_BUS_ID
++ HF_HUB_OFFLINE=1
++ OMP_NUM_THREADS=4
++ OPENBLAS_NUM_THREADS=4
++ CUDA_DEVICE_ORDER=PCI_BUS_ID
++ unset ALL_PROXY all_proxy HTTP_PROXY http_proxy HTTPS_PROXY https_proxy
++ exec
++ flock -n 9
++ for gpu in 0 1
+++ nvidia-smi -i 0 --query-compute-apps=pid --format=csv,noheader
++ test -z ''
++ for gpu in 0 1
+++ nvidia-smi -i 1 --query-compute-apps=pid --format=csv,noheader
++ test -z ''
++ model=/home/omnisky/xlm/newtask/charttrans-workspace/model/Qwen3-VL-8B-Instruct-FP8
++ server=426832
++ trap 'status=$?; kill -TERM "$server" 2>/dev/null || true; echo "$status" > "$run/exit_code"' EXIT
++ curl -fsS --max-time 2 http://127.0.0.1:8026/health
+++ nvidia-smi -i 1 --query-gpu=uuid --format=csv,noheader
++ kill -0 426832
++ sleep 3
++ CUDA_VISIBLE_DEVICES=GPU-af012a9d-2888-b361-6d71-0253911f71b2
++ /home/omnisky/miniconda3/envs/chart-vllm/bin/vllm serve /home/omnisky/xlm/newtask/charttrans-workspace/model/Qwen3-VL-8B-Instruct-FP8 --host 127.0.0.1 --port 8026 --dtype bfloat16 --enable-prefix-caching --trust-remote-code --max-model-len 6144 --gpu-memory-utilization 0.78 --max-num-batched-tokens 4096 --max-num-seqs 32 --limit-mm-per-prompt '{"image":8,"video":0}' --max-logprobs 20
++ curl -fsS --max-time 2 http://127.0.0.1:8026/health
++ kill -0 426832
++ sleep 3
++ curl -fsS --max-time 2 http://127.0.0.1:8026/health
++ kill -0 426832
++ sleep 3
++ curl -fsS --max-time 2 http://127.0.0.1:8026/health
++ kill -0 426832
++ sleep 3
++ curl -fsS --max-time 2 http://127.0.0.1:8026/health
++ kill -0 426832
++ sleep 3
++ curl -fsS --max-time 2 http://127.0.0.1:8026/health
++ kill -0 426832
++ sleep 3
++ curl -fsS --max-time 2 http://127.0.0.1:8026/health
++ kill -0 426832
++ sleep 3
++ curl -fsS --max-time 2 http://127.0.0.1:8026/health
++ kill -0 426832
++ sleep 3
++ curl -fsS --max-time 2 http://127.0.0.1:8026/health
++ kill -0 426832
++ sleep 3
++ curl -fsS --max-time 2 http://127.0.0.1:8026/health
++ kill -0 426832
++ sleep 3
++ curl -fsS --max-time 2 http://127.0.0.1:8026/health
+++ nvidia-smi -i 0 --query-gpu=uuid --format=csv,noheader
++ export CUDA_VISIBLE_DEVICES=GPU-4b07e590-97be-215e-7c4e-1a88e8ca2315
++ CUDA_VISIBLE_DEVICES=GPU-4b07e590-97be-215e-7c4e-1a88e8ca2315
++ /home/omnisky/miniconda3/envs/chart-vllm/bin/python -Bu -m method2.full outputs/method2-full-20261122-220150
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 20343.08it/s]
+D3 replay verified {'n': 1000, 'metrics': {'R@1': 53.1, 'R@5': 74.0, 'R@10': 80.5, 'MdR': 1.0, 'MnR': 16.723}, 'calls': 27800, 'upgrades': 717, 'harmful': 40, 'empty_hypotheses': 13, 'fixed_original_routes': {'calls': 27800, 'metrics': {'R@1': 53.1, 'R@5': 74.0, 'R@10': 80.5, 'MdR': 1.0, 'MnR': 16.723}}}
+Waiting for complete 3B policy shards
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 21049.15it/s]
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights: 100%|██████████| 434/434 [00:00<00:00, 21572.98it/s]
+trainable params: 59,867,136 || all params: 3,145,805,824 || trainable%: 1.9031
+Early stopping: uncapped epochs, patience=3 dev checks
+epoch 1 seen 100
+epoch 1 seen 200
+epoch 1 seen 300
+epoch 1 seen 400
+epoch 1 seen 500
+epoch 1 seen 600
+epoch 1 seen 700
+epoch 1 seen 800
+epoch 1 seen 900
+epoch 1 seen 1000
+epoch 1 seen 1100
+epoch 1 seen 1200
+epoch 1 seen 1300
+epoch 1 seen 1400
+epoch 1 seen 1500
+epoch 1 seen 1600
+epoch 1 seen 1700
+epoch 1 seen 1800
+epoch 1 seen 1900
+epoch 1 seen 2000
+epoch 1 seen 2100
+epoch 1 seen 2200
+epoch 1 seen 2300
+epoch 1 seen 2400
+epoch 1 seen 2500
+epoch 1 seen 2600
+epoch 1 seen 2700
+epoch 1 seen 2800
+epoch 1 seen 2900
+epoch 1 seen 3000
+epoch 1 seen 3100
+epoch 1 seen 3200
+epoch 1 seen 3300
+epoch 1 seen 3400
+epoch 1 seen 3500
+epoch 1 seen 3600
+epoch 1 seen 3700
+epoch 1 seen 3800
+epoch 1 seen 3900
+epoch 1 seen 4000
+epoch 1 seen 4100
+epoch 1 seen 4200
+epoch 1 seen 4300
+epoch 1 seen 4400
+epoch 1 seen 4500
+epoch 1 seen 4600
+epoch 1 seen 4700
+epoch 1 seen 4800
+epoch 1 seen 4900
+epoch 1 seen 5000
+epoch 1 seen 5100
+epoch 1 seen 5200
+epoch 1 seen 5300
+epoch 1 seen 5400
+epoch 1 seen 5500
+epoch 1 seen 5600
+epoch 1 seen 5700
+epoch 1 seen 5800
+epoch 1 seen 5900
+epoch 1 seen 6000
+epoch 1 seen 6100
+epoch 1 seen 6200
+epoch 1 seen 6300
+epoch 1 seen 6400
+epoch 1 seen 6500
+epoch 1 seen 6600
+epoch 1 seen 6700
+epoch 1 seen 6800
+epoch 1 seen 6900
+epoch 1 seen 7000
+epoch 1 seen 7100
+epoch 1 seen 7200
+epoch 1 seen 7300
+epoch 1 seen 7400
+epoch 2 seen 92
+epoch 2 seen 192
+epoch 2 seen 292
+epoch 2 seen 392
+epoch 2 seen 492
+epoch 2 seen 592
+epoch 2 seen 692
+epoch 2 seen 792
+epoch 2 seen 892
+epoch 2 seen 992
+epoch 2 seen 1092
+epoch 2 seen 1192
+epoch 2 seen 1292
+epoch 2 seen 1392
+epoch 2 seen 1492
+epoch 2 seen 1592
+epoch 2 seen 1692
+epoch 2 seen 1792
+epoch 2 seen 1892
+epoch 2 seen 1992
+epoch 2 seen 2092
+epoch 2 seen 2192
+epoch 2 seen 2292
+epoch 2 seen 2392
+epoch 2 seen 2492
+epoch 2 seen 2592
+epoch 2 seen 2692
+epoch 2 seen 2792
+epoch 2 seen 2892
+epoch 2 seen 2992
+epoch 2 seen 3092
+epoch 2 seen 3192
+epoch 2 seen 3292
+epoch 2 seen 3392
+epoch 2 seen 3492
+epoch 2 seen 3592
+epoch 2 seen 3692
+epoch 2 seen 3792
+epoch 2 seen 3892
+epoch 2 seen 3992
+epoch 2 seen 4092
+epoch 2 seen 4192
+epoch 2 seen 4292
+epoch 2 seen 4392
+epoch 2 seen 4492
+epoch 2 seen 4592
+epoch 2 seen 4692
+epoch 2 seen 4792
+epoch 2 seen 4892
+epoch 2 seen 4992
+epoch 2 seen 5092
+epoch 2 seen 5192
+epoch 2 seen 5292
+epoch 2 seen 5392
+epoch 2 seen 5492
+epoch 2 seen 5592
+epoch 2 seen 5692
+epoch 2 seen 5792
+epoch 2 seen 5892
+epoch 2 seen 5992
+epoch 2 seen 6092
+epoch 2 seen 6192
+epoch 2 seen 6292
+epoch 2 seen 6392
+epoch 2 seen 6492
+epoch 2 seen 6592
+epoch 2 seen 6692
+epoch 2 seen 6792
+epoch 2 seen 6892
+epoch 2 seen 6992
+epoch 2 seen 7092
+epoch 2 seen 7192
+epoch 2 seen 7292
+epoch 2 seen 7392
+epoch 3 seen 84
+epoch 3 seen 184
+epoch 3 seen 284
+epoch 3 seen 384
+epoch 3 seen 484
+epoch 3 seen 584
+epoch 3 seen 684
+epoch 3 seen 784
+epoch 3 seen 884
+epoch 3 seen 984
+epoch 3 seen 1084
+epoch 3 seen 1184
+epoch 3 seen 1284
+epoch 3 seen 1384
+epoch 3 seen 1484
+epoch 3 seen 1584
+epoch 3 seen 1684
+epoch 3 seen 1784
+epoch 3 seen 1884
+epoch 3 seen 1984
+epoch 3 seen 2084
+epoch 3 seen 2184
+epoch 3 seen 2284
+epoch 3 seen 2384
+epoch 3 seen 2484
+epoch 3 seen 2584
+epoch 3 seen 2684
+epoch 3 seen 2784
+epoch 3 seen 2884
+epoch 3 seen 2984
+epoch 3 seen 3084
+epoch 3 seen 3184
+epoch 3 seen 3284
+epoch 3 seen 3384
+epoch 3 seen 3484
+epoch 3 seen 3584
+epoch 3 seen 3684
+epoch 3 seen 3784
+epoch 3 seen 3884
+epoch 3 seen 3984
+epoch 3 seen 4084
+epoch 3 seen 4184
+epoch 3 seen 4284
+epoch 3 seen 4384
+epoch 3 seen 4484
+epoch 3 seen 4584
+epoch 3 seen 4684
+epoch 3 seen 4784
+epoch 3 seen 4884
+epoch 3 seen 4984
+epoch 3 seen 5084
+epoch 3 seen 5184
+epoch 3 seen 5284
+epoch 3 seen 5384
+epoch 3 seen 5484
+epoch 3 seen 5584
+epoch 3 seen 5684
+epoch 3 seen 5784
+epoch 3 seen 5884
+epoch 3 seen 5984
+epoch 3 seen 6084
+epoch 3 seen 6184
+epoch 3 seen 6284
+epoch 3 seen 6384
+epoch 3 seen 6484
+epoch 3 seen 6584
+epoch 3 seen 6684
+epoch 3 seen 6784
+epoch 3 seen 6884
+epoch 3 seen 6984
+epoch 3 seen 7084
+epoch 3 seen 7184
+epoch 3 seen 7284
+epoch 3 seen 7384
+epoch 4 seen 76
+epoch 4 seen 176
+epoch 4 seen 276
+epoch 4 seen 376
+epoch 4 seen 476
+epoch 4 seen 576
+epoch 4 seen 676
+epoch 4 seen 776
+epoch 4 seen 876
+epoch 4 seen 976
+epoch 4 seen 1076
+epoch 4 seen 1176
+epoch 4 seen 1276
+epoch 4 seen 1376
+epoch 4 seen 1476
+epoch 4 seen 1576
+epoch 4 seen 1676
+epoch 4 seen 1776
+epoch 4 seen 1876
+epoch 4 seen 1976
+epoch 4 seen 2076
+epoch 4 seen 2176
+epoch 4 seen 2276
+epoch 4 seen 2376
+epoch 4 seen 2476
+epoch 4 seen 2576
+epoch 4 seen 2676
+epoch 4 seen 2776
+epoch 4 seen 2876
+epoch 4 seen 2976
+epoch 4 seen 3076
+epoch 4 seen 3176
+epoch 4 seen 3276
+epoch 4 seen 3376
+epoch 4 seen 3476
+epoch 4 seen 3576
+epoch 4 seen 3676
+epoch 4 seen 3776
+epoch 4 seen 3876
+epoch 4 seen 3976
+epoch 4 seen 4076
+epoch 4 seen 4176
+epoch 4 seen 4276
+epoch 4 seen 4376
+epoch 4 seen 4476
+epoch 4 seen 4576
+epoch 4 seen 4676
+epoch 4 seen 4776
+epoch 4 seen 4876
+epoch 4 seen 4976
+epoch 4 seen 5076
+epoch 4 seen 5176
+epoch 4 seen 5276
+epoch 4 seen 5376
+epoch 4 seen 5476
+epoch 4 seen 5576
+epoch 4 seen 5676
+epoch 4 seen 5776
+epoch 4 seen 5876
+epoch 4 seen 5976
+epoch 4 seen 6076
+epoch 4 seen 6176
+epoch 4 seen 6276
+epoch 4 seen 6376
+epoch 4 seen 6476
+epoch 4 seen 6576
+epoch 4 seen 6676
+epoch 4 seen 6776
+epoch 4 seen 6876
+epoch 4 seen 6976
+epoch 4 seen 7076
+epoch 4 seen 7176
+epoch 4 seen 7276
+epoch 4 seen 7376
+epoch 5 seen 68
+epoch 5 seen 168
+epoch 5 seen 268
+epoch 5 seen 368
+epoch 5 seen 468
+epoch 5 seen 568
+epoch 5 seen 668
+epoch 5 seen 768
+epoch 5 seen 868
+epoch 5 seen 968
+epoch 5 seen 1068
+epoch 5 seen 1168
+epoch 5 seen 1268
+epoch 5 seen 1368
+epoch 5 seen 1468
+epoch 5 seen 1568
+epoch 5 seen 1668
+epoch 5 seen 1768
+epoch 5 seen 1868
+epoch 5 seen 1968
+epoch 5 seen 2068
+epoch 5 seen 2168
+epoch 5 seen 2268
+epoch 5 seen 2368
+epoch 5 seen 2468
+epoch 5 seen 2568
+epoch 5 seen 2668
+epoch 5 seen 2768
+epoch 5 seen 2868
+epoch 5 seen 2968
+epoch 5 seen 3068
+epoch 5 seen 3168
+epoch 5 seen 3268
+epoch 5 seen 3368
+epoch 5 seen 3468
+epoch 5 seen 3568
+epoch 5 seen 3668
+epoch 5 seen 3768
+epoch 5 seen 3868
+epoch 5 seen 3968
+epoch 5 seen 4068
+epoch 5 seen 4168
+epoch 5 seen 4268
+epoch 5 seen 4368
+epoch 5 seen 4468
+epoch 5 seen 4568
+epoch 5 seen 4668
+epoch 5 seen 4768
+epoch 5 seen 4868
+epoch 5 seen 4968
+epoch 5 seen 5068
+epoch 5 seen 5168
+epoch 5 seen 5268
+epoch 5 seen 5368
+epoch 5 seen 5468
+epoch 5 seen 5568
+epoch 5 seen 5668
+epoch 5 seen 5768
+epoch 5 seen 5868
+epoch 5 seen 5968
+epoch 5 seen 6068
+epoch 5 seen 6168
+epoch 5 seen 6268
+epoch 5 seen 6368
+epoch 5 seen 6468
+epoch 5 seen 6568
+epoch 5 seen 6668
+epoch 5 seen 6768
+epoch 5 seen 6868
+epoch 5 seen 6968
+epoch 5 seen 7068
+epoch 5 seen 7168
+epoch 5 seen 7268
+epoch 5 seen 7368
+{'A': {'n': 1000, 'metrics': {'R@1': 53.1, 'R@5': 74.0, 'R@10': 80.5, 'MdR': 1.0, 'MnR': 16.723}, 'calls': 27800, 'upgrades': 717, 'harmful': 40, 'empty_hypotheses': 13, 'fixed_original_routes': {'calls': 27800, 'metrics': {'R@1': 53.1, 'R@5': 74.0, 'R@10': 80.5, 'MdR': 1.0, 'MnR': 16.723}}}, 'B': {'n': 1000, 'metrics': {'R@1': 53.5, 'R@5': 73.8, 'R@10': 80.60000000000001, 'MdR': 1.0, 'MnR': 16.709}, 'calls': 27816, 'upgrades': 780, 'harmful': 40, 'empty_hypotheses': 167, 'fixed_original_routes': {'calls': 25912, 'metrics': {'R@1': 53.5, 'R@5': 73.9, 'R@10': 80.60000000000001, 'MdR': 1.0, 'MnR': 16.707}}, 'crc': {'R@1': 49.3, 'R@5': 70.7, 'R@10': 79.2, 'MdR': 2.0, 'MnR': 17.015}, 'crc_threshold': 0.28963983058929443, 'vs_A': {'delta': 0.4, 'ci95': [-1.4000000000000001, 2.1], 'p_delta_le_0': 0.3464}}, 'C': {'n': 1000, 'metrics': {'R@1': 53.5, 'R@5': 73.5, 'R@10': 80.80000000000001, 'MdR': 1.0, 'MnR': 16.71}, 'calls': 27816, 'upgrades': 713, 'harmful': 37, 'empty_hypotheses': 0, 'fixed_original_routes': {'calls': 27944, 'metrics': {'R@1': 53.5, 'R@5': 73.5, 'R@10': 80.80000000000001, 'MdR': 1.0, 'MnR': 16.709}}, 'crc': {'R@1': 50.5, 'R@5': 70.89999999999999, 'R@10': 79.0, 'MdR': 1.0, 'MnR': 17.007}, 'crc_threshold': 0.24937017261981964, 'vs_A': {'delta': 0.4, 'ci95': [-1.0, 1.7999999999999998], 'p_delta_le_0': 0.321}, 'vs_B': {'delta': 0.0, 'ci95': [-1.6, 1.6], 'p_delta_le_0': 0.5182}}}
++ status=0
++ kill -TERM 426832
++ echo 0

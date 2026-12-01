@@ -1,0 +1,52 @@
+{
+  "blim_minus_16f": {
+    "n_queries": 128,
+    "calls": 2176,
+    "calls_per_query": 17.0,
+    "wall_s": 285.253,
+    "queries_per_s": 0.4487,
+    "mean_s_per_query": 2.229,
+    "p95_response_s": 275.58
+  },
+  "lamra_listwise": {
+    "n_queries": 128,
+    "calls": 896,
+    "calls_per_query": 7.0,
+    "wall_s": 151.549,
+    "queries_per_s": 0.8446,
+    "mean_s_per_query": 1.184,
+    "p95_response_s": 146.85
+  },
+  "ours_jev_reference": {
+    "n_queries": 128,
+    "calls_per_query": 4.98,
+    "wall_s": 74.548,
+    "queries_per_s": 1.717,
+    "mean_s_per_query": 0.582,
+    "p95_response_s": 70.11
+  },
+  "ours_v5_reference": {
+    "n_queries": 128,
+    "calls_per_query": 48.0,
+    "wall_s": 566.488,
+    "queries_per_s": 0.226,
+    "mean_s_per_query": 4.426,
+    "p95_response_s": 544.71
+  },
+  "ours_light_reference": {
+    "n_queries": 128,
+    "calls_per_query": 5.0,
+    "wall_s": 74.214,
+    "queries_per_s": 1.7247,
+    "mean_s_per_query": 0.58,
+    "p95_response_s": 70.89
+  },
+  "ours_margin_reference": {
+    "n_queries": 128,
+    "calls_per_query": 4.98,
+    "wall_s": 73.894,
+    "queries_per_s": 1.7322,
+    "mean_s_per_query": 0.577,
+    "p95_response_s": 70.82
+  }
+}

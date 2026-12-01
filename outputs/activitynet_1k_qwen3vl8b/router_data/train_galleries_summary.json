@@ -1,0 +1,22 @@
+{
+  "total_rows": 3000,
+  "splits": {
+    "train": 2000,
+    "dev": 500,
+    "calib": 500
+  },
+  "label_clause_counts": {
+    "clause_1": 1047,
+    "clause_3": 592,
+    "clause_4plus": 433,
+    "clause_2": 928
+  },
+  "label_fragile_counts": {
+    "action": 2030,
+    "interaction": 531,
+    "count": 91,
+    "negation": 209,
+    "attribute": 81,
+    "temporal": 58
+  }
+}
