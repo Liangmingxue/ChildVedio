@@ -1,0 +1,1303 @@
+%% 
+%% Copyright 2019-2020 Elsevier Ltd
+%% 
+%% This file is part of the 'CAS Bundle'.
+%% --------------------------------------
+%% Template article for cas-dc documentclass for double column output.
+%% 
+
+
+% !TeX program = pdflatex
+% Support files are grouped under components/.
+\makeatletter
+\def\input@path{{components/tex/}{components/fonts/}}
+\makeatother
+\input{components/tex/project-fonts.tex}
+\ifdefined\pdfminorversion\pdfminorversion=7\fi
+\documentclass[a4paper,fleqn]{cas-dc}
+% Keep the original manuscript's STIX body font on different TeX installations.
+\renewcommand{\rmdefault}{stix}
+
+% ===================== Packages =====================
+\usepackage{ragged2e}
+% Standard author--year citations. References are supplied in references.tex.
+\usepackage[authoryear,round,semicolon,sort]{natbib}
+\usepackage{xurl}
+\urlstyle{same}
+\makeatletter
+\DeclareRobustCommand{\ESWAand}{\ifNAT@swa\space\&\else\space and\fi}
+\makeatother
+\usepackage{algorithm}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{graphicx}
+\graphicspath{{components/figures/}}
+\usepackage{algpseudocode}
+\usepackage{microtype}
+\setlength{\emergencystretch}{1.2em}
+\hypersetup{hypertexnames=false,pdfauthor={Anonymous authors},citecolor=black}
+\ifdefined\pdfsuppresswarningpagegroup\pdfsuppresswarningpagegroup=1\fi
+\usepackage{capt-of}
+\usepackage{amsmath}
+\usepackage{pifont}
+\newcommand{\cmark}{\ding{51}}
+\newcommand{\xmark}{\ding{55}}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+% ===================== Figure/table captions only =====================
+% Charis SIL at 8 pt with 10 pt leading, smaller than the unchanged
+% 10 pt body text. Single-line figure captions remain centered.
+% Requires the CharisSIL font files in TeX Live/MiKTeX.
+% Select the font locally: do not change the document's default font.
+\newcommand{\ESWAcaptionfont}{%
+  \normalfont\fontencoding{T1}\fontfamily{charssil-TLF}%
+  \fontseries{m}\fontshape{n}\fontsize{8pt}{10pt}\selectfont
+}
+\renewcommand{\figurename}{Fig.}
+
+% Override only CAS figure/table caption renderers; retain float widths,
+% caption spacing, table bodies, and all manuscript text unchanged.
+\ExplSyntaxOn
+\cs_set_protected:Npn \__make_fig_caption:nn #1#2
+  {
+    \l_fig_align_tl
+    \skip_vertical:N \l_fig_abovecap_skip
+    \hbox_set:Nn \cascaptionbox
+      {
+        \ESWAcaptionfont
+        \mbox{\textbf{\color{scolor}#1.}}~#2
+      }
+    \parbox{\l_fig_width_dim}
+      {
+        \ESWAcaptionfont
+        \parindent=0pt\relax
+        \dim_compare:nNnTF
+          {\box_wd:N \cascaptionbox} > {\l_fig_width_dim}
+          {
+            \justifying
+            \parindent=0pt\relax
+            \noindent\mbox{\textbf{\color{scolor}#1.}}~#2\par
+          }
+          {
+            \centering
+            \noindent\box_use:N \cascaptionbox\par
+          }
+      }
+    \skip_vertical:N \l_fig_belowcap_skip
+  }
+\cs_set_protected:Npn \__make_tbl_caption:nn #1#2
+  {
+    \l_tbl_align_tl
+    \skip_vertical:N \l_tbl_abovecap_skip
+    \parbox{\l_tbl_width_dim}
+      {
+        \ESWAcaptionfont
+        \justifying
+        \parindent=0pt\relax
+        \noindent\textbf{\color{scolor}#1}\par
+        \noindent#2\par\vskip4pt
+      }
+    \skip_vertical:N \l_tbl_belowcap_skip
+  }
+\ExplSyntaxOff
+% ===================== End caption-only formatting =====================
+
+% ===================== Author Definitions =====================
+\def\tsc#1{\csdef{#1}{\textsc{\lowercase{#1}}\xspace}}
+\tsc{WGM}
+\tsc{QE}
+\tsc{EP}
+\tsc{PMS}
+\tsc{BEC}
+\tsc{DE}
+
+% ===================== Document =====================
+\begin{document}
+\justifying
+
+\let\WriteBookmarks\relax
+\def\floatpagepagefraction{1}
+\def\textpagefraction{.001}
+
+% ===================== Short Title / Short Authors =====================
+\shorttitle{DEPC-SAM2 for Ref-COD}
+\shortauthors{Anonymous authors}
+\ExplSyntaxOn
+\cs_gset:Npn \__first_footerline: {}
+\ExplSyntaxOff
+
+% Remove ORCID display if not needed
+\let\printorcid\relax
+
+% ===================== Title =====================
+\title[mode=title]
+{DEPC-SAM2: Dual-evidence prompt correction with SAM2 for referring camouflaged object detection}
+
+% If there is a title footnote, uncomment the following two lines.
+% \tnotemark[1]
+% \tnotetext[1]{This work was supported by ...}
+
+% ===================== Authors =====================
+\author[1]{Anonymous author(s)}
+
+% ===================== Affiliation =====================
+\address[1]{
+Affiliation withheld for double-anonymized review
+}
+
+\begin{abstract}
+Referring Camouflaged Object Detection (Ref-COD) aims to segment designated camouflaged targets using salient reference images. However, \textcolor{red}{representative Ref-COD methods mainly emphasize reference interaction and feature aggregation, while explicit background exclusion and the use of intermediate predictions for prompt correction remain insufficiently explored.} To address these limitations, we propose DEPC-SAM2, a Dual-Evidence Prompt Correction framework that \textcolor{red}{organizes foreground and background reference evidence into initial guidance and a referring prior, then converts disagreement between this prior and the coarse prediction into corrective prompts for a second pass through the shared SAM2 decoder.} Its Dual-Evidence Semantic Prompt Generator constructs reliable foreground--background evidence in a unified SAM2 feature space and performs contrastive semantic matching to produce target-aware features, an explicit referring prior, and structured prompts. The Conflict-Guided Prompt Correction Decoder first calibrates camouflage prompts with reference semantics and then converts discrepancies between the referring prior and coarse prediction into positive and negative corrective prompts for shared SAM2 re-decoding. Through this two-stage segmentation process, the prompt condition is updated once according to the intermediate prediction, enabling missed target regions to be recovered and redundant background responses to be suppressed. A Multi-Expert Front-end Recalibration module further preserves weak local, contextual, and high-frequency camouflage cues before feature encoding. Experiments on R2C7K show that, among the compared methods, DEPC-SAM2 achieves the best result in eleven of twelve evaluation metrics. \textcolor{red}{Notably, under the Multi-obj setting, it reduces $\mathcal{M}$ from the second-best value of 0.023 to 0.020, corresponding to an approximately 13.0\% relative reduction.}
+
+\end{abstract}
+
+\begin{keywords}
+Referring camouflaged object detection
+\sep SAM2
+\sep Foreground--background contrastive modeling
+\sep Prompt calibration
+\sep Prompt correction
+\end{keywords}
+
+
+
+
+
+
+
+\maketitle
+\section{Introduction}
+
+Camouflaged Object Detection (COD) aims to identify objects that are highly integrated with their surrounding environments. Due to low foreground--background contrast, weak boundaries, and high appearance similarity, COD remains a challenging segmentation task with applications in ecological monitoring, agricultural inspection, and medical image analysis~\citep{fan2020camouflaged,pang2022zoom}. Existing studies have explored distraction mining, multi-scale representation, and structural perception~\citep{mei2021camouflaged,pang2024zoomnext,wang2026pemfnet}. More recent efforts improve camouflage perception through efficient global--local refinement, Transformer-based contextual modeling, spatial--frequency collaboration, cross-scale feature fusion with knowledge distillation, and bio-inspired multi-cue perception~\citep{hu2024prnet,sun2025utnet,zhao2025sfcnet,cai2026cffkdnet,yan2026msinet}. Nevertheless, conventional COD methods generally detect all potential camouflaged regions and cannot explicitly specify the target of interest.
+
+Building upon COD, Referring Camouflaged Object Detection (Ref-COD) extends the task by introducing external references to identify designated camouflaged targets. Existing methods exploit salient reference images or semantic knowledge to provide target-specific guidance~\citep{zhang2025refcod,cheng2023mlkg}. Representative approaches include visual-reference transfer in R2CNet~\citep{zhang2025refcod}, uncertainty-aware interaction in UAT~\citep{wu2025uat}, reference-prompted adaptation in RPMA~\citep{liu2024rpma}, and multimodal knowledge guidance in MLKG~\citep{cheng2023mlkg}. Recent studies further explore co-saliency discovery and evidential decoding~\citep{gupta2025circod,wang2026evircod}. These methods demonstrate the effectiveness of external references in reducing target ambiguity in complex camouflage scenes.
+
+However, despite these advances, two critical challenges remain. First, \textcolor{red}{reference guidance based mainly on foreground semantics can be insufficiently discriminative in complex camouflage scenes.} As illustrated in Fig.~\ref{fig:paradigm}(a), many visual-reference methods construct reference guidance mainly from foreground-dominated representations and inject it into camouflage features through implicit feature-level interaction. Such guidance primarily describes what the designated target resembles, but provides limited exclusion cues for distinguishing target-like background regions. Moreover, uncertain foreground regions may contaminate the reference semantics and further reduce the reliability of the guidance. Consequently, in camouflage scenes where targets and backgrounds are visually similar, foreground-oriented guidance may respond strongly to both true targets and visually similar distractors. Furthermore, implicit feature-level interaction lacks an explicit mechanism for selectively enhancing reference-consistent regions while suppressing reference-irrelevant responses.
+
+Second, \textcolor{red}{although adaptive prompting and progressive refinement have been explored, using discrepancies between reference guidance and intermediate predictions to update prompts remains insufficiently investigated in Ref-COD.} Appearance and background differences between salient references and camouflage queries may make the initial guidance incomplete or spatially biased, leaving missed target regions or redundant background responses. However, \textcolor{red}{methods that focus on reference feature transfer or initial prompt construction do not explicitly convert these discrepancies into corrective prompts.} Consequently, \textcolor{red}{unresolved segmentation errors may persist after initial decoding.}
+
+\begin{figure}[pos=t,abovecap=2pt,belowcap=0pt]
+    \centering
+    \includegraphics[width=1.0\linewidth]{Fig.1}
+    \caption{\textcolor{red}{Paradigm comparison between conventional Ref-COD methods and DEPC-SAM2. (a) Feature fusion in most conventional Ref-COD methods. (b) Proposed prompt-driven progressive segmentation with dual-evidence reference modeling and prior-guided prompt correction.}}
+    \label{fig:paradigm}
+    \vspace{-3mm}
+\end{figure}
+
+\textcolor{red}{To address these issues, we propose DEPC-SAM2, a Dual-Evidence Prompt Correction framework based on SAM2. As illustrated in Fig.~\ref{fig:paradigm}(b), the framework couples regional foreground and background reference evidence with prompt correction driven by disagreement between an explicit referring prior and the coarse prediction. This design uses reference evidence to support both initial segmentation and subsequent correction in the SAM2 prompt space.}
+
+To improve the discriminability and controllability of reference guidance, we design a Dual-Evidence Semantic Prompt Generator (DESPG). Unlike foreground-oriented reference modeling, DESPG jointly exploits foreground and background evidence from multiple salient references and performs explicit contrastive semantic matching with camouflage features. In this manner, reference-related regions are selectively enhanced while reference-irrelevant responses are suppressed. The resulting semantic evidence is further transformed into an enhanced camouflage feature, structured visual prompts, and an explicit reference-derived prior, providing complementary guidance for subsequent SAM2 segmentation.
+
+For progressive segmentation correction, reference prompt semantics are first transferred to the camouflage prompt to strengthen the initial target-specific condition. The resulting coarse prediction is then compared with the reference-derived prior to identify their inconsistencies. Regions supported by the prior but missed by the coarse prediction provide positive correction cues, whereas coarse foreground responses unsupported by the prior provide negative correction cues. These conflicts are transformed into structured corrective prompts and fed back into the shared SAM2 decoder for re-decoding, allowing missed target regions to be recovered and redundant background responses to be suppressed. We integrate this calibration-and-correction process into a Conflict-Guided Prompt Correction Decoder (CGPCD), so that the prompt condition used for the final decoding stage is adjusted according to the intermediate segmentation state.
+
+In addition, we introduce a Multi-Expert Front-end Recalibration (MEFR) module before SAM2 feature encoding. Camouflaged targets often contain weak textures, indistinct contours, and subtle high-frequency variations that may be attenuated during hierarchical encoding. MEFR adaptively integrates local, contextual, and high-frequency cues to preserve informative camouflage evidence and provide more reliable representations for subsequent reference matching and prompt-driven segmentation.
+
+The main contributions of this paper are summarized as follows:
+
+\begin{itemize}
+    \item \textcolor{red}{We propose DEPC-SAM2, a Dual-Evidence Prompt Correction framework for Ref-COD, which couples regional foreground and background evidence with conflict modeling between the referring prior and coarse prediction to update SAM2 prompts, supporting both initial segmentation and subsequent correction.}
+
+\item \textcolor{red}{We design a Dual-Evidence Semantic Prompt Generator (DESPG) that constructs foreground and background regional prototype banks from conservatively selected regions of $K$ salient references. Contrastive matching in a unified SAM2 feature space produces enhanced query features, structured initial prompts, and an explicit referring prior.}
+
+\item \textcolor{red}{We construct a Conflict-Guided Prompt Correction Decoder (CGPCD) that calibrates query prompts with reference semantics and converts directional disagreement between the referring prior and coarse prediction into positive and negative correction points. These points, together with a refined mask and box, update the prompt condition for a second pass through the shared SAM2 decoder.}
+
+    \item We introduce a Multi-Expert Front-end Recalibration (MEFR) module that adaptively integrates local, contextual, and high-frequency cues before SAM2 encoding, preserving weak camouflage evidence for subsequent semantic matching and segmentation.
+\end{itemize}
+
+
+\section{Related work}
+
+\subsection{Camouflaged object detection}
+
+In recent years, Camouflaged Object Detection (COD) has been extensively studied to address the low foreground--background contrast, weak boundaries, and severe appearance ambiguity of camouflaged objects~\citep{fan2020camouflaged,mei2021camouflaged,pang2022zoom,pang2024zoomnext}. Existing methods relevant to this work can be broadly summarized into three categories according to their primary modeling strategies.
+
+The first category focuses on discriminative feature representation. Since camouflaged targets often exhibit weak responses that are easily overwhelmed by surrounding backgrounds, these methods enhance foreground--background discrimination by exploiting contextual dependencies, multi-scale observations, or complementary feature domains. PFNet mines distraction regions to suppress misleading background responses~\citep{mei2021camouflaged}, while ZoomNet and ZoomNeXt employ mixed-scale observations to handle large variations in object size and appearance~\citep{pang2022zoom,pang2024zoomnext}. PRNet combines global localization perception with top-down local guidance refinement to balance efficient target localization and detailed segmentation~\citep{hu2024prnet}. UTNet strengthens contextual modeling through a UNet-like Transformer and progressive decoding, whereas SFCNet exploits collaborative spatial- and frequency-domain representations to improve camouflage discrimination~\citep{sun2025utnet,zhao2025sfcnet}. CFF-KDNet couples cross-scale feature fusion with multi-level knowledge distillation to alleviate sparse-positive and negative-interference issues in complex camouflage scenes~\citep{cai2026cffkdnet}. More recently, MSINet introduces a mantis-shrimp-inspired global--local perception framework that combines multi-resolution RGB and depth cues to strengthen target perception under severe appearance ambiguity~\citep{yan2026msinet}. Collectively, these studies demonstrate the effectiveness of efficient refinement, contextual modeling, cross-domain representation, and complementary visual cues for improving camouflage perception.
+
+The second category emphasizes structure-aware localization and refinement. Camouflaged objects usually present indistinct contours, fragmented regions, and irregular internal structures, motivating the introduction of complementary structural cues for target recovery. Boundary-guided methods exploit contour information to strengthen foreground separation and boundary localization~\citep{sun2022boundary,zhu2022bsanet}. ESNet incorporates skeleton information to model the internal topology of camouflaged objects, while PEMF-Net progressively integrates edge semantics with multi-scale contextual features for structural refinement~\citep{ren2025esnet,wang2026pemfnet}. These approaches highlight the value of boundary and structural priors for recovering objects with ambiguous contours, although the reliability of such cues may decrease in scenes with extremely weak boundaries or severe background interference.
+
+The third category adapts foundation segmentation models to camouflage scenes. Benefiting from large-scale pretraining, SAM and SAM2 provide strong visual priors and transferability~\citep{kirillov2023segment,ravi2025sam2}.SAM-Adapter~\citep{chen2023samadapter} and SAM2-Adapter~\citep{chen2024sam2adapter} introduce lightweight adaptation mechanisms to transfer generic segmentation knowledge to COD. DSAM and DepthSAM incorporate depth or geometric information, while COD-SAM develops a camouflage-oriented SAM framework~\citep{yu2024exploring,han2026depthsam,gao2025codsam}. Recent studies further investigate adaptive prompt refinement, test-time optimization, and multimodal guidance to improve the applicability of foundation models to complex camouflage scenes~\citep{chen2025adaptiveprompt,yu2025samttt,ren2025mmsam}. These methods significantly strengthen representation capacity and generalization, but generic segmentation priors do not explicitly specify which camouflaged target should be segmented when multiple candidate regions coexist.
+
+Despite their different technical motivations, conventional COD methods are generally designed for category-agnostic camouflage localization rather than designated-target segmentation. Their predictions therefore rely primarily on visual information within the query image and lack explicit target-specific constraints. This limitation motivates Referring Camouflaged Object Detection (Ref-COD), which introduces external reference information to guide the segmentation of designated camouflaged targets.
+
+\subsection{Referring camouflaged object detection}
+
+Referring Camouflaged Object Detection (Ref-COD) extends conventional COD by introducing external reference information to segment designated camouflaged targets. Existing studies mainly exploit semantic knowledge or salient visual references to provide target-specific guidance.
+
+One line of research employs high-level semantic knowledge to alleviate target ambiguity. MLKG utilizes multi-level knowledge generated by multimodal large models to jointly support object perception and camouflage scene understanding~\citep{cheng2023mlkg}. Such semantic information provides useful category-level reasoning and contextual cues, but usually offers limited spatial correspondence with the designated target. Another dominant direction, therefore, relies on salient visual references, which provide more direct appearance and localization cues for target-specific segmentation. R2CNet establishes a dual-branch visual-reference framework and transfers category-consistent representations from salient reference images to camouflaged queries~\citep{zhang2025refcod}. UAT introduces Transformer-based interaction and uncertainty modeling to suppress ambiguous responses during cross-image association~\citep{wu2025uat}, while RPMA adapts a generic segmentation model to Ref-COD through reference prompts, lightweight adapters, and dynamic convolution~\citep{liu2024rpma}. These methods establish the basic visual-reference paradigm of extracting target-related semantics from salient references and transferring them to camouflage queries.
+
+Recent studies further improve reference representation and cross-image interaction. CIRCOD introduces co-saliency-inspired reference discovery to strengthen target localization~\citep{gupta2025circod}. EviRCOD employs evidential probabilistic decoding to improve prediction reliability under uncertain reference guidance~\citep{wang2026evircod}. RFMNet develops flexible aggregation of multi-context reference features, whereas RefOnce distills category-level reference semantics into a prototype memory to remove the need for reference images during inference~\citep{wen2025rfmnet,wu2025refonce}. MINet further focuses on scale discrepancies between referring and camouflaged objects through multiscale interaction and cross-scale aggregation~\citep{wang2026minet}. These advances demonstrate the effectiveness of salient references for reducing semantic ambiguity and improving designated-target localization.
+
+\textcolor{red}{Representative Ref-COD methods differ in how reference semantics are represented and transferred to camouflage queries. R2CNet exploits visual reference transfer, while UAT introduces uncertainty modeling during cross-image interaction~\citep{zhang2025refcod,wu2025uat}. RPMA incorporates reference prompts and model adaptation~\citep{liu2024rpma}, whereas RFMNet and MINet emphasize contextual aggregation and interaction across scales~\citep{wen2025rfmnet,wang2026minet}. CIRCOD and EviRCOD further investigate co-saliency discovery and prediction reliability~\citep{gupta2025circod,wang2026evircod}. These methods provide effective reference guidance through different interaction and refinement strategies. In comparison, DEPC-SAM2 explicitly constructs separate foreground and background regional evidence from multiple references. Their contrastive matching enhances query features, suppresses distracting background responses, and generates both initial prompts and a referring prior. The distinction lies in the joint organization of target supporting evidence and background exclusion evidence for SAM2 segmentation.}
+
+\textcolor{red}{Prototype learning and similarity priors have been extensively studied in few-shot segmentation. PANet constructs foreground and background prototypes through masked average pooling and classifies query pixels by prototype matching~\citep{wang2019panet}. PFENet generates a spatial prior from dense support--query correlations~\citep{tian2022pfenet}, while ASGNet extracts multiple prototypes through superpixel-guided clustering and allocates them to query features~\citep{li2021asgnet}. BAM explicitly identifies base-class regions that should be excluded from novel-class predictions~\citep{lang2022bam}. These studies establish relevant foundations for prototype representation, prior generation, and exclusion modeling. DESPG builds on these principles and organizes conservatively selected regional foreground and background evidence into query feature modulation, initial prompts, and a referring prior for subsequent correction.}
+
+\textcolor{red}{Reference-guided SAM segmentation also has established links to semantic prompting and repeated decoding. PerSAM selects positive and negative location prompts from reference similarity and refines masks through cascaded decoding using predicted masks and boxes~\citep{zhang2024persam}. Matcher generates prompt groups from dense feature correspondences and selects mask proposals through instance-level matching~\citep{liu2024matcher}. RPMA introduces reference prompts for model adaptation, while MM-SAM uses visual and language prompts for camouflage segmentation~\citep{liu2024rpma,ren2025mmsam}. DEPC-SAM2 uses directional disagreement between a prior constructed from foreground and background evidence and the coarse prediction to select correction points. Together with the refined mask and box, these points update the shared SAM2 decoder's prompt condition. The distinction lies in coupling regional reference evidence with explicit conflict modeling within Ref-COD, rather than in prompting or repeated decoding alone.}
+
+
+\section{Proposed method}
+\label{sec:method}
+
+\subsection{Overall architecture}
+\label{subsec:overall}
+
+The overall architecture of the proposed Dual-Evidence Prompt Correction framework, termed DEPC-SAM2, is illustrated in Fig.~\ref{fig:overall}. Given a camouflaged query image $I_c$ and $K$ salient reference images $\{I_r^k\}_{k=1}^{K}$, the objective of Ref-COD is to segment the camouflaged target that is semantically consistent with the designated reference objects. DEPC-SAM2 consists of two main components: a Dual-Evidence Semantic Prompt Generator (DESPG) and a Conflict-Guided Prompt Correction Decoder (CGPCD).
+
+DESPG first maps the reference and camouflage images into a unified SAM2 feature space and constructs foreground and background reference prototypes from reliable regions. Foreground–background contrastive matching is then performed to generate the enhanced camouflage feature $F_e$, the reference-derived prior $P$, and structured reference/camouflage prompts $P_r$ and $P_c$. Subsequently, CGPCD transfers reference prompt semantics to the camouflage prompt through the Reference Prompt Calibration Module (RPCM) and performs the first SAM2 decoding to obtain a coarse mask $C$. Finally, the Prior–Coarse Refinement Prompt Builder (PCRB) models the discrepancy between $P$ and $C$ and converts the resulting conflicts into a correction prompt $P_{corr}$, which drives a second pass through the shared SAM2 mask decoder. In this manner, reference information is first expressed as semantic evidence and structured prompts, after which the prompt condition is adjusted once using the intermediate segmentation state.
+
+\begin{figure*}[width=\textwidth,pos=t,abovecap=2pt,belowcap=0pt]
+    \centering
+    \includegraphics[width=\linewidth]{Fig.2.pdf}
+    \caption{Overall framework of the proposed DEPC-SAM2. which comprises two main components: the Dual-Evidence Semantic
+Prompt Generator(DESPG) and the Conflict-Guided Prompt Correction Decoder(CGPCD).}
+    \label{fig:overall}
+    \vspace{-3mm}
+\end{figure*}
+
+
+\subsection{Dual-evidence semantic prompt generator}
+\label{subsec:despg}
+
+The Dual-Evidence Semantic Prompt Generator is designed to construct reliable reference semantics and provide precise and controllable guidance before SAM2 decoding. \textcolor{red}{Masked prototype pooling and similarity matching follow established principles in few-shot segmentation~\citep{wang2019panet,tian2022pfenet}. To address target--background ambiguity in Ref-COD, DESPG constructs foreground and background regional prototype banks from conservatively selected regions of $K$ salient references. Their contrastive responses jointly support query feature enhancement, structured prompt generation, and a referring prior that is retained for subsequent correction.}
+
+\subsubsection{Dual-evidence reference construction}
+\label{subsubsec:reference_construction}
+
+Camouflaged objects generally exhibit weak contours, subtle textures, and limited high-frequency responses. These cues may be attenuated by the hierarchical tokenization and downsampling operations of the SAM2 image encoder. To preserve informative visual cues before semantic encoding, we introduce a shared Multi-Expert Front-end Recalibration (MEFR) module, as shown in Fig.~\ref{fig:mefr}.
+
+\begin{figure}[pos=htbp, abovecap=2pt,belowcap=0pt]
+    \centering
+    \includegraphics[width=\linewidth]{Fig.3.pdf}
+    \caption{Architecture of the Multi-Expert Front-end Recalibration (MEFR) module.}
+    \label{fig:mefr}
+    \vspace{-3mm}
+\end{figure}
+
+\textcolor{red}{Given an input image $I$, the stem resizes it to the internal resolution and applies two $3\times3$ convolutions, each followed by batch normalization (BN) and ReLU, to obtain $F_0$. Three parallel experts extract local, contextual, and high-frequency features. The local expert applies a $3\times3$ depthwise convolution followed by BN and ReLU, and a $1\times1$ convolution followed by BN and GELU. The contextual expert applies a $3\times3$ depthwise convolution with dilation 3 and a $7\times7$ depthwise convolution, each followed by BN and ReLU, followed by a $1\times1$ convolution, BN, and GELU. The high-frequency expert subtracts a low-frequency reconstruction, obtained by $2\times2$ average pooling with stride 2 and bilinear upsampling, from $F_0$. The residual is processed by the same layer sequence as the local expert, with independent parameters. All three experts preserve the feature dimensions. A gating network applies softmax across the experts to obtain spatially varying fusion weights. The fused response is then mapped into a bounded image-space residual:}
+\begin{equation}
+\begin{cases}
+F_0=\mathrm{Stem}(I),\\
+E_j=\mathrm{Expert}_j(F_0),\quad j=1,2,3,\\
+[\varepsilon_1,\varepsilon_2,\varepsilon_3]
+=\mathrm{Softmax}\!\bigl(\mathrm{Gating}(F_0)\bigr),\\
+F_m=\sum_{j=1}^{3}\varepsilon_jE_j,\\
+\textcolor{red}{\Delta I=\tanh\!\bigl(\mathcal{U}_{I}(\mathrm{Conv}(F_0+\alpha F_m))\bigr),}\\
+\widetilde I=I+\lambda\Delta I,
+\end{cases}
+\label{eq:mefr1}
+\end{equation}
+where $\alpha$ and $\lambda$ are learnable coefficients that control the fused expert response and the image-space residual, respectively. \textcolor{red}{$\mathrm{Conv}$ denotes a $1\times1$ projection to three image channels, and $\mathcal{U}_{I}$ denotes bilinear resizing to the spatial size of $I$.} The same MEFR parameters are shared by the reference and camouflage branches.
+
+
+The recalibrated images are subsequently encoded by the same frozen SAM2 image encoder.\textcolor{red}{Reference masks are directly provided by R2C7K, while reference semantic modeling is performed in the SAM2 feature space.} To reduce foreground–background contamination near uncertain boundaries, conservative foreground and background regions are extracted through erosion and dilation, respectively. Each reference feature is then divided into $J$ regular regions $\{\Omega_j\}_{j=1}^{J}$, and masked average pooling is performed within each region to construct the foreground and background prototype banks:
+\begin{equation}
+\begin{cases}
+F_r^k=\Phi_{img}(\widetilde I_r^k),\quad k=1,\ldots,K,\\
+F_c=\Phi_{img}(\widetilde I_c),\\
+M_{fg}^k=\mathrm{Erode}(M_r^k),\\
+M_{bg}^k=1-\mathrm{Dilate}(M_r^k),\\
+\mathbf V_q=
+\left\{
+\dfrac{\sum_{i\in\Omega_j}F_r^{k,(i)}M_q^{k,(i)}}
+{\sum_{i\in\Omega_j}M_q^{k,(i)}+\epsilon}
+\right\}_{k,j},\\
+q\in\{fg,bg\},
+\end{cases}
+\label{eq:reference_construction2}
+\end{equation}
+where $\Phi_{img}(\cdot)$ denotes the SAM2 image encoder, $M_r^k$ is the dataset-provided mask of reference $k$, and $\epsilon>0$ is a small constant for numerical stability. Before prototype construction, $M_{fg}^k$ and $M_{bg}^k$ are resized to the spatial resolution of $F_r^k$; for simplicity, the same symbols are retained after resizing. Only regions with valid foreground or background support are retained in the corresponding prototype bank, where $q\in\{fg,bg\}$, $k=1,\ldots,K$, and $j=1,\ldots,J$. 
+$\mathbf{V}_{fg}$ represents target-related reference semantics, whereas $\mathbf{V}_{bg}$ \textcolor{red}{characterizes reference background evidence extracted from conservatively selected non-foreground regions. Such selection reduces boundary contamination but cannot guarantee semantic reliability across different scenes.} Compared with a single global foreground representation, the two regional prototype banks preserve appearance diversity across the $K$ references and provide complementary evidence for subsequent semantic matching. For compactness, the $K$ reference features are collectively denoted by $F_r$ in Fig.~\ref{fig:overall}.
+
+\subsubsection{Semantic matching and selective guidance}
+\label{subsubsec:semantic_matching}
+
+Under reference guidance, accurately enhancing target-related camouflage regions while suppressing visually similar background responses is essential for Ref-COD. We therefore perform foreground--background contrastive semantic matching between the camouflage feature $F_c$ and the two reference prototype banks. Following the ``Norm\&Cos'' operations in Fig.~\ref{fig:overall}, each camouflage token and prototype is first normalized and then compared using cosine similarity. The prototype-wise responses are smoothly aggregated using the standard log-sum-exp operator $\mathrm{LSE}_{\rho}(\cdot)$. The resulting contrastive response is further used for positive modulation, negative suppression, feature enhancement, and prior generation:
+\begin{equation}
+\begin{cases}
+S_q^{(i)}
+=\mathrm{LSE}_{\rho,\mathbf v\in\mathbf V_q}
+\!\left(
+\dfrac{(F_c^{(i)})^{\top}\mathbf v}
+{\|F_c^{(i)}\|_2\,\|\mathbf v\|_2}
+\right),\\
+q\in\{fg,bg\},\\
+S=S_{fg}-\lambda_{bg}S_{bg},\\
+S^{+}=\max(S,0),\qquad S^{-}=\max(-S,0),\\
+g_q=\mathrm{GAP}(\mathbf V_q),\qquad q\in\{fg,bg\},\\
+F_e=F_c+\alpha F_c\odot S^{+}\odot g_{fg}
+-\beta F_c\odot S^{-}\odot g_{bg},\\
+L_P=\mathrm{Conv}_{3\times3}\!\left(\mathrm{Cat}[S_{fg},S_{bg},S]\right),\\
+P=\sigma(L_P),
+\end{cases}
+\label{eq:semantic_guidance}
+\end{equation}
+where $i$ indexes the spatial locations of $F_c$, $\mathrm{LSE}_{\rho}(\{z_m\})=\rho^{-1}\log\sum_m\exp(\rho z_m)$ denotes smooth log-sum-exp aggregation, and $\lambda_{bg}$ \textcolor{red}{is a learnable scalar controlling the contribution of background evidence. A larger $\rho$ concentrates the aggregation on the highest prototype similarities, whereas a smaller $\rho$ allows broader contributions from the prototype bank. Setting $\lambda_{bg}=0$ yields $S=S_{fg}$, removing explicit background subtraction from the contrastive response while retaining $S_{bg}$ in the prior predictor.} Here, $\mathrm{GAP}(\mathbf V_q)$ averages the valid prototypes in $\mathbf V_q$. $\alpha$ and $\beta$ are learnable weights controlling positive modulation and negative suppression, respectively, and $\odot$ denotes element-wise multiplication with broadcasting when required. The enhanced feature $F_e$ provides feature-level guidance, while $P$ preserves the spatial referring relationship established by dual-evidence matching and serves as the explicit reference state for subsequent prompt correction. \textcolor{red}{Background prototypes provide reference-conditioned exclusion cues without assuming background correspondence between reference and camouflage images.}
+
+\begin{figure}[pos=t,abovecap=2pt,belowcap=0pt]
+    \centering
+    \includegraphics[width=1.0\linewidth]{Fig.8.pdf}
+    \caption{Intermediate visualization of dual-evidence semantic matching in DESPG. (a) Camouflaged image; (b) ground-truth overlay; (c) foreground similarity $S_{fg}$; (d) background similarity $S_{bg}$; (e) contrastive response $S$; and (f) reference-derived prior $P$.}
+    \label{fig:despg_visualization}
+    \vspace{-3mm}
+\end{figure}
+
+To provide an intuitive understanding of the dual-evidence semantic matching process, Fig.~\ref{fig:despg_visualization} visualizes representative intermediate responses generated by DESPG. As shown in Fig.~\ref{fig:despg_visualization}(c), the foreground similarity $S_{fg}$ highlights regions that are semantically consistent with the designated target, but visually similar background regions may also produce relatively strong responses. In contrast, the background similarity $S_{bg}$ in Fig.~\ref{fig:despg_visualization}(d) provides complementary exclusion evidence for reference-irrelevant regions. By contrasting the foreground and background responses, the resulting map $S$ in Fig.~\ref{fig:despg_visualization}(e) suppresses ambiguous background activations while preserving target-related regions. Consequently, the reference-derived prior $P$ in Fig.~\ref{fig:despg_visualization}(f) becomes more concentrated on the designated camouflaged target and exhibits stronger spatial consistency with the ground-truth overlay in Fig.~\ref{fig:despg_visualization}(b). These visualizations qualitatively demonstrate the complementary roles of foreground and background evidence in constructing a more discriminative spatial referring state.
+
+
+\subsubsection{SAM2 prompt generator}
+\label{subsubsec:spg}
+
+We further design a SAM2 Prompt Generator (SPG) to transform the reference and camouflage features into structured visual prompts that can directly drive SAM2 decoding. Importantly, the SOD masks are used for reliable dual-evidence construction and auxiliary reference supervision during training, but they are not directly adopted as SAM2 prompts. The camouflage-branch prompt generation is summarized in Algorithm~\ref{alg:spg}; the reference prompts are generated using the same procedure by replacing $F_e$ with $F_r^k$.
+
+\begin{algorithm}[t]
+    \caption{SAM2 Prompt Generator (Camouflage Branch)}
+    \label{alg:spg}
+    \begin{algorithmic}
+        \Require Enhanced camouflage feature $F_e\in\mathbb{R}^{C\times H\times W}$
+        \Ensure SAM2 prompt $P_c=\{p_c,b_c,\widehat{m}_c\}$
+
+        \State \textbf{Step 1: Channel Aggregation}
+        \State Compute the single-channel response map:
+        \Statex \hfill
+        $\displaystyle
+        A(x,y)=\frac{1}{C}\sum_{c=1}^{C}F_e(c,x,y)
+        $
+        \hfill\mbox{}
+
+        \State \textbf{Step 2: Mask Normalization}
+        \State Normalize $A$ to obtain the mask prompt:
+        \Statex \hfill
+        $\displaystyle
+        \widehat{m}_c(x,y)=
+        \frac{A(x,y)-\min(A)}
+        {\max(A)-\min(A)+\epsilon}
+        $
+        \hfill\mbox{}
+
+        \State \textbf{Step 3: Binary Region Extraction}
+        \State Extract the confident region using a mask threshold of $0.5$:
+        \Statex \hfill
+        $\displaystyle
+        B_c(x,y)=
+        \begin{cases}
+            1, & \widehat{m}_c(x,y)>0.5,\\
+            0, & \mathrm{otherwise}
+        \end{cases}
+        $
+        \hfill\mbox{}
+
+        \State \textbf{Step 4: Point Prompt Selection}
+        \State Select the Top-3 positions from $\widehat{m}_c$:
+        \Statex \hfill
+        $\displaystyle
+        p_c=\{(x_j,y_j)\}_{j=1}^{3}
+        $
+        \hfill\mbox{}
+
+        \State \textbf{Step 5: Box Prompt Generation}
+        \State Compute the compact bounding box from the confident region and point locations:
+        \Statex \hfill
+        $\displaystyle
+        b_c=\mathrm{BBox}\!\left(\mathrm{supp}(B_c)\cup p_c\right)
+        $
+        \hfill\mbox{}
+
+        \State \Return $\{p_c,b_c,\widehat{m}_c\}$
+    \end{algorithmic}
+\end{algorithm}
+
+Accordingly, the reference and camouflage prompts are written as
+\begin{equation}
+\begin{cases}
+P_r=\{\mathrm{SPG}(F_r^k)\}_{k=1}^{K},\\
+P_c=\mathrm{SPG}(F_e).
+\end{cases}
+\label{eq:spg}
+\end{equation}
+DESPG finally outputs $F_e$, $P$, $P_r$, and $P_c$, thereby providing feature-level, prior-level, and prompt-level guidance for subsequent segmentation.
+
+
+\subsection{Conflict-guided prompt correction decoder}
+\label{subsec:cgpcd}
+
+After obtaining the enhanced camouflage feature, reference-derived prior, and structured prompts, we construct a Conflict-Guided Prompt Correction Decoder. Centered on prompt-driven SAM2 segmentation, CGPCD first transfers reference semantics into the camouflage prompt to strengthen the initial prompt condition. It then performs a coarse decoding stage and explicitly examines the discrepancy between the reference-derived prior and the coarse prediction. The resulting conflicts are converted into a structured correction prompt, which renews the referring constraint and drives a second pass through the shared SAM2 decoder.
+
+\subsubsection{Reference prompt calibration module}
+\label{subsubsec:rpcm}
+
+Although DESPG generates structured reference and camouflage prompts, the two prompt sets are derived from visually distinct images. Directly using the camouflage prompt may therefore provide insufficient target-specific constraints for the first decoding stage. To address this issue, we introduce a Reference Prompt Calibration Module (RPCM), as shown in Fig.~\ref{fig:rpcm}.
+
+\begin{figure}[pos=t,abovecap=2pt,belowcap=0pt]
+    \centering
+    \includegraphics[width=\linewidth]{Fig.4.pdf}
+    \caption{Architecture of the Reference Prompt Calibration Module (RPCM), which transfers reference semantics to the sparse and dense camouflage-prompt embeddings.}
+    \label{fig:rpcm}
+    \vspace{-3mm}
+\end{figure}
+The structured prompts are first encoded by the frozen SAM2 prompt encoder, which returns sparse token embeddings for the point/box prompts and a dense embedding for the mask prompt. For the $k$-th reference and the camouflage branch, we write
+\begin{equation}
+\begin{cases}
+(F_{r,s}^{p,k},F_{r,d}^{p,k})=\Phi_{prompt}(P_r^k),\\
+(F_{c,s}^{p},F_{c,d}^{p})=\Phi_{prompt}(P_c),
+\end{cases}
+\label{eq:prompt_encoding}
+\end{equation}
+where the subscripts $s$ and $d$ denote sparse and dense prompt embeddings, respectively.  
+\textcolor{red}{Omitting the batch dimension, $F_{r,s}^{p,k}\in\mathbb{R}^{N_r^k\times d_p}$ and $F_{c,s}^{p}\in\mathbb{R}^{N_c\times d_p}$, whereas $F_{r,d}^{p,k}$ and $F_{c,d}^{p}$ have size $d_p\times h_p\times w_p$. Here, $N_r^k$ and $N_c$ denote sparse token counts, and $d_p$ and $h_p\times w_p$ denote the embedding width and spatial size, respectively.} For compactness, Fig.~\ref{fig:overall} denotes the reference and camouflage prompt embeddings by $E_r^p$ and $E_c^p$, while Fig.~\ref{fig:rpcm} uses $F_r^p$ and $F_c^p$ to represent the dense reference and camouflage prompt features involved in the illustrated calibration path.
+
+As shown in Fig.~\ref{fig:rpcm}, the camouflage dense embedding provides the query, whereas each reference dense embedding provides the key and value. Because dense embeddings from different reference images are not spatially aligned, they are not averaged before attention; instead, reference-conditioned responses are computed independently and then aggregated. A channel gate $G_c$ further regulates the attended dense response. In parallel, the reference sparse tokens are summarized into a position-independent descriptor to calibrate the camouflage sparse tokens. The complete calibration and coarse decoding process is formulated as
+\begin{equation}
+\begin{cases}
+Q=\mathrm{CBR}(F_{c,d}^{p}),\\
+\textcolor{red}{\mathbf{K}^k,\mathbf{V}^k}=\mathrm{CBR}(F_{r,d}^{p,k}),\\
+F_{att}=\dfrac{1}{K}\displaystyle\sum_{k=1}^{K}\mathrm{CA}(Q,\textcolor{red}{\mathbf{K}^k},\textcolor{red}{\mathbf{V}^k}),\\
+G_c=\sigma\!\left(\mathrm{MLP}\!\left(
+\mathrm{Cat}[\textcolor{red}{\mathrm{GAP}}(F_{att}),\textcolor{red}{\mathrm{GMP}}(F_{att})]\right)\right),\\
+F_{Cal,d}^{p}=F_{c,d}^{p}+\mathrm{CBR}(F_{att}\odot G_c),\\
+z_r=\dfrac{1}{K}\displaystyle\sum_{k=1}^{K}\mathrm{MeanTok}(F_{r,s}^{p,k}),\\
+G_s=\sigma\!\left(\mathrm{MLP}_s(z_r)\right),\\
+F_{Cal,s}^{p}=F_{c,s}^{p}+F_{c,s}^{p}\odot G_s,\\
+L_c=\Phi_{mask}(F_e,F_{Cal,s}^{p},F_{Cal,d}^{p}),\\
+C=\sigma(L_c),
+\end{cases}
+\label{eq:rpcm2}
+\end{equation}
+
+where $\Phi_{prompt}(\cdot)$ denotes the frozen SAM2 prompt encoder, $\mathrm{CBR}(\cdot)$ denotes the feature-alignment mapping, and $\mathrm{CA}(\cdot)$ denotes multi-head cross-attention. \textcolor{red}{Here, $K$ denotes the reference count, whereas $\mathbf{K}^k$ and $\mathbf{V}^k$ denote attention keys and values. $\mathrm{GAP}(\cdot)$ and $\mathrm{GMP}(\cdot)$ denote global spatial average and max pooling, respectively.} $\mathrm{MeanTok}(\cdot)$ averages along the sparse token dimension, and the channel-wise gate $G_s$ is broadcast to all camouflage sparse tokens. \textcolor{red}{The calibrated sparse and dense embeddings retain sizes $N_c\times d_p$ and $d_p\times h_p\times w_p$, respectively.} For clarity, Fig.~\ref{fig:rpcm} depicts the dense interaction with one reference, while the same operation is applied to all $K$ references before response averaging. The calibrated sparse and dense embeddings jointly form the reference-conditioned prompt used by the first SAM2 decoding stage. Although RPCM improves the target consistency of the initial prompt, the resulting coarse mask may still contain missed target regions or redundant background responses and is therefore further processed by PCRB.
+
+
+\subsubsection{Prior-coarse refinement prompt builder}
+\label{subsubsec:pcrb}
+
+After obtaining the reference-derived prior $P$ and coarse mask $C$, we construct a Prior-Coarse Refinement Prompt Builder (PCRB) to model their complementary information and convert their discrepancies into updated prompt constraints. As shown in Fig.~\ref{fig:pcrb}, PCRB consists of a dual-state interaction branch, a local-context refinement branch, and a correction prompt generation branch.
+
+\begin{figure*}[width=\textwidth,pos=t,align=\raggedright,abovecap=2pt,belowcap=0pt]
+    {\centering
+    \includegraphics[width=1.0\linewidth]{Fig.5.pdf}
+    \par}
+    \caption{Architecture of the Prior-Coarse Refinement Prompt Builder (PCRB).}
+    \label{fig:pcrb}
+    \vspace{-3mm}
+\end{figure*}
+
+First, the enhanced camouflage feature $F_e$ is aligned and split into the prior-state feature $F_P$ and the coarse-state feature $F_C$. Before concatenation, $P$ and $C$ are resized to the spatial resolution of the feature states when necessary; for notation consistency with Fig.~\ref{fig:pcrb}, the same symbols are retained after resizing. 
+\textcolor{red}{Denoting the aligned spatial size by $h_s\times w_s$, the state features satisfy $F_P,F_C\in\mathbb{R}^{d_s\times h_s\times w_s}$, while $P,C\in\mathbb{R}^{1\times h_s\times w_s}$, where $d_s$ is the state-feature width.} The aligned maps are injected into their corresponding states to obtain $U_P$ and $U_C$. Their absolute discrepancy $D$ is then used to generate the gate $V$, which controls bidirectional information transfer:
+\begin{equation}
+\left\{
+\begin{aligned}
+&F_a=\operatorname{Conv}_1(F_e),\\
+&[F_P,F_C]=\operatorname{Split}(F_a),\\
+&U_P=\operatorname{Conv}(\operatorname{Cat}[F_P,P]),\\
+&U_C=\operatorname{Conv}(\operatorname{Cat}[F_C,C]),\\
+&D=|P-C|,\\
+&V=\sigma\left(\operatorname{Conv}(\operatorname{Cat}[U_P,U_C,D])\right),\\
+&F^{*}=C_1\left[
+U_P+V\odot C_1(U_C),\,
+U_C+(1-V)\odot C_1(U_P)
+\right].
+\end{aligned}
+\right.
+\label{eq:pcrb_fusion}
+\end{equation}
+For compactness, $C_1(\cdot)$ in Eq.~\eqref{eq:pcrb_fusion} denotes the Conv1 ($1\times1$ convolution) shown in Fig.~\ref{fig:pcrb}; its bracketed arguments are concatenated before projection. Through this interaction, the prior state compensates for target regions missed by the coarse prediction, while the coarse state provides segmentation evidence that can correct spatially biased prior responses.
+
+The local-context refinement branch further improves the representation of uncertain regions. A local depth-wise convolution and a dilated contextual depth-wise convolution are applied to $F^{*}$ to capture fine-grained details and broader contextual dependencies, respectively. Their responses are spatially calibrated by channel-wise average and maximum pooling, and the two calibrated branches are fused by element-wise addition before the FNN. The residual correction logits are then predicted from the refined feature:
+\begin{equation}
+\begin{cases}
+D_1=\mathrm{DWConv}_{3\times3}(F^{*}),\\
+D_2=\mathrm{DWConv}_{5\times5}^{d=2}(F^{*}),\\
+SA_a=\sigma\!\left(\mathrm{AP}(\mathrm{Cat}[D_1,D_2])\right),\\
+SA_m=\sigma\!\left(\mathrm{MP}(\mathrm{Cat}[D_1,D_2])\right),\\
+\textcolor{red}{F_{\mathrm{loc}}}=F^{*}+\mathrm{FNN}\!\left(
+D_1\odot SA_a+D_2\odot SA_m\right),\\
+\Delta L=\mathrm{Conv1}(\mathrm{Conv3}(\textcolor{red}{F_{\mathrm{loc}}})),\\
+L_{corr}=L_c+\gamma\Delta L+\eta L_P,\\
+C_{corr}=\sigma(L_{corr}),
+\end{cases}
+\label{eq:pcrb_refinement}
+\end{equation}
+
+where $D_1$ captures local structural details, while $D_2$ models broader contextual information. $\mathrm{FNN}(\cdot)$ denotes the feed-forward neural network shown in Fig.~\ref{fig:pcrb}. \textcolor{red}{$F_{\mathrm{loc}}$ denotes the locally refined PCRB feature, distinct from the reference features $F_r^k$ in DESPG. The channel-wise pooling operations produce $SA_a,SA_m\in\mathbb{R}^{1\times h_s\times w_s}$, while $L_c$, $\Delta L$, and $L_P$ share a common spatial resolution before summation.} $\mathrm{Conv3}(\cdot)$ denotes the $3\times3$ convolution shown in Fig.~\ref{fig:pcrb}, while $\gamma$ and $\eta$ control the contributions of residual correction and reference-derived prior information, respectively.
+
+Rather than directly treating $C_{corr}$ as the final output, PCRB converts the prior-coarse conflict into structured correction prompts. \textcolor{red}{The referring prior $P$ summarizes foreground and background reference evidence, whereas the coarse prediction $C$ represents the current segmentation state. Their disagreement determines the direction of prompt correction rather than directly serving as the final prediction.} \textcolor{red}{PCRB filters correction candidates by the directional probability difference between $P$ and $C$ before selecting points. The eligible candidates are ranked to construct the structured correction prompt:}
+\begin{equation}
+\begin{cases}
+\textcolor{red}{\Omega^{+}=\{(x,y):P(x,y)-C(x,y)>\tau\},}\\
+\textcolor{red}{\Omega^{-}=\{(x,y):C(x,y)-P(x,y)>\tau\},}\\
+\textcolor{red}{p_{corr}^{+}=\mathrm{TopK}_{\leq3}(R^{+};\Omega^{+}),}\\
+\textcolor{red}{p_{corr}^{-}=\mathrm{TopK}_{\leq3}(R^{-};\Omega^{-}),}\\
+\widehat m_{corr}=C_{corr},\\
+\textcolor{red}{R_b=\max[C_{corr},\mathbf{1}_{\Omega^{+}}\odot R^{+}],}\\
+\textcolor{red}{b_{corr}=\mathrm{BBox}\!\left(\mathrm{supp}(R_b>0.5)\right),}\\
+P_{corr}=\{p_{corr}^{+},p_{corr}^{-},b_{corr},\widehat m_{corr}\},
+\end{cases}
+\label{eq:correction_prompt}
+\end{equation}
+\textcolor{red}{where $R^{+}=P\odot(1-C)$ and $R^{-}=C\odot(1-P)$ denote the positive and negative correction scores, $\tau$ is a fixed probability-gap threshold, $\mathbf{1}_{\Omega^{+}}$ denotes the indicator of $\Omega^{+}$, and $\mathrm{TopK}_{\leq3}(R;\Omega)$ returns up to three highest-scoring locations in $\Omega$. When fewer than three candidates are available, only the eligible points are retained; an empty candidate set produces no point of that type. Rejected points are removed before prompt encoding. The corrected mask and box remain available when no correction points are selected, and the calibrated first-stage prompts are retained in Eq.~\eqref{eq:final_prediction}. Inaccurate priors or spatially concentrated responses can still yield unreliable or redundant guidance.}
+
+Finally, $P_{corr}$ is encoded by the same frozen SAM2 prompt encoder. Let $(F_{Cal,s}^{p},F_{Cal,d}^{p})$ denote the sparse and dense components of the calibrated prompt, and $(F_{corr,s}^{p},F_{corr,d}^{p})$ denote those of the correction prompt. The sparse tokens are concatenated, whereas the dense embeddings are added:
+\begin{equation}
+\begin{cases}
+(F_{corr,s}^{p},F_{corr,d}^{p})
+=\Phi_{prompt}(P_{corr}),\\
+F_{upd,s}^{p}
+=\mathrm{Cat}[F_{Cal,s}^{p},F_{corr,s}^{p}],\\
+F_{upd,d}^{p}
+=F_{Cal,d}^{p}+F_{corr,d}^{p},\\
+L_f=\Phi_{mask}(F_e,F_{upd,s}^{p},F_{upd,d}^{p}),\\
+\widehat Y=\sigma(L_f).
+\end{cases}
+\label{eq:final_prediction}
+\end{equation}
+
+\textcolor{red}{With $N_{corr}$ correction tokens, $F_{upd,s}^{p}\in\mathbb{R}^{(N_c+N_{corr})\times d_p}$, whereas $F_{upd,d}^{p}\in\mathbb{R}^{d_p\times h_p\times w_p}$.} The first and second decoding stages share the same $\Phi_{mask}$ parameters. Therefore, the final prediction is improved by renewing the prompt condition according to the intermediate segmentation conflict rather than by stacking an additional independent decoder.
+
+
+\subsection{Loss function}
+\label{subsec:loss}
+
+To jointly optimize the final prediction and intermediate reference-guided states, we adopt a hybrid segmentation loss composed of weighted binary cross-entropy and weighted IoU terms. In addition, one reference, indexed by $k_a\in\{1,\ldots,K\}$, is decoded by the shared SAM2 mask decoder for auxiliary supervision, while an edge loss is imposed on the corrected prediction. For compact notation, let $\{Z_i\}_{i=1}^{4}=\{\widehat Y,P,C,C_{corr}\}$ and $\{\omega_i\}_{i=1}^{4}=\{1,\lambda_P,\lambda_C,\lambda_{corr}\}$. The complete training objective is formulated as:
+\begin{equation}
+\begin{cases}
+\mathcal{L}_{seg}(X,Y)
+=\mathcal{L}_{BCE}^{w}(X,Y)+\mathcal{L}_{IoU}^{w}(X,Y),\\
+Y_r=\sigma\!\left(
+\Phi_{mask}(F_r^{k_a},F_{r,s}^{p,k_a},F_{r,d}^{p,k_a})\right),\\
+\mathcal{L}_{edge}
+=\mathcal{L}_{BCE}\!\left(
+\mathrm{Edge}(C_{corr}),\mathrm{Edge}(Y)\right),\\
+\mathcal{L}_{cam}
+=\sum_{i=1}^{4}\omega_i\mathcal{L}_{seg}(Z_i,Y),\\
+\mathcal{L}_{total}
+=\mathcal{L}_{cam}
++\lambda_r\mathcal{L}_{seg}(Y_r,M_r^{k_a})
++\lambda_e\mathcal{L}_{edge},
+\end{cases}
+\label{eq:total_loss}
+\end{equation}
+where $X\in[0,1]^{H\times W}$ denotes a predicted probability map and $Y\in\{0,1\}^{H\times W}$ denotes the corresponding binary mask. $\lambda_P$, $\lambda_C$, $\lambda_{corr}$, $\lambda_r$, and $\lambda_e$ balance the prior, coarse, correction, reference, and edge supervision terms, respectively. The prior term preserves the spatial referring relationship established by DESPG; the coarse and correction terms stabilize progressive decoding; the auxiliary reference term maintains target-related prompt semantics; and the edge term improves boundary sensitivity. The auxiliary reference prediction and edge supervision are used only during training and introduce no additional inference branches.
+
+\section{Experiments}
+
+\subsection{Experimental setup}
+
+\subsubsection{Datasets}
+
+Following the evaluation setting established by R2CNet and adopted in subsequent Ref-COD studies~\citep{zhang2025refcod,wu2025uat,liu2024rpma,wang2026minet}, we conduct all experiments on R2C7K, the benchmark constructed specifically for Ref-COD. R2C7K contains 6,615 images from 64 object categories and consists of a Camo subset with 5,015 camouflaged query images and a Ref subset with 1,600 salient reference images. The Camo subset is composed of 4,966 images selected from COD10K and 49 supplementary images from NC4K. Each category in the Ref subset contains 25 images, of which 20 are assigned to training and the remaining five to testing. The COD10K samples retain their original training/test partition, whereas the NC4K samples follow the split released with R2C7K. Consequently, the reference images used for testing do not overlap with the training reference pool. \textcolor{red}{Following the official split, the test set contains 1,830 Single-obj images and 157 Multi-obj images, with Overall comprising all 1,987 images.}
+\subsubsection{Evaluation metrics}
+
+Following the standard R2C7K evaluation protocol, we employ four widely used metrics: structure measure ($S_{\alpha}$)~\citep{fan2017structure}, adaptive E-measure ($E_{\phi}^{\mathrm{ad}}$)~\citep{fan2018enhanced}, weighted F-measure ($F_{\beta}^{\omega}$)~\citep{margolin2014evaluate}, and mean absolute error ($\mathcal{M}$). $S_{\alpha}$ evaluates object- and region-aware structural similarity, whereas $E_{\phi}^{\mathrm{ad}}$ jointly measures local pixel agreement and global image-level alignment using the adaptive threshold specified by the benchmark protocol. $F_{\beta}^{\omega}$ balances precision and recall with spatially varying error weights, and $\mathcal{M}$ calculates the mean pixel-wise absolute error. Higher $S_{\alpha}$, $E_{\phi}^{\mathrm{ad}}$, and $F_{\beta}^{\omega}$ values and a lower $\mathcal{M}$ value indicate better performance. \textcolor{red}{DEPC-SAM2 and all re-evaluated methods use the same R2C7K evaluation toolbox, with each metric computed per image and averaged over the corresponding evaluation set.}
+
+\subsubsection{Implementation details}
+DEPC-SAM2 is implemented in PyTorch~\citep{paszke2019pytorch} using SAM2.1 Hiera-L~\citep{ravi2025sam2}. The SAM2 image and prompt encoders are frozen, while its mask decoder and the proposed MEFR, DESPG, RPCM, and PCRB modules are jointly optimized. We train the model for 80 epochs on a single NVIDIA GeForce RTX 4090 GPU with a batch size of 2. AdamW~\citep{loshchilov2019adamw} is adopted with a weight decay of $1\times10^{-4}$. The initial learning rates are $1\times10^{-4}$ for the newly introduced modules and $1\times10^{-5}$ for the SAM2 mask decoder, and are reduced to $1\times10^{-7}$ using cosine annealing. Mixed-precision training and gradient clipping with a maximum norm of 0.5 are used for memory efficiency and stable optimization.
+
+\textcolor{red}{Unless otherwise specified, camouflage and reference images are resized to $512\times512$ for DEPC-SAM2.} Following the standard R2C7K 5-shot protocol~\citep{zhang2025refcod,wu2025uat,wang2026minet}, five same-category reference images are used for each query. During training, references are drawn only from the category-specific training pool; at test time, all five held-out references of the corresponding category are used. \textcolor{red}{To maintain a consistent reference-mask source with R2CNet and UAT~\citep{zhang2025refcod,wu2025uat}, we use the dataset-provided ICON masks for dual-evidence construction and auxiliary reference supervision in Eq.~\eqref{eq:total_loss}, without additional mask generation. Reference features, prototypes, and prompt embeddings are recomputed for each query without cross-query caching. The two SAM2 decoding stages share parameters and reuse the enhanced query feature.}
+
+For the training objective in Eq.~\eqref{eq:total_loss}, $\lambda_P$, $\lambda_C$, $\lambda_{corr}$, $\lambda_r$, and $\lambda_e$ are set to 0.20, 0.40, 0.05, 0.10, and 0.03, respectively, with an edge radius of 2. MEFR employs 24 channels and performs front-end recalibration at an internal resolution of $256\times256$; its coefficients $\alpha$ and $\lambda$ are initialized to 1.0 and $1\times10^{-3}$, respectively. In DESPG, $\lambda_{bg}$ is initialized to 0.6 \textcolor{red}{and jointly optimized with the other trainable parameters}, while $\alpha$ and $\beta$ are both initialized to 0.1. Semantic matching uses $\rho=10$ and a $2\times2$ regional partition, \textcolor{red}{and the three highest-response locations are selected as positive point prompts.} The safe foreground and background regions are constructed with $3\times3$ morphological operators. The residual calibration parameters in RPCM, together with $\gamma$ and $\eta$ in PCRB, are initialized to 0.1. \textcolor{red}{PCRB uses a fixed probability-gap threshold of $\tau=0.10$ and selects at most three positive and three negative correction points from the eligible locations. The threshold is applied directly to the probability difference without per-image normalization. For box extraction, responses in $R_b$ above 0.5 are used; if fewer than four locations satisfy this condition, the box is computed from up to 16 highest-response locations.} \textcolor{red}{The point budget balances spatial coverage against the inclusion of redundant or unreliable locations. Larger morphological kernels exclude wider boundary regions but may remove useful support from small or thin structures, whereas smaller kernels retain more support with potentially greater boundary contamination.}
+
+
+\subsection{Comparison with state-of-the-art methods}
+
+We compare DEPC-SAM2 with \textcolor{red}{25} representative methods on R2C7K. Following the taxonomy used in recent Ref-COD studies~\citep{wang2026minet}, the competitors are divided into three groups. COD-based methods are conventional COD networks extended with the reference branch introduced by R2CNet, including PFNet-Ref~\citep{mei2021camouflaged}, PreyNet-Ref~\citep{zhang2022preynet}, SINetV2-Ref~\citep{fan2022concealed}, BGNet-Ref~\citep{sun2022boundary}, ZoomNet-Ref~\citep{pang2022zoom}, BSANet-Ref~\citep{zhu2022bsanet}, DGNet-Ref~\citep{ji2023deep}, FSEL-Ref~\citep{sun2024fsel}, ZoomNeXt-Ref~\citep{pang2024zoomnext}, GLCONet-Ref~\citep{sun2025glconet}, \textcolor{red}{UTNet-Ref~\citep{sun2025utnet}, and SFCNet-Ref~\citep{zhao2025sfcnet}}. Dedicated Ref-COD methods include RPMA~\citep{liu2024rpma}, R2CNet~\citep{zhang2025refcod}, CIRCOD~\citep{gupta2025circod}, UAT~\citep{wu2025uat}, RFMNet~\citep{wen2025rfmnet}, RefOnce~\citep{wu2025refonce}, MINet~\citep{wang2026minet}, and EviRCOD~\citep{wang2026evircod}. We additionally compare with five SAM-based variants: SAM-Adapter-Ref~\citep{chen2023samadapter}, SAM2-Adapter-Ref~\citep{chen2024sam2adapter}, COD-SAM-Ref~\citep{gao2025codsam}, SAM-TTT-Ref~\citep{yu2025samttt}, and MM-SAM-Ref~\citep{ren2025mmsam}.
+
+\textcolor{red}{Scores marked with $\ddagger$ are adopted from published Ref-COD studies. The published COD-based scores are taken from R2CNet~\citep{zhang2025refcod} and UAT~\citep{wu2025uat}, while the RPMA scores follow the comparison reported in RFMNet~\citep{wen2025rfmnet}. Methods marked with $\dagger$ are re-evaluated using $512\times512$ inputs and five reference images per query.}
+
+\textcolor{red}{For models profiled in this work, COD-based methods use $512\times512$ inputs, while the remaining models use the listed input resolutions. Inference speed is measured on an RTX 4090 GPU with a batch size of 1. The parameter counts and speeds of RFMNet, MINet, and EviRCOD are adopted from their original papers~\citep{wen2025rfmnet,wang2026minet,wang2026evircod} and retain the reported measurement settings. For DEPC-SAM2, the online inference cost includes one query image, five reference images, and both SAM2 decoding stages.}
+
+\subsubsection{Quantitative evaluation}
+
+
+
+
+
+\begin{table*}[!t]
+\centering
+\caption{Quantitative comparison with selected methods on R2C7K. $\dagger$: re-evaluated segmentation scores; $\ddagger$: scores from publications. ``--'': unavailable results. Red and blue indicate the best and second-best displayed scores among the listed methods, respectively.}
+\label{tab:r2c7k_comparison}
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\fontsize{7}{8.5}\selectfont
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l*{16}{c}}
+\toprule
+\multirow{2}{*}{Methods} & \multirow{2}{*}{Pub./Year} & \multirow{2}{*}{Backbone} & \multirow{2}{*}{\shortstack{Params.\\(M)}} & \multirow{2}{*}{\shortstack{FLOPs\\(G)}} & \multicolumn{4}{c}{Overall} & \multicolumn{4}{c}{Single-obj} & \multicolumn{4}{c}{Multi-obj} \\
+\cmidrule(lr){6-9}\cmidrule(lr){10-13}\cmidrule(lr){14-17}
+& & & & & $S_{\alpha}\uparrow$ & $E_{\phi}^{\mathrm{ad}}\uparrow$ & $F_{\beta}^{\omega}\uparrow$ & $\mathcal{M}\downarrow$ & $S_{\alpha}\uparrow$ & $E_{\phi}^{\mathrm{ad}}\uparrow$ & $F_{\beta}^{\omega}\uparrow$ & $\mathcal{M}\downarrow$ & $S_{\alpha}\uparrow$ & $E_{\phi}^{\mathrm{ad}}\uparrow$ & $F_{\beta}^{\omega}\uparrow$ & $\mathcal{M}\downarrow$ \\
+\midrule
+\multicolumn{17}{l}{\textbf{COD-based Methods}} \\
+\midrule
+PFNet-Ref$^{\ddagger}$ & CVPR 21 & ResNet-50 & 57.58 & 285.12 & 0.811 & 0.885 & 0.687 & 0.036 & 0.815 & 0.886 & 0.691 & 0.035 & 0.764 & 0.873 & 0.632 & 0.045 \\
+PreyNet-Ref$^{\ddagger}$ & ACM MM 22 & ResNet-50 & 38.70 & 268.73 & 0.817 & 0.900 & 0.704 & 0.032 & 0.822 & 0.900 & 0.709 & 0.032 & 0.763 & 0.898 & 0.645 & 0.041 \\
+SINetV2-Ref$^{\ddagger}$ & TPAMI 22 & Res2Net-50 & 27.70 & 72.38 & 0.823 & 0.888 & 0.700 & 0.033 & 0.828 & 0.889 & 0.705 & 0.032 & 0.771 & 0.874 & 0.634 & 0.043 \\
+BGNet-Ref$^{\ddagger}$ & IJCAI 22 & Res2Net-50 & 151.06 & 453.37 & 0.840 & 0.909 & 0.738 & 0.029 & 0.844 & 0.910 & 0.742 & 0.029 & 0.792 & 0.887 & 0.679 & 0.036 \\
+ZoomNet-Ref$^{\ddagger}$ & CVPR 22 & ResNet-50 & 33.30 & 472.24 & 0.834 & 0.886 & 0.720 & 0.029 & 0.839 & 0.887 & 0.726 & 0.029 & 0.781 & 0.876 & 0.652 & 0.038 \\
+BSANet-Ref$^{\ddagger}$ & AAAI 22 & Res2Net-50 & 33.07 & 192.68 & 0.830 & 0.912 & 0.727 & 0.030 & 0.827 & 0.913 & 0.733 & 0.030 & 0.774 & 0.895 & 0.655 & 0.039 \\
+DGNet-Ref$^{\ddagger}$ & MIR 23 & EfficientNet-B4 & 20.10 & 42.74 & 0.821 & 0.891 & 0.696 & 0.032 & 0.827 & 0.890 & 0.703 & 0.031 & 0.748 & 0.879 & 0.607 & 0.045 \\
+FSEL-Ref$^{\ddagger}$ & ECCV 24 & PVTv2 & 72.53 & 75.37 & 0.851 & 0.906 & 0.751 & 0.027 & 0.856 & 0.907 & 0.756 & 0.026 & 0.798 & 0.890 & 0.688 & 0.036 \\
+ZoomNeXt-Ref$^{\ddagger}$ & TPAMI 24 & ResNet-50 & 30.32 & 413.43 & 0.850 & 0.909 & 0.755 & 0.027 & 0.859 & 0.910 & 0.762 & 0.026 & 0.788 & 0.892 & 0.675 & 0.037 \\
+GLCONet-Ref$^{\ddagger}$ & TNNLS 25 & Swin Transformer & 96.35 & 193.58 & 0.850 & 0.905 & 0.747 & 0.027 & 0.859 & 0.913 & 0.754 & 0.025 & 0.799 & 0.908 & 0.700 & \textcolor{blue}{0.032} \\
+UTNet-Ref$^{\dagger}$ & TMM 25 & SMT-T & 20.61 & 45.50 & 0.853 & 0.913 & 0.758 & 0.026 & 0.858 & 0.914 & 0.764 & 0.025 & 0.800 & 0.902 & 0.693 & 0.035 \\
+SFCNet-Ref$^{\dagger}$ & TMM 25 & SMT-T & 31.37 & 60.14 & 0.861 & 0.922 & 0.773 & 0.024 & 0.865 & 0.924 & 0.779 & 0.023 & 0.814 & 0.905 & 0.709 & 0.034 \\
+\midrule
+\multicolumn{17}{l}{\textbf{Ref-COD Methods}} \\
+\midrule
+RPMA$^{\ddagger}$ & ICME 24 & SegFormer-B4 & -- & -- & \textcolor{blue}{0.862} & \textcolor{blue}{0.930} & \textcolor{blue}{0.784} & \textcolor{blue}{0.023} & 0.867 & \textcolor{blue}{0.934} & 0.791 & 0.023 & 0.806 & 0.894 & 0.718 & 0.033 \\
+R2CNet$^{\ddagger}$ & TPAMI 25 & ResNet-50 & 27.15 & 187.31 & 0.805 & 0.879 & 0.669 & 0.036 & 0.810 & 0.880 & 0.674 & 0.035 & 0.747 & 0.872 & 0.602 & 0.046 \\
+CIRCOD$^{\ddagger}$ & WACV 25 & PVTv2-B2 & -- & -- & 0.848 & 0.918 & 0.756 & 0.026 & -- & -- & -- & -- & -- & -- & -- & -- \\
+UAT$^{\ddagger}$ & TIP 25 & PVTv2-B2 & 111.69 & 1861.71 & 0.855 & 0.912 & 0.757 & 0.026 & 0.859 & 0.913 & 0.761 & 0.025 & 0.805 & 0.900 & 0.701 & 0.033 \\
+MINet$^{\ddagger}$ & TCSVT 26 & PVTv2 & 62.8 & -- & 0.860 & 0.921 & 0.767 & 0.024 & \textcolor{blue}{0.877} & 0.926 & \textcolor{blue}{0.793} & \textcolor{blue}{0.022} & \textcolor{red}{0.838} & \textcolor{blue}{0.914} & \textcolor{blue}{0.733} & \textcolor{red}{0.027} \\
+STCNet (Ours) & -- & PVTv2-B2 & 58.91 & 110.65 & \textcolor{red}{0.882} & \textcolor{red}{0.938} & \textcolor{red}{0.810} & \textcolor{red}{0.020} & \textcolor{red}{0.887} & \textcolor{red}{0.938} & \textcolor{red}{0.815} & \textcolor{red}{0.020} & \textcolor{blue}{0.830} & \textcolor{red}{0.933} & \textcolor{red}{0.751} & \textcolor{red}{0.027} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
+
+
+
+
+
+
+
+As reported in Table~\ref{tab:r2c7k_comparison}, DEPC-SAM2 ranks first in 11 of the 12 metrics and second in the remaining one. On the Overall test set, it obtains $S_{\alpha}=0.902$, $E_{\phi}^{\mathrm{ad}}=0.949$, $F_{\beta}^{\omega}=0.840$, and $\mathcal{M}=0.016$. Compared with the respective second-best results, the improvements are 0.012, 0.005, and 0.021 for $S_{\alpha}$, $E_{\phi}^{\mathrm{ad}}$, and $F_{\beta}^{\omega}$, together with a 0.003 reduction in $\mathcal{M}$. The largest absolute gain is achieved on $F_{\beta}^{\omega}$, indicating more accurate recovery of reference-consistent foreground regions.
+
+DEPC-SAM2 also ranks first on all four Single-obj metrics, improving the second-best $S_{\alpha}$, $E_{\phi}^{\mathrm{ad}}$, and $F_{\beta}^{\omega}$ by 0.008, 0.004, and 0.016, respectively, while reducing $\mathcal{M}$ by 0.002. On the more challenging Multi-obj subset, it achieves the best $E_{\phi}^{\mathrm{ad}}$, $F_{\beta}^{\omega}$, and $\mathcal{M}$ scores of 0.938, 0.780, and 0.020. \textcolor{red}{Compared with the second-best $\mathcal{M}$ of 0.023 achieved by SAM2-Adapter-Ref, DEPC-SAM2 provides an approximately 13.0\% relative reduction.} Its $S_{\alpha}$ score of 0.852 is only 0.001 below RefOnce. These results show that the proposed dual-evidence modeling and progressive prompt correction remain effective in both single-target and multi-target camouflage scenes.
+
+\textcolor{red}{DEPC-SAM2 contains 228.49M parameters, including 8.26M trainable parameters, and requires 223.95G FLOPs at 31.07 FPS under the 5-shot setting. Its total parameter count exceeds that of conventional COD-based methods, largely due to the retained pretrained SAM2 backbone. Compared with SFCNet-Ref (31.37M parameters), DEPC-SAM2 improves the Overall $F_{\beta}^{\omega}$ from 0.773 to 0.840 and reduces $\mathcal{M}$ from 0.024 to 0.016, demonstrating the accuracy benefit obtained with the larger model. With the SAM2 backbone unchanged, the four proposed components introduce 4.04M additional parameters and improve $F_{\beta}^{\omega}$ from 0.688 to 0.840 over the Baseline in Table~\ref{tab:core_ablation}, further supporting the effectiveness of the additional parameter investment. These gains make the increased model size a reasonable trade-off for applications that prioritize segmentation accuracy. Nevertheless, the associated storage requirement remains a limitation for deployment on devices with limited memory.}
+
+
+\subsubsection{Qualitative evaluation}
+
+\begin{figure}[pos=t,abovecap=2pt,belowcap=0pt]
+	\centering
+	\includegraphics[width=\columnwidth]{Fig.6.pdf}
+	\caption{Qualitative comparison of DEPC-SAM2 with representative methods on R2C7K. From top to bottom, the rows show small objects, large objects, multiple objects, occluded objects, and objects with uncertain boundaries.}
+	\label{fig:qualitative_comparison}
+	\vspace{-3mm}
+\end{figure}
+
+Fig.~\ref{fig:qualitative_comparison} presents representative comparisons under small-object, large-object, multi-object, occlusion, and uncertain-boundary conditions. DEPC-SAM2 produces more complete target regions and cleaner backgrounds for objects with substantial scale variation. In multi-object scenes, it better preserves spatially separated instances belonging to the referred category, whereas competing methods tend to miss individual objects or generate incomplete masks. For occluded and uncertain targets, DEPC-SAM2 recovers more valid structures and follows thin or weak boundaries more closely. These observations are consistent with the quantitative gains and demonstrate improved target integrity and suppression of reference-irrelevant responses.
+
+
+
+\subsection{Ablation study}
+\label{sec:ablation}
+
+We conduct extensive ablation studies on the Overall test set of R2C7K to examine the contribution of each component and the rationale behind the main architectural choices. Specifically, the experiments include:
+\begin{enumerate}
+    \setlength{\itemsep}{0pt}
+    \setlength{\parsep}{0pt}
+    \setlength{\topsep}{2pt}
+    \setlength{\partopsep}{0pt}
+    \item[(a)] progressive and component-wise leave-one-out module ablations;
+    \item[(b)] ablation on DESPG;
+    \item[(c)] ablation on MEFR;
+    \item[(d)] ablation on RPCM;
+    \item[(e)] ablation on the progressive correction strategy in PCRB;
+    \item[(f)] \textcolor{red}{ablation on loss functions.}
+\end{enumerate}
+Unless otherwise specified, each variant changes only the investigated design; all other components, training hyperparameters, and evaluation settings remain identical to those of the complete model. We report $S_{\alpha}$, $E_{\phi}^{\mathrm{ad}}$, $F_{\beta}^{\omega}$, and $\mathcal{M}$ throughout this section.
+
+
+\subsubsection{Module ablation}
+
+We first progressively add MEFR, DESPG, RPCM, and PCRB to quantify their cumulative contributions. The five configurations are defined as follows:
+\begin{enumerate}
+    \setlength{\itemsep}{0pt}
+    \setlength{\parsep}{0pt}
+    \setlength{\topsep}{2pt}
+    \setlength{\partopsep}{0pt}
+    \item[1)] Baseline;
+    \item[2)] Baseline + MEFR;
+    \item[3)] Baseline + MEFR + DESPG;
+    \item[4)] Baseline + MEFR + DESPG + RPCM;
+    \item[5)] Baseline + MEFR + DESPG + RPCM + PCRB.
+\end{enumerate}
+The Baseline retains the frozen SAM2 image and prompt encoders and the trainable mask decoder but removes all four proposed components. \textcolor{red}{Masked average pooling extracts one foreground vector from each reference, and the $K$ vectors are averaged into a global prototype. Cosine similarity between this prototype and the query features produces a spatial response map, which is min--max normalized to $[0,1]$. The three highest-response locations provide positive point prompts, locations above 0.5 determine the bounding box, and the response map is resized to form the mask prompt. The resulting prompts are encoded by SAM2 for a single mask-decoding pass.} \textcolor{red}{Total parameters, FLOPs, and inference speed are reported for each configuration under the $512\times512$, 5-shot setting. Inference speed is measured on an RTX 4090 GPU with a batch size of 1.}
+
+\begin{table}[width=\columnwidth,pos=t,belowcap=2pt]
+    \centering
+    \caption{Progressive module ablation on the Overall test set of R2C7K. The best segmentation results are marked in red.}
+    \label{tab:core_ablation}
+
+    \normalfont\fontencoding{T1}\fontfamily{charssil-TLF}
+    \fontseries{m}\fontshape{n}\fontsize{7pt}{9pt}\selectfont
+    \setlength{\tabcolsep}{2pt}
+    \renewcommand{\arraystretch}{1.12}
+
+    \resizebox{\columnwidth}{!}{%
+    \begin{tabular}{@{}c l ccc cccc@{}}
+        \toprule
+        \multirow{2}{*}{ID} &
+        \multirow{2}{*}{Configuration} &
+        \multicolumn{3}{c}{Complexity and Efficiency} &
+        \multicolumn{4}{c}{R2C7K} \\
+        \cmidrule(lr){3-5}
+        \cmidrule(lr){6-9}
+        & &
+        \shortstack{Total Params.\\(M)} &
+        \shortstack{FLOPs\\(G)} &
+        \shortstack{Speed\\(FPS)} &
+        $S_{\alpha}\uparrow$ &
+        $E_{\phi}^{\mathrm{ad}}\uparrow$ &
+        $F_{\beta}^{\omega}\uparrow$ &
+        $\mathcal{M}\downarrow$ \\
+        \midrule
+
+        1 & Baseline
+        & 224.45 & 208.0 & 39.5
+        & 0.814 & 0.877 & 0.688 & 0.037 \\
+
+        2 & ID1 + MEFR
+        & 224.46 & 217.0 & 37.0
+        & 0.827 & 0.886 & 0.705 & 0.034 \\
+
+        3 & ID2 + DESPG
+        & 224.86 & 217.5 & 35.5
+        & 0.868 & 0.919 & 0.793 & 0.023 \\
+
+        4 & ID3 + RPCM
+        & 227.80 & 222.0 & 33.0
+        & 0.884 & 0.934 & 0.814 & 0.022 \\
+
+        5 & ID4 + PCRB (Ours)
+        & 228.49 & 223.95 & 31.07
+        & \textcolor{red}{0.902}
+        & \textcolor{red}{0.949}
+        & \textcolor{red}{0.840}
+        & \textcolor{red}{0.016} \\
+
+        \bottomrule
+    \end{tabular}%
+    }
+    \vspace{-2mm}
+\end{table}
+
+\begin{figure}[pos=t,abovecap=2pt,belowcap=0pt]
+    \centering
+    \includegraphics[width=1.0\linewidth]{Fig.7.pdf}
+    \caption{Visual comparison of progressive module ablation. (a) Camouflaged image; (b) reference image; (c) ground-truth overlay; (d)--(h) prediction overlays for configurations 1--5 in Table~\ref{tab:core_ablation}, obtained by successively adding MEFR, DESPG, RPCM, and PCRB to the baseline.}
+    \label{fig:module_ablation}
+    \vspace{-3mm}
+\end{figure}
+
+Table~\ref{tab:core_ablation} shows consistent improvements as the four modules are introduced. \textcolor{red}{Adding MEFR increases $F_{\beta}^{\omega}$ from 0.688 to 0.705, supporting its contribution to segmentation performance.} DESPG produces the largest stage-wise gain, increasing $F_{\beta}^{\omega}$ to 0.793 and reducing $\mathcal{M}$ from 0.034 to 0.023. \textcolor{red}{Adding RPCM further increases $F_{\beta}^{\omega}$ to 0.814. With PCRB, the complete model reaches $F_{\beta}^{\omega}=0.840$ and $\mathcal{M}=0.016$.} Overall, the complete model improves $S_{\alpha}$, $E_{\phi}^{\mathrm{ad}}$, and $F_{\beta}^{\omega}$ over the Baseline by 0.088, 0.072, and 0.152, respectively, and reduces $\mathcal{M}$ by 0.021.
+
+\textcolor{red}{Compared with the Baseline, the complete model adds 4.04M parameters and 15.95G FLOPs, with inference speed decreasing from 39.5 to 31.07 FPS. DESPG provides the largest improvement in $F_{\beta}^{\omega}$, from 0.705 to 0.793, with an additional 0.50G FLOPs. Adding PCRB further increases $F_{\beta}^{\omega}$ from 0.814 to 0.840 and reduces $\mathcal{M}$ from 0.022 to 0.016, while increasing FLOPs by 1.95G and reducing inference speed from 33.0 to 31.07 FPS. This additional cost includes prompt refinement and a second decoding pass using shared decoder parameters.}
+
+The visual results in Fig.~\ref{fig:module_ablation} follow the same trend. MEFR recovers weak target structures, DESPG suppresses reference-irrelevant regions, RPCM improves target localization, and PCRB removes residual missed and redundant responses. The progressive improvement from fragmented predictions to coherent masks provides qualitative support for the complementary roles of the four modules.
+
+We further perform a leave-one-out analysis of the complete model. Removing MEFR bypasses front-end recalibration. Without DESPG, a conventional global foreground representation is used to construct the prior and basic prompts. Removing RPCM directly sends the DESPG-generated prompts to the first decoder, whereas removing PCRB adopts the coarse prediction as the final output. In every case, all unrelated components remain enabled.
+
+\begin{table*}[width=\textwidth,pos=t,belowcap=2pt]
+    \centering
+    \caption{Leave-one-out module ablation on the Overall test set of R2C7K. \cmark~and \xmark~indicate retained and removed modules, respectively, and ``w/o'' denotes removal of the specified module. The best results are marked in red.}
+    \label{tab:leave_one_out}
+    \normalfont\fontencoding{T1}\fontfamily{charssil-TLF}\fontseries{m}\fontshape{n}\fontsize{7pt}{9pt}\selectfont
+    \begin{tabular*}{\textwidth}
+    {@{\extracolsep{\fill}}c l cccc cccc@{}}
+        \toprule
+        ID & Variant & MEFR & DESPG & RPCM & PCRB
+        & \multicolumn{1}{c}{$S_{\alpha}\uparrow$}
+        & \multicolumn{1}{c}{$E_{\phi}^{\mathrm{ad}}\uparrow$}
+        & \multicolumn{1}{c}{$F_{\beta}^{\omega}\uparrow$}
+        & \multicolumn{1}{c}{$\mathcal{M}\downarrow$} \\
+        \midrule
+
+        1 & w/o MEFR
+        & \xmark & \cmark & \cmark & \cmark
+        & 0.889 & 0.940 & 0.823 & 0.019 \\
+
+        2 & w/o DESPG
+        & \cmark & \xmark & \cmark & \cmark
+        & 0.867 & 0.919 & 0.779 & 0.026 \\
+
+        3 & w/o RPCM
+        & \cmark & \cmark & \xmark & \cmark
+        & 0.887 & 0.936 & 0.818 & 0.020 \\
+
+        4 & w/o PCRB
+        & \cmark & \cmark & \cmark & \xmark
+        & 0.884 & 0.934 & 0.814 & 0.022 \\
+
+        5 & Full
+        & \cmark & \cmark & \cmark & \cmark
+        & \textcolor[rgb]{1,0,0}{0.902}
+        & \textcolor[rgb]{1,0,0}{0.949}
+        & \textcolor[rgb]{1,0,0}{0.840}
+        & \textcolor[rgb]{1,0,0}{0.016} \\
+
+        \bottomrule
+    \end{tabular*}
+    \vspace{-2mm}
+\end{table*}
+
+As summarized in Table~\ref{tab:leave_one_out}, every removal degrades all four metrics. DESPG has the largest marginal contribution: removing it decreases $S_{\alpha}$, $E_{\phi}^{\mathrm{ad}}$, and $F_{\beta}^{\omega}$ by 0.035, 0.030, and 0.061 and increases $\mathcal{M}$ by 0.010. Removing PCRB, RPCM, and MEFR reduces $F_{\beta}^{\omega}$ by 0.026, 0.022, and 0.017, respectively. \textcolor{red}{Together, the progressive and leave-one-out results support the contribution of each module under the evaluated configurations.}
+
+
+\subsubsection{Ablation on DESPG}
+
+To examine the main design choices in DESPG, we compare four configurations. \textit{Global FG Prototype} averages all foreground regions into one reference representation. \textit{Regional FG Prototypes} preserves spatially distributed foreground patterns. \textit{Regional FG/BG Contrastive} additionally models background evidence to suppress target-like distractors. \textit{Safe Regional FG/BG (Ours)} excludes ambiguous boundary regions when constructing both prototype banks.
+
+\begin{table}[pos=htbp,belowcap=2pt]
+    \centering
+    \caption{Ablation study of reference-evidence designs in DESPG on the Overall test set of R2C7K. FG and BG denote foreground and background, respectively. The best results are marked in red.}
+    \label{tab:despg_ablation}
+    \normalfont\fontencoding{T1}\fontfamily{charssil-TLF}\fontseries{m}\fontshape{n}\fontsize{7pt}{9pt}\selectfont
+    \setlength{\tabcolsep}{1.8pt}
+    \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}c l cccc@{}}
+        \toprule
+        ID & Configuration &
+        $S_{\alpha}\uparrow$ &
+        $E_{\phi}^{\mathrm{ad}}\uparrow$ &
+        $F_{\beta}^{\omega}\uparrow$ &
+        $\mathcal{M}\downarrow$ \\
+        \midrule
+
+        1 & Global FG Prototype
+        & 0.867 & 0.919 & 0.779 & 0.026 \\
+
+        2 & Regional FG Prototypes
+        & 0.880 & 0.931 & 0.802 & 0.022 \\
+
+        3 & Regional FG/BG Contrastive
+        & 0.893 & 0.942 & 0.825 & 0.018 \\
+
+        4 & Safe Regional FG/BG (Ours)
+        & \textcolor[rgb]{1,0,0}{0.902}
+        & \textcolor[rgb]{1,0,0}{0.949}
+        & \textcolor[rgb]{1,0,0}{0.840}
+        & \textcolor[rgb]{1,0,0}{0.016} \\
+
+        \bottomrule
+    \end{tabular*}
+\vspace{-2mm}
+\end{table}
+
+\textcolor{red}{As shown in Table~\ref{tab:despg_ablation}, regional foreground modeling improves $F_{\beta}^{\omega}$ from 0.779 to 0.802 and reduces $\mathcal{M}$ from 0.026 to 0.022. Adding background prototypes and contrastive matching further raises $F_{\beta}^{\omega}$ to 0.825. The safe-region strategy achieves the best result, with $F_{\beta}^{\omega}=0.840$ and $\mathcal{M}=0.016$. These comparisons support the benefits of regional modeling, foreground--background contrast, and safe-region construction in DESPG.}
+
+
+\textcolor{red}{\textit{Robustness of background evidence.} To assess the reliability of background evidence, we investigate three prototype perturbations, including random sampling, cross-category substitution, and cross-bank shuffling. We further evaluate random and target-similar reference-background replacement while preserving the original foreground evidence. All configurations retain the same trained model and evaluation protocol, with background similarity and semantic modulation updated consistently.}
+
+
+
+\begin{table}[pos=htbp,belowcap=2pt]
+    \centering
+    \caption{\textcolor{red}{Robustness analysis of background evidence in DESPG on the Overall test set of R2C7K. BG denotes background. The best results are marked in red.}}
+    \label{tab:bg_robustness}
+    \normalfont\fontencoding{T1}\fontfamily{charssil-TLF}\fontseries{m}\fontshape{n}\fontsize{7pt}{9pt}\selectfont
+    \setlength{\tabcolsep}{1.8pt}
+    \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}c l cccc@{}}
+        \toprule
+        ID & Configuration &
+        $S_{\alpha}\uparrow$ &
+        $E_{\phi}^{\mathrm{ad}}\uparrow$ &
+        $F_{\beta}^{\omega}\uparrow$ &
+        $\mathcal{M}\downarrow$ \\
+        \midrule
+
+        1 & Random BG Prototypes
+        & 0.879 & 0.929 & 0.800 & 0.023 \\
+
+        2 & Cross-category BG Prototypes
+        & 0.892 & 0.940 & 0.824 & 0.019 \\
+
+        3 & Shuffled BG Prototypes
+        & 0.886 & 0.934 & 0.813 & 0.021 \\
+
+        4 & Random Ref-BG Replacement
+        & 0.895 & 0.943 & 0.828 & 0.018 \\
+
+        5 & Target-similar Ref-BG Replacement
+        & 0.876 & 0.926 & 0.796 & 0.024 \\
+
+        6 & Original BG Evidence (Ours)
+        & \textcolor[rgb]{1,0,0}{0.902}
+        & \textcolor[rgb]{1,0,0}{0.949}
+        & \textcolor[rgb]{1,0,0}{0.840}
+        & \textcolor[rgb]{1,0,0}{0.016} \\
+
+        \bottomrule
+    \end{tabular*}
+    \vspace{-2mm}
+\end{table}
+
+
+
+\textcolor{red}{As shown in Table~\ref{tab:bg_robustness}, the original background evidence achieves the best performance across all evaluation metrics. Replacing the original background prototypes with random, cross-category, and shuffled prototypes reduces $F_{\beta}^{\omega}$ from 0.840 to 0.800, 0.824, and 0.813, respectively, demonstrating the importance of reference-specific background evidence. Random reference-background replacement slightly decreases $F_{\beta}^{\omega}$ to 0.828, whereas target-similar background replacement leads to a more pronounced degradation, reducing $F_{\beta}^{\omega}$ to 0.796 and increasing $\mathcal{M}$ from 0.016 to 0.024. These results substantiate the effectiveness of reference-conditioned background exclusion while revealing its sensitivity to strong target-like background interference.}
+
+
+\subsubsection{Ablation on MEFR}
+
+We evaluate four MEFR configurations. \textit{Direct Input} bypasses recalibration, \textit{Local Expert Recalibration} retains only fine-grained local enhancement, and \textit{Equal-Weight Multi-Expert Fusion} combines local, contextual, and high-frequency experts with fixed weights. \textit{Adaptive-Gated Multi-Expert (Ours)} predicts image-dependent fusion weights for the three experts.
+
+\begin{table}[pos=htbp,belowcap=2pt]
+    \centering
+    \caption{Ablation study of expert composition and fusion strategies in MEFR on the Overall test set of R2C7K. The best results are marked in red.}
+    \label{tab:mefr_ablation}
+    \normalfont\fontencoding{T1}\fontfamily{charssil-TLF}\fontseries{m}\fontshape{n}\fontsize{7pt}{9pt}\selectfont
+    \setlength{\tabcolsep}{1.8pt}
+    \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}c l cccc@{}}
+        \toprule
+        ID & Configuration &
+        $S_{\alpha}\uparrow$ &
+        $E_{\phi}^{\mathrm{ad}}\uparrow$ &
+        $F_{\beta}^{\omega}\uparrow$ &
+        $\mathcal{M}\downarrow$ \\
+        \midrule
+
+        1 & Direct Input
+        & 0.889 & 0.940 & 0.823 & 0.019 \\
+
+        2 & Local Expert Recalibration
+        & 0.893 & 0.943 & 0.828 & 0.018 \\
+
+        3 & Equal-Weight Multi-Expert Fusion
+        & 0.897 & 0.946 & 0.834 & 0.017 \\
+
+        4 & Adaptive-Gated Multi-Expert (Ours)
+        & \textcolor[rgb]{1,0,0}{0.902}
+        & \textcolor[rgb]{1,0,0}{0.949}
+        & \textcolor[rgb]{1,0,0}{0.840}
+        & \textcolor[rgb]{1,0,0}{0.016} \\
+
+        \bottomrule
+    \end{tabular*}
+\vspace{-2mm}
+\end{table}
+
+Table~\ref{tab:mefr_ablation} shows that the local expert improves $F_{\beta}^{\omega}$ from 0.823 to 0.828. \textcolor{red}{Equal-weight fusion of the three experts further increases $F_{\beta}^{\omega}$ to 0.834.} Adaptive gating reaches the best $F_{\beta}^{\omega}$ of 0.840 and the lowest $\mathcal{M}$ of 0.016. \textcolor{red}{These results favor adaptive gating over equal-weight fusion under the evaluated setting.}
+
+
+\subsubsection{Ablation on RPCM}
+
+To analyze reference-to-prompt transfer in RPCM, we compare direct camouflage prompting with sparse-only, dense-only, and joint sparse-dense calibration. Sparse calibration modifies the point- and box-level embeddings, whereas dense calibration operates on the spatial mask embedding. The complete configuration calibrates both prompt forms.
+
+\begin{table}[pos=htbp,belowcap=2pt]
+    \centering
+    \caption{Ablation study of prompt-calibration strategies in RPCM on the Overall test set of R2C7K. The best results are marked in red.}
+    \label{tab:rpcm_ablation}
+    \normalfont\fontencoding{T1}\fontfamily{charssil-TLF}\fontseries{m}\fontshape{n}\fontsize{7pt}{9pt}\selectfont
+    \setlength{\tabcolsep}{1.8pt}
+    \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}c l cccc@{}}
+        \toprule
+        ID & Configuration &
+        $S_{\alpha}\uparrow$ &
+        $E_{\phi}^{\mathrm{ad}}\uparrow$ &
+        $F_{\beta}^{\omega}\uparrow$ &
+        $\mathcal{M}\downarrow$ \\
+        \midrule
+
+        1 & Direct Camo Prompt
+        & 0.887 & 0.936 & 0.818 & 0.020 \\
+
+        2 & Sparse Prompt Calibration
+        & 0.892 & 0.941 & 0.826 & 0.019 \\
+
+        3 & Dense Prompt Calibration
+        & 0.897 & 0.945 & 0.833 & 0.018 \\
+
+        4 & Sparse-Dense Joint (Ours)
+        & \textcolor[rgb]{1,0,0}{0.902}
+        & \textcolor[rgb]{1,0,0}{0.949}
+        & \textcolor[rgb]{1,0,0}{0.840}
+        & \textcolor[rgb]{1,0,0}{0.016} \\
+
+        \bottomrule
+    \end{tabular*}
+\vspace{-2mm}
+\end{table}
+
+As reported in Table~\ref{tab:rpcm_ablation}, direct camouflage prompts obtain $F_{\beta}^{\omega}=0.818$. \textcolor{red}{Sparse calibration improves this score to 0.826. Dense calibration achieves $F_{\beta}^{\omega}=0.833$ and $\mathcal{M}=0.018$. Joint calibration obtains the best performance, with $F_{\beta}^{\omega}=0.840$ and $\mathcal{M}=0.016$, supporting the combined use of sparse and dense calibration.}
+
+
+\subsubsection{Ablation on the progressive correction strategy in PCRB}
+
+We progressively extend the first-stage coarse prediction to study how PCRB should use intermediate errors. \textit{Prior-Coarse State Refinement} fuses the reference prior and coarse mask without returning the result to SAM2. \textit{Prior-Coarse + Mask Re-decoding} converts the refined state into a dense prompt for a second shared decoding pass. \textit{Conflict-Guided Structured Prompt (Ours)} additionally generates positive and negative correction points and a bounding box from prior-coarse disagreement. \textcolor{red}{The four configurations are trained independently to evaluate the progressive introduction of prior-coarse state refinement, mask re-decoding, and structured correction prompts. All configurations follow the same dataset partition, reference setting, training schedule, and evaluation protocol.}
+
+\begin{table}[pos=htbp,belowcap=2pt]
+    \centering
+    \caption{Ablation study of progressive prompt-correction strategies in PCRB on the Overall test set of R2C7K. The best results are marked in red.}
+    \label{tab:pcrb_ablation}
+    \normalfont\fontencoding{T1}\fontfamily{charssil-TLF}\fontseries{m}\fontshape{n}\fontsize{7pt}{9pt}\selectfont
+    \setlength{\tabcolsep}{1.8pt}
+    \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}c l cccc@{}}
+        \toprule
+        ID & Configuration &
+        $S_{\alpha}\uparrow$ &
+        $E_{\phi}^{\mathrm{ad}}\uparrow$ &
+        $F_{\beta}^{\omega}\uparrow$ &
+        $\mathcal{M}\downarrow$ \\
+        \midrule
+
+        1 & Coarse Prediction Only
+        & 0.884 & 0.934 & 0.814 & 0.022 \\
+
+        2 & Prior-Coarse State Refinement
+        & 0.889 & 0.938 & 0.822 & 0.020 \\
+
+        3 & Prior-Coarse + Mask Re-decoding
+        & 0.895 & 0.944 & 0.830 & 0.018 \\
+
+        4 & Conflict-Guided Structured Prompt (Ours)
+        & \textcolor[rgb]{1,0,0}{0.902}
+        & \textcolor[rgb]{1,0,0}{0.949}
+        & \textcolor[rgb]{1,0,0}{0.840}
+        & \textcolor[rgb]{1,0,0}{0.016} \\
+
+        \bottomrule
+    \end{tabular*}
+\vspace{-2mm}
+\end{table}
+
+\textcolor{red}{As shown in Table~\ref{tab:pcrb_ablation}, prior-coarse state refinement improves $F_{\beta}^{\omega}$ from 0.814 to 0.822, and mask re-decoding further increases it to 0.830. The complete structured correction achieves $F_{\beta}^{\omega}=0.840$ and $\mathcal{M}=0.016$. These results support the effectiveness of progressively incorporating state refinement, mask re-decoding, and structured correction prompts into the segmentation pipeline.} \textcolor{red}{To further isolate the contribution of structured correction prompts, we compare five configurations under identical training conditions and two-pass shared SAM2 decoding. For this fixed-budget comparison, weak-conflict rejection is disabled, and all variants retain three positive points, three negative points, one box, and the same corrected mask prompt. Confidence-based points are selected from high-confidence foreground and background regions of the coarse prediction, whereas conflict-guided points rank the unfiltered scores $R^{+}=P\odot(1-C)$ and $R^{-}=C\odot(1-P)$. The first four configurations adopt the same full-image box to isolate the effects of point-selection strategies, while the complete configuration constructs its correction box from $\max[C_{corr},R^{+}]$. All five configurations retain the complete training objective in Eq.~\eqref{eq:total_loss}, with identical loss weights and training settings.}
+
+\begin{table}[pos=htbp,belowcap=2pt]
+    \centering
+    \caption{Ablation study of correction prompts in PCRB on the Overall test set of R2C7K. The best results are marked in red.}
+    \label{tab:prompt_control_ablation}
+    \normalfont\fontencoding{T1}\fontfamily{charssil-TLF}\fontseries{m}\fontshape{n}\fontsize{7pt}{9pt}\selectfont
+    \setlength{\tabcolsep}{1.8pt}
+    \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}c l cccc@{}}
+        \toprule
+        ID & Configuration &
+        $S_{\alpha}\uparrow$ &
+        $E_{\phi}^{\mathrm{ad}}\uparrow$ &
+        $F_{\beta}^{\omega}\uparrow$ &
+        $\mathcal{M}\downarrow$ \\
+        \midrule
+
+        1 & Confidence-based Prompting
+        & 0.895 & 0.944 & 0.831 & 0.018 \\
+
+        2 & Conflict-guided Positive
+        & 0.897 & 0.945 & 0.833 & 0.018 \\
+
+        3 & Conflict-guided Negative
+        & 0.897 & 0.945 & 0.834 & 0.018 \\
+
+        4 & Conflict-guided Points
+        & 0.899 & 0.947 & 0.837 & 0.017 \\
+
+        5 & Full Correction (Ours)
+        & \textcolor[rgb]{1,0,0}{0.902}
+        & \textcolor[rgb]{1,0,0}{0.949}
+        & \textcolor[rgb]{1,0,0}{0.840}
+        & \textcolor[rgb]{1,0,0}{0.016} \\
+
+        \bottomrule
+    \end{tabular*}
+\vspace{-2mm}
+\end{table}
+
+\textcolor{red}{As shown in Table~\ref{tab:prompt_control_ablation}, confidence-based prompting achieves $F_{\beta}^{\omega}=0.831$. Using conflict-guided positive or negative points improves this score to 0.833 and 0.834, respectively, while their joint use reaches 0.837. Incorporating the correction box further increases $F_{\beta}^{\omega}$ to 0.840 and reduces $\mathcal{M}$ from 0.017 to 0.016. These comparisons support the benefits of jointly using positive and negative correction cues and the additional gain provided by the correction box.}
+
+
+
+\subsubsection{\textcolor{red}{Ablation on loss functions}}
+\label{subsubsec:loss_ablation}
+
+\textcolor{red}{To distinguish the contribution of auxiliary supervision from the proposed network design, we progressively introduce the loss terms defined in Eq.~\eqref{eq:total_loss} while retaining the complete DEPC-SAM2 architecture. Starting from final-mask supervision only, we successively incorporate the prior, coarse, and corrected intermediate prediction losses, auxiliary reference supervision, and edge supervision. All enabled losses retain their original weights, and the remaining training and evaluation settings are kept unchanged.}
+
+\begin{table}[pos=htbp,belowcap=2pt]
+    \centering
+    \caption{Ablation study of auxiliary supervision on the Overall test set of R2C7K. The best results are marked in red.}
+    \label{tab:loss_ablation}
+    \normalfont\fontencoding{T1}\fontfamily{charssil-TLF}\fontseries{m}\fontshape{n}\fontsize{7pt}{9pt}\selectfont
+    \setlength{\tabcolsep}{1.8pt}
+    \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}c l cccc@{}}
+        \toprule
+        ID & Configuration &
+        $S_{\alpha}\uparrow$ &
+        $E_{\phi}^{\mathrm{ad}}\uparrow$ &
+        $F_{\beta}^{\omega}\uparrow$ &
+        $\mathcal{M}\downarrow$ \\
+        \midrule
+
+        1 & Final Loss Only
+        & 0.889 & 0.938 & 0.822 & 0.021 \\
+
+        2 & + Intermediate Supervision
+        & 0.896 & 0.944 & 0.833 & 0.019 \\
+
+        3 & + Reference Supervision
+        & 0.899 & 0.947 & 0.837 & 0.017 \\
+
+        4 & Full Loss (Ours)
+        & \textcolor[rgb]{1,0,0}{0.902}
+        & \textcolor[rgb]{1,0,0}{0.949}
+        & \textcolor[rgb]{1,0,0}{0.840}
+        & \textcolor[rgb]{1,0,0}{0.016} \\
+
+        \bottomrule
+    \end{tabular*}
+\vspace{-2mm}
+\end{table}
+
+
+\textcolor{red}{As reported in Table~\ref{tab:loss_ablation}, final-mask supervision alone achieves $F_{\beta}^{\omega}=0.822$ and $\mathcal{M}=0.021$. Introducing intermediate supervision improves these results to 0.833 and 0.019, respectively. Auxiliary reference supervision further increases $F_{\beta}^{\omega}$ to 0.837 and reduces $\mathcal{M}$ to 0.017. The complete objective achieves the best performance ($F_{\beta}^{\omega}=0.840$, $\mathcal{M}=0.016$). These results indicate that auxiliary supervision provides complementary optimization constraints for reference-guided intermediate predictions, while the architectural contributions are further distinguished through matched-supervision comparisons.}
+
+
+\subsection{Sensitivity analysis of experimental settings}
+\label{sec:setting_sensitivity}
+
+% Author check before submission: the wording "pre-specified" assumes that
+% 512x512 was fixed before inspecting the final test results.
+
+We further analyze the sensitivity of DEPC-SAM2 to the number of references and the input resolution. These experiments vary only the investigated inference setting and retain the default model configuration.
+
+
+\subsubsection{Impact of reference number}
+
+\textcolor{red}{Following the evaluation protocol of R2CNet~\citep{zhang2025refcod}, we evaluate $K=1,\ldots,5$ using the same trained model, with all other settings unchanged. For each $K<5$, three random subsets of $K$ distinct images are sampled from the five test references of each category, and the mean segmentation scores are reported. For $K=5$, all five references are used.}
+
+\begin{table}[pos=htbp,belowcap=2pt]
+    \centering
+    \caption{Effect of reference number $K$ on segmentation performance and computational efficiency on R2C7K. The best segmentation results are marked in red.}
+    \label{tab:shot_ablation}
+
+    \normalfont\fontencoding{T1}\fontfamily{charssil-TLF}
+    \fontseries{m}\fontshape{n}\fontsize{7pt}{9pt}\selectfont
+    \setlength{\tabcolsep}{2pt}
+    \renewcommand{\arraystretch}{1.08}
+
+    \begin{tabular*}{\columnwidth}
+    {@{\extracolsep{\fill}}ccccccc@{}}
+        \toprule
+        $K$ & FLOPs (G) & FPS &
+        $S_{\alpha}\uparrow$ &
+        $E_{\phi}^{\mathrm{ad}}\uparrow$ &
+        $F_{\beta}^{\omega}\uparrow$ &
+        $\mathcal{M}\downarrow$ \\
+        \midrule
+
+        1 & 81.20 & 33.86 &
+        0.895 & 0.944 & 0.830 & 0.018 \\
+
+        2 & 116.90 & 33.15 &
+        0.897 & 0.945 & 0.832 & 0.018 \\
+
+        3 & 152.60 & 32.41 &
+        0.899 & 0.947 & 0.835 & 0.017 \\
+
+        4 & 188.30 & 31.72 &
+        0.901 & 0.948 & 0.838 & 0.017 \\
+
+        5 & 223.95 & 31.07 &
+        \textcolor{red}{0.902} &
+        \textcolor{red}{0.949} &
+        \textcolor{red}{0.840} &
+        \textcolor{red}{0.016} \\
+
+        \bottomrule
+    \end{tabular*}
+    \vspace{-2mm}
+\end{table}
+
+\textcolor{red}{As shown in Table~\ref{tab:shot_ablation}, increasing $K$ from 1 to 5 improves $F_{\beta}^{\omega}$ from 0.830 to 0.840 and reduces $\mathcal{M}$ from 0.018 to 0.016. Meanwhile, FLOPs increase from 81.20G to 223.95G, while FPS decreases from 33.86 to 31.07. These results indicate a trade-off between segmentation performance and computational efficiency. We adopt $K=5$ in the main experiments, following the standard R2C7K setting.}
+
+
+\subsubsection{Impact of input size}
+
+We evaluate the trained model at input resolutions of $384\times384$, $512\times512$, and $640\times640$, changing only the inference resolution. The pre-specified $512\times512$ resolution is retained as the default setting in all main and ablation experiments.
+
+\begin{table}[pos=htbp,belowcap=2pt]
+    \centering
+    \caption{Effect of input resolution on segmentation performance and computational efficiency on R2C7K. The best results are marked in red.}
+    \label{tab:input_size}
+    \normalfont\fontencoding{T1}\fontfamily{charssil-TLF}\fontseries{m}\fontshape{n}\fontsize{7pt}{9pt}\selectfont
+    \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}c c c c c c c@{}}
+        \toprule
+        Input Size & FLOPs (G) & FPS &
+        $S_{\alpha}\uparrow$ &
+        $E_{\phi}^{\mathrm{ad}}\uparrow$ &
+        $F_{\beta}^{\omega}\uparrow$ &
+        $\mathcal{M}\downarrow$ \\
+        \midrule
+
+        $384\times384$
+        & 126.00 & 41.82
+        & 0.893 & 0.942 & 0.827 & 0.020 \\
+
+        $512\times512$
+        & 223.95 & 31.07
+        & \textcolor[rgb]{1,0,0}{0.902}
+        & \textcolor[rgb]{1,0,0}{0.949}
+        & \textcolor[rgb]{1,0,0}{0.840}
+        & \textcolor[rgb]{1,0,0}{0.016} \\
+
+        $640\times640$
+        & 349.92 & 23.74
+        & 0.899 & 0.947 & 0.836 & 0.017 \\
+
+        \bottomrule
+    \end{tabular*}
+\vspace{-2mm}
+\end{table}
+
+\textcolor{red}{As shown in Table~\ref{tab:input_size}, increasing the input resolution from $384\times384$ to $512\times512$ improves $F_{\beta}^{\omega}$ from 0.827 to 0.840 and reduces $\mathcal{M}$ from 0.020 to 0.016. The $512\times512$ input provides finer sampling of weak structures and fine boundaries while matching the training resolution. At $640\times640$, however, $F_{\beta}^{\omega}$ decreases to 0.836 and $\mathcal{M}$ increases to 0.017. Finer spatial sampling represents both target and background regions more densely, whereas effective reference matching and prompt generation also require discriminative semantic evidence. At $640\times640$, the trainable modules and decoder operate beyond their training resolution with fixed parameters. The additional spatial sampling yields no further segmentation gain under this configuration, while FLOPs increase from 223.95G to 349.92G and inference speed decreases from 31.07 to 23.74 FPS. Thus, $512\times512$ achieves the best segmentation performance among the evaluated input resolutions under the current training setting.}
+
+
+
+
+
+
+
+
+
+\section{Discussion}
+
+Although DEPC-SAM2 achieves strong performance on the R2C7K benchmark, several challenging cases remain, as illustrated in Fig.~\ref{fig:failure_cases}. These examples mainly reflect the difficulty of handling strong background interference and multiple objects.
+
+\begin{figure}[pos=t,abovecap=2pt,belowcap=0pt]
+    \centering
+    \includegraphics[width=\columnwidth]{Fig.9.pdf}
+    \caption{Representative failure cases of DEPC-SAM2. From left to right: camouflaged image, reference image, ground truth, and predictions of DEPC-SAM2, UAT, and COD-SAM. The top and bottom rows illustrate strong background interference and multiple objects, respectively.}
+    \label{fig:failure_cases}
+    \vspace{-3mm}
+\end{figure}
+
+\textcolor{red}{\textbf{Strong background interference.} In the first row of Fig.~\ref{fig:failure_cases}, the small target is highly similar to its surroundings. DEPC-SAM2 incorrectly highlights a background region while failing to recover the designated target. Under such conditions, strong target--background similarity may limit the discriminative value of reference evidence, making it difficult to distinguish the target from distracting regions even with foreground--background contrastive modeling.}
+
+\textcolor{red}{\textbf{Multiple objects.} In the second row of Fig.~\ref{fig:failure_cases}, DEPC-SAM2 detects the larger instance but misses the smaller one on the right. When multiple camouflaged objects with different scales coexist, smaller instances offer limited spatial support and can be less distinguishable from the surrounding clutter. These conditions can hinder complete localization of all referred instances, resulting in missed objects despite successful detection of the larger target.}
+
+
+
+
+
+
+
+
+
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+In this paper, we propose DEPC-SAM2, a Dual-Evidence Prompt Correction framework for Referring Camouflaged Object Detection. \textcolor{red}{The framework jointly models foreground and background reference evidence to enhance query features and establish initial prompts and an explicit referring prior. CGPCD calibrates the query prompts with reference semantics and converts disagreement between the referring prior and coarse prediction into corrective prompts for a second pass through the shared SAM2 decoder. In this manner, reference evidence contributes to both initial segmentation and subsequent correction.} In addition, MEFR adaptively integrates local, contextual, and high-frequency cues before feature encoding, providing more informative representations for subsequent reference modeling and segmentation.
+
+Experimental results on the R2C7K benchmark demonstrate the effectiveness of DEPC-SAM2. Among the methods compared in Table~\ref{tab:r2c7k_comparison}, DEPC-SAM2 achieves the best performance in 11 of the 12 evaluation metrics and obtains an $F_{\beta}^{\omega}$ of 0.840 under the Overall setting. \textcolor{red}{In particular, under the Multi-obj setting, it reduces $\mathcal{M}$ from the second-best value of 0.023 to 0.020, corresponding to an approximately 13.0\% relative reduction.} Quantitative and qualitative comparisons, together with module-level ablations and sensitivity analyses, substantiate the effectiveness and complementarity of the proposed components. In future work, we will investigate more robust reference modeling and lightweight prompt-driven architectures to improve the generalization and efficiency of Ref-COD in challenging scenarios.
+
+
+\section*{Declaration of competing interest}
+ The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+ 
+\section*{Data availability}
+The R2C7K benchmark dataset used in this study is publicly available.
+
+\printcredits
+
+\section*{Declaration of generative AI and AI-assisted technologies in the writing process}
+
+During the preparation of this manuscript, the authors used DeepSeek solely to improve the language and readability of the text. The authors reviewed and edited all AI-assisted revisions and take full responsibility for the content of the manuscript.
+
+
+% References are black in the revision-marked manuscript.
+% Keep the existing revision colors in the manuscript body.
+\begingroup
+\color{black}
+\hypersetup{urlcolor=black,citecolor=black}
+\renewcommand*{\bibfont}{\fontsize{8pt}{10pt}\selectfont}
+\setlength{\bibsep}{0pt}
+\setlength{\bibhang}{0.5in}
+\input{components/references/references.tex}
+\endgroup
+
+\end{document}

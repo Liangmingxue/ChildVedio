@@ -1,0 +1,106 @@
+{
+  "fit_changed": 730,
+  "class_counts": [
+    85,
+    364,
+    281
+  ],
+  "gap": {
+    "threshold": 0.12508444488048553,
+    "calibration_bound": 0.04897959183673469
+  },
+  "learned": {
+    "threshold": 0.5595796427677373,
+    "calibration_bound": 0.04897959183673469
+  },
+  "splits": {
+    "development": {
+      "raw": {
+        "n": 1000,
+        "hits": 593,
+        "R@1": 59.3,
+        "R@5": 81.39999999999999,
+        "R@10": 87.9,
+        "MdR": 1.0,
+        "MnR": 8.324,
+        "fixes": 147,
+        "harms": 66,
+        "harmful_fraction": 0.12890625,
+        "calls": 27800,
+        "upgrades": 719
+      },
+      "gap": {
+        "n": 1000,
+        "hits": 590,
+        "R@1": 59.0,
+        "R@5": 80.80000000000001,
+        "R@10": 87.6,
+        "MdR": 1.0,
+        "MnR": 8.404,
+        "fixes": 107,
+        "harms": 29,
+        "harmful_fraction": 0.056640625,
+        "calls": 27800,
+        "upgrades": 719
+      },
+      "learned": {
+        "n": 1000,
+        "hits": 591,
+        "R@1": 59.099999999999994,
+        "R@5": 80.5,
+        "R@10": 87.5,
+        "MdR": 1.0,
+        "MnR": 8.392,
+        "fixes": 114,
+        "harms": 35,
+        "harmful_fraction": 0.068359375,
+        "calls": 27800,
+        "upgrades": 719
+      }
+    },
+    "calibration": {
+      "raw": {
+        "n": 1000,
+        "hits": 590,
+        "R@1": 59.0,
+        "R@5": 80.0,
+        "R@10": 87.8,
+        "MdR": 1.0,
+        "MnR": 10.85,
+        "fixes": 149,
+        "harms": 48,
+        "harmful_fraction": 0.09815950920245399,
+        "calls": 27816,
+        "upgrades": 719
+      },
+      "gap": {
+        "n": 1000,
+        "hits": 578,
+        "R@1": 57.8,
+        "R@5": 80.0,
+        "R@10": 87.7,
+        "MdR": 1.0,
+        "MnR": 10.887,
+        "fixes": 112,
+        "harms": 23,
+        "harmful_fraction": 0.04703476482617587,
+        "calls": 27816,
+        "upgrades": 719
+      },
+      "learned": {
+        "n": 1000,
+        "hits": 577,
+        "R@1": 57.699999999999996,
+        "R@5": 79.60000000000001,
+        "R@10": 87.6,
+        "MdR": 1.0,
+        "MnR": 10.906,
+        "fixes": 111,
+        "harms": 23,
+        "harmful_fraction": 0.04703476482617587,
+        "calls": 27816,
+        "upgrades": 719
+      }
+    }
+  }
+}

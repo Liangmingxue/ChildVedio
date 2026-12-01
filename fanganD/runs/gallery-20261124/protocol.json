@@ -1,0 +1,24 @@
+{
+  "train": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "decision_fit": [
+    4,
+    5
+  ],
+  "development": 6,
+  "calibration": 7,
+  "evaluation": 8,
+  "seed": 42,
+  "alpha": 0.05,
+  "budget": 27824,
+  "epochs": 2,
+  "microbatch": 8,
+  "d0_seed": 1,
+  "ranker_selection": "fixed-route dev R@1, then lower dev CE",
+  "checkpoint_selection": "minimum development CE",
+  "source": "fanganC/runs/aligned-full-20261122"
+}

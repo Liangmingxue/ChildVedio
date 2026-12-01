@@ -1,0 +1,103 @@
+{
+  "method": "fanganE",
+  "mode": "frozen",
+  "selection": {
+    "criterion": "minimum development composite distillation loss",
+    "best_epoch": 1,
+    "best_dev_loss": 0.6856444478034973,
+    "best_dev": {
+      "epoch": 1,
+      "train_loss": 0.6606671242713928,
+      "train_queries": 4000,
+      "optimizer_steps": 500,
+      "dev": {
+        "total": 0.6856444478034973,
+        "rank_kl": 0.7690957188606262,
+        "rank_ce": 1.1674295663833618,
+        "route_kl": 0.2604176700115204,
+        "route_ce": 1.0543129444122314
+      },
+      "dev_cascade_R1": 58.3,
+      "dev_fixed_D0_route": {
+        "R@1": 59.099999999999994,
+        "R@5": 81.5,
+        "R@10": 88.4,
+        "MdR": 1.0,
+        "MnR": 8.303,
+        "queries": 1000,
+        "deep_queries": 718,
+        "vlm_calls": 27800,
+        "budget": 27824,
+        "fixes_vs_original": 143,
+        "harms_vs_original": 64,
+        "route_counts": {
+          "light": 282,
+          "deep": 718
+        }
+      },
+      "dev_deep_queries": 717
+    }
+  },
+  "calibration": {
+    "gallery": 7,
+    "temperature": 0.8,
+    "soft_target_cross_entropy": 0.6461314575669885,
+    "soft_target_brier": 0.09710576162364982,
+    "hard_outcome_accuracy": 0.849,
+    "outcome_names": [
+      "harm",
+      "unchanged",
+      "fix"
+    ]
+  },
+  "holdout_gallery_8": {
+    "evaluation_protocol": "one-time offline replay; no new VLM calls",
+    "fanganE": {
+      "R@1": 57.4,
+      "R@5": 80.80000000000001,
+      "R@10": 87.5,
+      "MdR": 1.0,
+      "MnR": 8.574,
+      "queries": 1000,
+      "deep_queries": 719,
+      "vlm_calls": 27816,
+      "budget": 27824,
+      "fixes_vs_original": 119,
+      "harms_vs_original": 51,
+      "route_counts": {
+        "light": 281,
+        "deep": 719
+      }
+    },
+    "D0_light_confidence_cascade": {
+      "R@1": 57.8,
+      "R@5": 80.7,
+      "R@10": 87.4,
+      "MdR": 1.0,
+      "MnR": 8.56,
+      "queries": 1000,
+      "deep_queries": 720,
+      "vlm_calls": 27800,
+      "budget": 27824,
+      "fixes_vs_original": 114,
+      "harms_vs_original": 42,
+      "route_counts": {
+        "light": 280,
+        "deep": 720
+      }
+    },
+    "paired_bootstrap_vs_D0": {
+      "delta": -0.4,
+      "ci95": [
+        -1.6,
+        0.8
+      ],
+      "p_delta_le_0": 0.7716
+    }
+  },
+  "budget": {
+    "calls": 27816,
+    "maximum": 27824,
+    "within_budget": true
+  }
+}

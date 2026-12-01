@@ -1,0 +1,896 @@
+%%
+%% Copyright 2019-2026 Elsevier Ltd
+%% Template article for cas-dc documentclass (Expert Systems with Applications)
+%% Chinese Draft Version inheriting DEPC/cas-dc layout
+%%
+
+% !TeX program = xelatex
+\makeatletter
+\def\input@path{{components/tex/}{components/fonts/}}
+\makeatother
+\input{components/tex/project-fonts.tex}
+\ifdefined\pdfminorversion\pdfminorversion=7\fi
+\documentclass[a4paper,fleqn]{cas-dc}
+
+% ===================== Packages =====================
+\usepackage{xeCJK}
+\setmainfont[
+  Path=/usr/share/fonts/opentype/urw-base35/,
+  Extension=.otf,
+  UprightFont=NimbusRoman-Regular,
+  BoldFont=NimbusRoman-Bold,
+  ItalicFont=NimbusRoman-Italic,
+  BoldItalicFont=NimbusRoman-BoldItalic
+]{NimbusRoman}
+\setsansfont[
+  Path=/usr/share/fonts/opentype/urw-base35/,
+  Extension=.otf,
+  UprightFont=NimbusSans-Regular,
+  BoldFont=NimbusSans-Bold,
+  ItalicFont=NimbusSans-Italic,
+  BoldItalicFont=NimbusSans-BoldItalic
+]{NimbusSans}
+\setmonofont[
+  Path=/usr/share/fonts/opentype/urw-base35/,
+  Extension=.otf,
+  Scale=0.86,
+  UprightFont=NimbusMonoPS-Regular,
+  BoldFont=NimbusMonoPS-Bold,
+  ItalicFont=NimbusMonoPS-Italic,
+  BoldItalicFont=NimbusMonoPS-BoldItalic
+]{NimbusMonoPS}
+\setCJKmainfont[
+  BoldFont={Noto Sans CJK SC Medium},
+  ItalicFont={AR PL UKai TW MBE}
+]{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\xeCJKsetup{CJKmath=false, PunctStyle=quanjiao}
+
+\usepackage{ragged2e}
+\usepackage[authoryear,round,semicolon,sort]{natbib}
+\usepackage{xurl}
+\urlstyle{same}
+\makeatletter
+\DeclareRobustCommand{\ESWAand}{\ifNAT@swa\space\&\else\space and\fi}
+\makeatother
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{graphicx}
+\graphicspath{{components/figures/}}
+\usepackage{capt-of}
+\usepackage{amsmath,amssymb}
+\usepackage{pifont}
+\newcommand{\cmark}{\ding{51}}
+\newcommand{\xmark}{\ding{55}}
+\usepackage{tabularx}
+\usepackage{array}
+
+\setlength{\emergencystretch}{1.6em}
+\hypersetup{hypertexnames=false,pdfauthor={Anonymous authors},citecolor=black,urlcolor=black,linkcolor=black}
+\ifdefined\pdfsuppresswarningpagegroup\pdfsuppresswarningpagegroup=1\fi
+
+% Float/Algorithm Chinese localization matching ESWA double-column style
+\renewcommand{\figurename}{图}
+\renewcommand{\tablename}{表}
+\floatname{algorithm}{算法}
+\algrenewcommand\algorithmicrequire{\textbf{输入：}}
+\algrenewcommand\algorithmicensure{\textbf{输出：}}
+
+% ===================== Figure/table captions formatting =====================
+\newcommand{\ESWAcaptionfont}{%
+  \normalfont\fontsize{8pt}{10.5pt}\selectfont
+}
+
+\ExplSyntaxOn
+\cs_set_protected:Npn \__make_fig_caption:nn #1#2
+  {
+    \l_fig_align_tl
+    \skip_vertical:N \l_fig_abovecap_skip
+    \hbox_set:Nn \cascaptionbox
+      {
+        \ESWAcaptionfont
+        \mbox{\textbf{\color{scolor}#1.}}~#2
+      }
+    \parbox{\l_fig_width_dim}
+      {
+        \ESWAcaptionfont
+        \parindent=0pt\relax
+        \dim_compare:nNnTF
+          {\box_wd:N \cascaptionbox} > {\l_fig_width_dim}
+          {
+            \justifying
+            \parindent=0pt\relax
+            \noindent\mbox{\textbf{\color{scolor}#1.}}~#2\par
+          }
+          {
+            \centering
+            \noindent\box_use:N \cascaptionbox\par
+          }
+      }
+    \skip_vertical:N \l_fig_belowcap_skip
+  }
+\cs_set_protected:Npn \__make_tbl_caption:nn #1#2
+  {
+    \l_tbl_align_tl
+    \skip_vertical:N \l_tbl_abovecap_skip
+    \parbox{\l_tbl_width_dim}
+      {
+        \ESWAcaptionfont
+        \justifying
+        \parindent=0pt\relax
+        \noindent\textbf{\color{scolor}#1}\par
+        \noindent#2\par\vskip4pt
+      }
+    \skip_vertical:N \l_tbl_belowcap_skip
+  }
+\ExplSyntaxOff
+
+% ===================== Author Definitions =====================
+\def\tsc#1{\csdef{#1}{\textsc{\lowercase{#1}}\xspace}}
+\tsc{WGM}
+\tsc{QE}
+\tsc{EP}
+\tsc{PMS}
+\tsc{BEC}
+\tsc{DE}
+
+% =====================================================================
+% ESWA Submission Mandatory Highlights (<= 85 characters per bullet in EN):
+% 1. Stronger retrieval backbones suffer higher harmful flip rates under naive VLM rerank.
+% 2. Clause-targeted GRPO counterfactual verification resolves multi-event VLM ambiguity.
+% 3. Margin-preserving log-odds fusion boosts 150M, 2B, and 8B retrievers consistently.
+% 4. Calibrated routing achieves 7.6x online throughput speedup with monotonic Pareto gain.
+% 5. Neyman-Pearson conformal risk control bounds harmful flips on exchangeable galleries.
+% =====================================================================
+
+\begin{document}
+\justifying
+\setlength{\parindent}{2em}
+
+\let\WriteBookmarks\relax
+\def\floatpagepagefraction{1}
+\def\textpagefraction{.001}
+
+% ===================== Short Title / Short Authors =====================
+\shorttitle{风险受控视频检索的校准路由与反事实核验}
+\shortauthors{Anonymous authors}
+\ExplSyntaxOn
+\cs_gset:Npn \__first_footerline: {}
+\ExplSyntaxOff
+\let\printorcid\relax
+
+% ===================== Title =====================
+\title[mode=title]
+{面向风险受控文本到视频检索的校准决策路由与强化学习反事实核验框架}
+
+% ===================== Authors =====================
+\author[1]{匿名作者}
+
+\address[1]{双盲审稿阶段隐去作者单位信息}
+
+% ===================== Abstract =====================
+\begin{abstract}
+\noindent
+两阶段文本到视频检索系统通常结合快速嵌入粗排模型与冻结视觉语言大模型（Vision-Language Models, VLMs）以提升细粒度语义对齐性能。然而，将生成式视觉语言模型部署为高可靠的智能检索决策系统仍面临两大核心瓶颈：一是确认偏置引发的有害翻转（Harmful Flips），即二元“是/否”核验极易对视觉相近的硬负样本赋予虚高置信度——本文在跨越两个数量级的三档检索骨干（150M、2B 与 8B）上系统揭示，随着一阶段检索器变强，无路由全量 VLM 重排的有害翻转率反而从 14.30\% 单调恶化至 28.11\%；二是多事件长查询逐候选精排带来的高昂在线推理延迟。针对上述问题，本文在不微调任何视觉或多模态参数的前提下，提出一种模型无关的校准决策路由与强化学习反事实核验专家系统框架。首先，在细粒度核验层，提出局部脆弱子句定位与词重叠保护的组相对策略优化（Group Relative Policy Optimization, GRPO）机制，通过自然语言推理矛盾门控与最小编辑约束训练轻量 3B 文本策略，合成针对单一脆弱事件的高判别力反事实假设，并设计保留原始余弦置信边幅的多证据对数几率融合规则。其次，在系统决策层，构建基于温度缩放校准的“直接采纳—轻量核验—深度多选”三阶段自适应级联路由，并引入基于似然比统计量的 Neyman--Pearson 共形风险控制（NP-CRC），在可交换图库上对二阶段排序倒退风险给出有限样本理论保证。在 ActivityNet Captions 全量标准测试集（$4,917\times 4,917$）与 MSR-VTT 1K-A（$1,000\times 1,000$）上的广泛实验表明：本文方法在 150M、2B 与 8B 三档零样本骨干上均取得一致且统计显著的性能跃升，最高将 R@1 分别推升至 69.66\%（较 8B 粗排提升 9.58 个百分点，较 150M 粗排提升 29.87 个百分点）与 57.90\%；同时，校准路由在预热在线服务实测中实现 $7.6\times$ 系统吞吐量加速（单查询均摊耗时由 4.43\,s 降至 0.58\,s），且 NP-CRC 在同规模可交换图库上将经验有害翻转率严格约束在预设风险上界以内（$\alpha=3\%$ 时实测仅 1.44\%）。
+\end{abstract}
+
+\begin{keywords}
+文本到视频检索
+\sep 视觉语言模型核验
+\sep 反事实强化学习
+\sep 自适应决策路由
+\sep 共形风险控制
+\end{keywords}
+
+\maketitle
+
+% =====================================================================
+\section{引言}
+\label{sec:intro}
+
+文本到视频检索（Text-to-Video Retrieval, T2VR）旨在根据自然语言描述从大规模视频库中精准定位语义一致的目标视频，是多模态内容检索、智能媒资归档、视频监控取证与知识型专家系统的核心基础模块~\citep{luo2022clip4clip,eltahir2024autoarabic,nallappan2024cbvr,wang2026lagc}。得益于大规模图文与视文对比预训练~\citep{radford2021clip,zhai2023siglip,wang2024internvid}，以 CLIP4Clip~\citep{luo2022clip4clip}、X-Pool~\citep{gorti2022xpool}、T-MASS~\citep{wang2024tmass} 和 Video-ColBERT~\citep{reddy2025videocolbert} 为代表的双编码器及晚期交互架构，可通过离线预计算视频索引与亚毫秒级最大内积搜索实现高效全库粗排。近年来，基于多模态大语言模型（MLLM）统一表征的检索骨干（如 InternVideo2~\citep{wang2024internvideo2}、LamRA~\citep{liu2025lamra} 与 Qwen3-VL-Embedding~\citep{li2026qwen3vlemb}）进一步刷新了零样本视频检索基线。然而，将复杂长段落查询与长时程多事件视频压缩至单一或有限向量空间仍不可避免地造成细粒度信息损失：当查询包含多阶段动作转换、主体数量约束、局部属性修饰或状态否定时，一阶段余弦相似度往往在真实目标视频与共享相同场景背景的“硬负样本（Hard Negatives）”之间呈现微弱分差甚至排序倒置~\citep{qian2026serf,oyama2026sali}。
+
+为弥补双编码器表征的组合语义盲区，近期研究广泛探索将预训练生成式视觉语言大模型（VLM）作为零样本重排器引入二阶段流水线~\citep{li2023blip2,sun2023chatgpt,tzachor2026vidvec}，借助跨模态深度自注意力交互对粗排候选池（Top-$K$）执行逐一核验。尽管这一“嵌入粗排 + 大模型精排”范式颇具吸引力，但将其转化为可实际部署的高可靠智能决策系统时，仍面临两个尚未被充分揭示与解决的根本性挑战。
+
+\begin{figure}[pos=t,abovecap=2pt,belowcap=0pt]
+    \centering
+    \includegraphics[width=\columnwidth]{Fig.1.pdf}
+    \caption{文本到视频二阶段核验范式对比。(a) 传统无路由全量 VLM 重排对所有查询无差别调用核验，抹平粗排置信边幅，导致强骨干下有害翻转率（HFR）急剧攀升且吞吐低至 0.23 查询/秒；(b) 本文提出的校准决策路由与局部反事实强化学习核验框架，按不确定性动态分流并施加共形风险门控，实现 $7.6\times$ 在线吞吐加速与风险受控的一致性精度跃升。}
+    \label{fig:paradigm}
+    \vspace{-2mm}
+\end{figure}
+
+第一，\textbf{冻结 VLM 的确认偏置会导致严重的“有害翻转”，且一阶段检索骨干越强，盲目重排的误伤比例反而越恶化。} 如图~\ref{fig:paradigm}(a) 所示，现有 VLM 精排普遍采用逐点二元匹配提问（“该视频是否匹配查询？请回答 Yes 或 No”）。由于通用指令微调使 VLM 具有显著的迎合与确认偏置（Confirmation Bias），只要候选硬负样本包含查询提及的主要背景或高频物体（例如同为“湖面滑水”或“田径赛场”的近似视频），VLM 便倾向于输出极高的肯定对数几率，从而忽略局部子句中的关键动作差异。更值得警惕的是，本文在 ActivityNet Captions（$4,917\times 4,917$）与 MSR-VTT（$1,000\times 1,000$）上跨越 150M、2B 与 8B 三档检索骨干开展系统实验后发现一个反直觉的物理规律：随着一阶段检索器参数规模增大、基线精度升高，无路由纯 VLM 二元重排的\textbf{有害翻转率（Harmful Flip Rate, HFR，即一阶段原本排第 1 的正确查询被二阶段错误推翻的比例）呈严格单调恶化趋势}——在 ActivityNet 上由 14.30\%（150M）升至 16.70\%（2B）再到 18.21\%（8B），在 MSR-VTT 上更高达 26.26\% $\to$ 27.85\% $\to$ 28.11\%（甚至导致 8B 模型总 R@1 较粗排倒退 6.00 个百分点）。同时，若直接提示未经专门对齐的大语言模型对整段文本“盲目改写”生成反事实干扰项以构造多选对比，在密集图库下往往会因同时篡改多处背景词汇而稀释注意力，其在 150M 与 2B 骨干上的核验精度甚至低于朴素二元提问（在 ActivityNet 全库上最多倒退 1.77 个百分点）。此外，常规二阶段融合惯用的逐查询最小—最大（Min--Max）分数归一化会将 0.001 的微弱平局与 0.25 的高置信领先强行拉伸至同一 $[0,1]$ 区间，彻底破坏强检索骨干的几何边幅先验。
+
+第二，\textbf{无差别全量核验带来难以承受的在线服务延迟，且缺乏对排序劣化风险的分布无关统计约束。} 对每条查询的 $K=16$ 个候选视频逐一执行多选置换去偏与二元核验需要高达 48 次多模态前向推理。即便在配备 PagedAttention 与前缀键值缓存（Prefix KV Cache）~\citep{kwon2023vllm} 的高性能推理引擎上，本文在线实测表明全量核验的系统吞吐量仅为 0.226 查询/秒（均摊每条查询耗时 4.43\,s）。事实上，相当比例的查询在一阶段粗排时已具备极高的余弦边幅把握，或仅凭轻量 Top-5 二元探针即可消解局部歧义；仅少量存在细粒度事件混淆的长尾难例真正需要深度反事实多选推理。与此同时，在金融合规审核、医疗影像检索或司法视频取证等高风险专家系统场景中~\citep{bates2021rcps,angelopoulos2024crc}，系统管理员迫切需要显式设定可容忍的“最大允许误翻风险阈值 $\alpha$”（例如不超过 3\%），当二阶段核验置信度不足以安全推翻一阶段首位时自动回退至粗排结果，而现有视频检索重排方法普遍缺乏此类有限样本安全保障机制。
+
+为协同攻克上述精度、效率与安全性难题，本文提出一种\textbf{模型无关的校准决策路由与强化学习反事实核验框架}（如图~\ref{fig:paradigm}(b) 所示）。整个系统完全运行于冻结的现成检索骨干与冻结的 8B 量化视觉语言模型之上，无需在目标视频数据集上微调任何视觉编码器或多模态主干参数，仅需在消费级显卡上训练轻量纯文本低秩适配器（LoRA）~\citep{hu2022lora} 与统计标定参数。具体而言，针对长段落多事件混淆，本文将查询拆解为事件子句序列，定位最易引发跨模态混淆的单一“脆弱子句”，并利用带词重叠最小编辑约束与自然语言推理（NLI）矛盾门控的组相对策略优化（GRPO）~\citep{shao2024deepseekmath,yu2025dapo} 训练 3B 反事实生成策略；该策略以冻结 VLM 在真实视频与硬负样本之间的多选对数几率边幅作为直接奖励信号，迫使模型学会“仅翻转关键动作或主体属性而严格保留其余上下文”的外科手术式改写。随后，设计保留原始余弦边幅的多证据对数几率融合准则，无损整合一阶段几何相似度、二元首词元对数几率与循环置换去偏的反事实多选证据。在在线服务阶段，提出经温度缩放校准的三阶段级联决策路由器（支持受限词元解码的 \texttt{LoRA-JEV} 多槽位联合预测器与零训练粗排分差分配策略），按单位调用边际净收益将查询动态分流至 \texttt{Accept}（0 次请求）、\texttt{Light}（5 次请求）与 \texttt{Deep}（深度反事实核验），并构建基于 Neyman--Pearson 对数似然比统计量的共形风险控制器（NP-CRC），对“推翻粗排首位”这一关键决策施加有限样本风险上界。
+
+本文的主要贡献归纳如下：
+\begin{enumerate}
+    \setlength{\itemsep}{2pt}
+    \setlength{\parsep}{0pt}
+    \setlength{\topsep}{3pt}
+    \item \textbf{揭示强检索骨干下盲目重排的有害翻转恶化规律并提出保边幅多证据融合：} 通过跨越 150M、2B 与 8B 三个数量级的双基准消融，首次定量证实一阶段骨干越强，无路由 VLM 重排的有害翻转率反而单调恶化（最高达 28.11\%），同时揭示逐查询 Min--Max 归一化对强骨干余弦边幅的畸变机理，进而提出在开发集严格冻结的保边幅对数几率融合准则，经开发集重拟合留一消融验证了二元核验与反事实多选两路证据的互补统计显著性。
+    \item \textbf{提出脆弱子句靶向与词重叠保护的反事实强化学习核验机制：} 设计“单子句局部替换 + 原文上下文拼接”的多事件反事实构造范式，结合 DeBERTa-v3 矛盾过滤与 $\ge 0.45$ 词重叠最小编辑约束，通过 GRPO 算法优化冻结 VLM 正负样本多选边幅奖励，彻底克服了免训练大模型盲目改写引发的奖励黑客与密集图库掉点问题，且支持零样本跨骨干与跨数据集直接迁移。
+    \item \textbf{构建温度校准三阶段自适应路由与 Neyman--Pearson 共形风险控制体系：} 将检索精排形式化为预算受限的序贯决策与假设检验问题，实现严格单调递增的预算—精度帕累托前沿与实测 $7.6\times$ 在线服务吞吐加速；所提出的似然比 NP-CRC 门控克服了常规概率差阈值过度弃权的缺陷，在可交换图库全风险区间（$\alpha\in[0.01,0.10]$）内严格满足有限样本有害翻转上界。
+    \item \textbf{全面严谨的跨尺度实验验证与工程部署启示：} 在 ActivityNet Captions 全量 \texttt{val\_1}（$4,917\times 4,917$）和 MSR-VTT 1K-A（$1,000\times 1,000$）上，本文插件将零样本 8B（及 2B）骨干推升至 69.66\%（69.33\%）与 57.90\%（57.70\%）R@1，大幅超越 LamRA、Video-ColBERT、T-MASS、SERF（2026）与 SAVE（2026）等代表性方法；同时通过同服务实例重打分公平对比，诚实揭示了零训练“最小子句分差规则”可作为子句定位的零开销工程平替方案。
+\end{enumerate}
+
+本文其余章节组织如下：第~\ref{sec:related} 节回顾文本到视频检索骨干、视觉语言模型重排与自适应共形决策相关研究；第~\ref{sec:method} 节详述所提出的首词元核验探针、靶向反事实强化学习、保边幅对数几率融合及校准路由与风险控制算法；第~\ref{sec:exp} 节报告双基准对比实验、跨尺度消融、在线吞吐实测与敏感性分析；第~\ref{sec:discussion} 节深入探讨可交换性偏移边界与工程部署启示；第~\ref{sec:conclusion} 节总结全文。
+
+% =====================================================================
+\section{相关工作}
+\label{sec:related}
+
+\subsection{文本到视频检索表征学习与骨干网络}
+\label{subsec:rel_backbone}
+
+主流文本到视频检索方法围绕跨模态对齐粒度与基础模型规模演化出三条技术路线。第一类为基于预训练视觉—语言双编码器的高效全局或帧级聚合模型。CLIP4Clip~\citep{luo2022clip4clip} 率先将图像预训练 CLIP~\citep{radford2021clip} 迁移至视频检索，系统评估了均值池化、序列 Transformer 与紧耦合融合；Frozen-in-Time~\citep{bain2021frozen} 与 ViCLIP~\citep{wang2024internvid} 通过大规模视文时空对比预训练增强动态表征；T-MASS~\citep{wang2024tmass} 将文本建模为随机弹性嵌入体以适配视频语义多样性，并常配合测试集双软最大（Dual Softmax）后处理提升指标；近期工作 SERF~\citep{qian2026serf} 引入语义增强与重构反馈紧致跨模态距离，SAVE~\citep{zhao2026save} 则融合专用语音分支与软对齐机制强化视听联合检索，Wang 等~\citep{wang2026lagc} 结合局部属性图卷积与对比学习改进细粒度跨模态匹配。第二类为多粒度与晚期交互（Late Interaction）架构，如 X-Pool~\citep{gorti2022xpool}、X-CLIP~\citep{ma2022xclip}、Video-ColBERT~\citep{reddy2025videocolbert} 以及引入电影语法跨镜头关系匹配的 SALI~\citep{oyama2026sali}，通过保留词元与视频帧块之间的细粒度最大相似度矩阵缓解全局池化瓶颈，但仍受限于双塔编码器的独立表征容量。第三类为多模态大模型驱动的检索器：InternVideo2~\citep{wang2024internvideo2} 通过扩展至 6B 规模的多阶段视文微调构建强视频基础模型；LamRA~\citep{liu2025lamra} 与 Qwen3-VL-Embedding~\citep{li2026qwen3vlemb} 将多模态指令大模型适配为统一嵌入提取器；VidVec~\citep{tzachor2026vidvec} 则挖掘 7B 视频大模型中间层表征并结合文本上下文校准与生成式大模型精排取得领先性能。与需要全量微调十亿级视觉参数或对每条查询固定捆绑重型生成精排的方案正交，本文将一阶段检索器视为可插拔黑盒，重点研究如何在任意规模（150M 至 8B）冻结检索器之上构建低开销、低翻转风险的可信核验插件。
+
+\subsection{视觉语言模型重排与反事实推理}
+\label{subsec:rel_cf}
+
+利用大语言模型或视觉语言模型对初始检索候选集进行精排已在文本检索与多模态检索中展现显著潜力~\citep{li2023blip2,sun2023chatgpt}。早期方案多依赖自由文本思维链生成或逐点二元相关性打分，不仅自回归解码耗时严重，且极易受位置偏置（Position Bias）~\citep{pezeshkpour2024order}、选项符号偏置（Selection Bias）~\citep{zheng2024selection} 及肯定倾向干扰。为提升细粒度判别力，反事实数据增强与对比推理思想~\citep{kaushik2020learning} 被引入多模态理解：通过围绕原查询构造语义相近但关键事实相悖的负向假设，将孤立的“图文是否匹配”转化为更具约束力的多项选择判别。然而，直接采用零样本提示令通用小模型改写复杂视频段落存在两大缺陷：一是模型倾向于无目的替换背景名词或堆砌生僻无关词，导致虚假的“奖励黑客（Reward Hacking）”或语义偏离；二是在包含十余个子句的长视频描述中，整段重写会破坏非目标事件的上下文锚点。近期，组相对策略优化（GRPO）~\citep{shao2024deepseekmath} 及其改进型 DAPO~\citep{yu2025dapo} 省去了独立价值评论家网络，在组内采样相对优势驱动下展现出优异的推理策略对齐效率。本文首次将局部脆弱子句拆解、词重叠最小编辑门控与 GRPO 强化学习相结合，使轻量 3B 文本模型专门针对冻结 VLM 的视觉盲区合成高信息量反事实探针。
+
+\subsection{自适应模型级联与共形风险控制}
+\label{subsec:rel_crc}
+
+面对大模型高昂的推理成本，FrugalGPT~\citep{chen2023frugalgpt} 等模型级联范式通过置信度评估将简单请求留给轻量模型，仅将疑难样本路由至重型模型。但现代深度神经网络普遍存在置信度失准（过自信）问题~\citep{guo2017calibration}，未经校准的原始路由分数难以在严格调用预算下给出最优分配。在安全关键决策领域，分布无关的共形预测与风险控制预测集（RCPS）~\citep{bates2021rcps} 及其推广框架共形风险控制（Conformal Risk Control, CRC）~\citep{angelopoulos2024crc} 为单调有界损失提供了无需分布假设的有限样本期望风险保证。然而，若将标准 CRC 直接套用于检索重排的 Top-1 概率差，校准阈值极易因重排分数尺度压缩而退化为极端保守的“全盘弃权”，丧失精排增益。受经典 Neyman--Pearson 最优假设检验引理~\citep{neyman1933} 启发，本文针对“采纳二阶段新首位”与“保留一阶段原首位”之间的二元竞争关系构造对数似然比检验统计量，在严格满足可交换图库风险上界的同时最大化有益翻转召回率。
+
+% =====================================================================
+\section{本文方法}
+\label{sec:method}
+
+\subsection{问题定义与总体架构}
+\label{subsec:overview}
+
+设自然语言查询为 $q$，候选视频图库为 $\mathcal{V}=\{v_1,v_2,\dots,v_N\}$。冻结的一阶段检索器 $E_{\mathrm{ret}}$ 将查询与视频映射至单位超球面嵌入空间，并按原始余弦相似度 $s_0(q,v)=\langle E_{\mathrm{ret}}(q),E_{\mathrm{ret}}(v)\rangle$ 降序排列得到初始候选池 $\mathcal{C}_K(q)=(v_{(1)},v_{(2)},\dots,v_{(K)})$（其中 $K \ll N$，默认 $K=16$），记一阶段前两名边幅为 $\Delta_0(q)=s_0(q,v_{(1)})-s_0(q,v_{(2)})$。我们的目标是在保持一阶段检索器 $E_{\mathrm{ret}}$ 与二阶段视觉语言核验模型 $\mathcal{M}_{\mathrm{vlm}}$ 权重完全冻结的前提下，输出更新后的候选排序 $\hat{\pi}(q)$，在给定平均每查询 VLM 调用预算 $B$ 与最大允许有害翻转率风险水平 $\alpha\in(0,1)$ 的双重约束下最大化检索精度（如 R@1），同时控制有害翻转事件 $\mathcal{E}_{\mathrm{harm}}(q)=\mathbb{I}[\mathrm{rank}_0(q)=1 \wedge \mathrm{rank}_{\hat{\pi}}(q)>1]$ 的发生概率。
+
+\begin{figure*}[width=\textwidth,pos=t,align=\raggedright,abovecap=2pt,belowcap=0pt]
+    {\centering
+    \includegraphics[width=1.0\linewidth]{Fig.2.pdf}
+    \par}
+    \caption{本文提出的校准决策路由与强化学习反事实核验系统总体架构。左侧（阶段 I）展示离线纯文本策略学习与无泄漏三分标定流程：包括多槽位受限词元解码路由器 \texttt{LoRA-JEV}、基于 NLI 矛盾门控与词重叠约束的局部脆弱子句 GRPO 反事实策略训练，以及在独立开发集（\texttt{dev}）与校准集（\texttt{calib}）上的融合系数和风险阈值标定。右侧（阶段 II）展示在线零生成首词元核验级联与 Neyman--Pearson 共形风险控制推理流程。}
+    \label{fig:architecture}
+    \vspace{-2mm}
+\end{figure*}
+
+如图~\ref{fig:architecture} 所示，本文框架由离线轻量策略学习与标定（阶段 I）和在线风险受控级联推理（阶段 II）两大部分组成，核心包含四个紧密耦合的功能模块：（1）基于视频前缀键值缓存的零生成首词元对数几率核验探针（第~\ref{subsec:vlm_probe} 节）；（2）脆弱子句定位与词重叠保护的靶向反事实 GRPO 强化学习（第~\ref{subsec:grpo} 节）；（3）保留原始余弦边幅的多证据对数几率校准融合（第~\ref{subsec:fusion} 节）；以及（4）温度校准三阶段自适应路由与 Neyman--Pearson 共形风险控制门控（第~\ref{subsec:routing_crc} 节）。
+
+\subsection{基于视频前缀缓存的首词元对数几率核验}
+\label{subsec:vlm_probe}
+
+常规 VLM 重排依赖多词元自由文本生成，不仅因逐词元自回归解码拉低吞吐量，且离散文本输出丢失了细粒度置信度梯度。为此，本文将全部二阶段跨模态核验统一设计为\textbf{最大生成长度等于 1（\texttt{max\_tokens = 1}）的首词元对数几率探针（First-Token Log-Odds Probing）}，并在消息构造中将候选视频均匀采样的 $F_{\mathrm{vlm}}$ 帧视觉词元固定置于用户提示最前端，而后拼接不同文本查询或置换选项。借助 vLLM 引擎的自动前缀键值缓存（Automatic Prefix Caching）~\citep{kwon2023vllm}，同一候选视频在多次二元或置换多选提问间可直接复用视觉编码与底层 Transformer 键值状态，消除重复视觉投影开销。
+
+\paragraph{二元匹配对数几率探针（Yes/No Probing）}
+对于候选视频 $v\in\mathcal{C}_K(q)$ 与原查询 $q$，向冻结 $\mathcal{M}_{\mathrm{vlm}}$ 输入紧凑指令提示，并在首词元位置提取词表对数几率向量 $\boldsymbol{\ell}(v,q)\in\mathbb{R}^{|\mathcal{W}|}$。为消除大小写与前导空白分词差异，聚合肯定词元集合 $\mathcal{T}_{\mathrm{yes}}=\{\text{``Yes''},\text{``yes''},\text{``YES''}\}$ 与否定词元集合 $\mathcal{T}_{\mathrm{no}}=\{\text{``No''},\text{``no''},\text{``NO''}\}$ 的对数和指数，定义二元核验对数几率分数：
+\begin{equation}
+\begin{aligned}
+s_{\mathrm{yes}}(q,v) &= \log \sum_{t\in\mathcal{T}_{\mathrm{yes}}}\exp\!\big(\ell_t(v,q)\big) \\
+&\quad - \log \sum_{t\in\mathcal{T}_{\mathrm{no}}}\exp\!\big(\ell_t(v,q)\big).
+\end{aligned}
+\label{eq:yesno_logodds}
+\end{equation}
+相较于在 $[0,1]$ 区间极易发生数值饱和的 Sigmoid 概率 $\sigma(s_{\mathrm{yes}})$（例如对数几率 $6.0$ 与 $11.0$ 映射为概率后均趋近于 $0.998\sim 0.99998$），式~\eqref{eq:yesno_logodds} 在线性对数几率域完整保留了不同高置信候选之间的相对排序区分度。
+
+\paragraph{循环置换去偏的反事实多选探针（Permutation-Debiased Forced-Choice Probing）}
+当面对多个包含相似场景与主体的硬负样本时，单独考察 $s_{\mathrm{yes}}(q,v)$ 难以抑制 VLM 的肯定偏置。设针对查询 $q$ 构造了 $m$ 条语义互斥的反事实干扰假设 $\mathcal{H}(q)=\{h_1,\dots,h_m\}$（默认 $m=3$），我们将原查询 $q$、$m$ 条反事实假设以及显式兜底拒绝项 $h_{\mathrm{none}}=\text{``以上描述均不完全准确''}$ 组装为 $(m+2)$ 选 1 的受限多项选择题（对应选项标签集合 $\mathcal{O}=\{\text{A},\text{B},\dots\}$）。由于视觉语言模型对选项位置与字母符号存在固有偏置~\citep{pezeshkpour2024order,zheng2024selection}，我们对前 $(m+1)$ 个语义选项施加 $P$ 次确定性循环移位置换 $\{\pi_r\}_{r=1}^P$（默认 $P=2$，令真实查询 $q$ 在不同置换下落入不同选项槽位，兜底项固定置于末尾），并在每次提问中仅在合法选项字母集合 $\mathcal{O}$ 上计算温度受限 Softmax 概率，进而取原查询对应槽位概率的置换均值与截断对数几率：
+\begin{equation}
+\begin{aligned}
+p_{\mathrm{fc}}(q\mid v,\mathcal{H}) &= \frac{1}{P}\sum_{r=1}^{P}\frac{\exp\!\big(\ell_{\pi_r(q)}(v,\pi_r(\mathcal{H}))\big)}{\sum_{o\in\mathcal{O}}\exp\!\big(\ell_o(v,\pi_r(\mathcal{H}))\big)},\\[4pt]
+\tilde{\ell}_{\mathrm{fc}}(q,v) &= \mathrm{clip}\!\left(\log\frac{\max(p_{\mathrm{fc}},\,\varepsilon)}{\max(1-p_{\mathrm{fc}},\,\varepsilon)},\,-L_{\max},\,L_{\max}\right),
+\end{aligned}
+\label{eq:fc_logodds}
+\end{equation}
+其中 $\varepsilon=10^{-6}$ 为数值平滑项，$L_{\max}=8.0$ 用于防止极端尖峰对数几率主导下游融合。通过引入语义互斥的近邻竞争项与“以上均非”出口，原本对硬负样本虚高的肯定响应被精准分流至对应的反事实选项或拒绝项，从而实现对细微事件偏差的高灵敏度甄别。
+
+\subsection{脆弱子句定位与词重叠保护的靶向反事实强化学习}
+\label{subsec:grpo}
+
+多选探针式~\eqref{eq:fc_logodds} 的判别上限直接取决于反事实假设集 $\mathcal{H}(q)$ 的质量：若干扰项与原查询差异过大（如无关场景拼凑），VLM 可轻易排除全部干扰项而退化为无约束肯定；若在多事件长段落上同时改写多个子句，则会破坏无关正确子句的时序上下文。为此，本文提出“脆弱子句局部拆解 + 词重叠最小编辑门控 + GRPO 边幅强化学习”的三步生成机制。
+
+\paragraph{多事件脆弱子句定位与局部拼接}
+给定包含多阶段叙述的查询文本 $q$，按句末标点与时序连接词将其切分为有序事件子句序列 $q=[c_1,c_2,\dots,c_L]$（对单句简短查询有 $L=1$）。我们的核心设计思想是：\textbf{每次仅定位并改写最容易在 Top-$K$ 候选视频间引发混淆的唯一脆弱子句 $c_{i^*}$，而将其余 $L-1$ 个子句原封不动拼接回原段落}：
+\begin{equation}
+\begin{aligned}
+h_j &= \mathrm{Splice}(q, i^*, \tilde{c}_j) \\
+&= [c_1,\dots,c_{i^*-1},\tilde{c}_j,c_{i^*+1},\dots,c_L], \quad j=1,\dots,m.
+\end{aligned}
+\label{eq:splice}
+\end{equation}
+为定位脆弱索引 $i^*\in\{1,\dots,L\}$，本文设计并对比了两种互补定位器：
+\begin{enumerate}
+    \setlength{\itemsep}{1pt}
+    \setlength{\parsep}{0pt}
+    \item \textbf{多槽位联合认知路由器（\texttt{LoRA-JEV}）选句槽位：} 基于轻量纯文本基座模型（Qwen3-4B~\citep{yang2025qwen3} + LoRA 适配器），将查询子句列表 $[c_1,\dots,c_L]$ 及粗排前 5 名标准化相似度摘要构造为结构化提示，在三个预置特殊槽位词元（\texttt{<ACT>}、\texttt{<CLS>}、\texttt{<FRG>}）上执行单次前向无解码受限词表分类，同时输出路由动作分布 $\boldsymbol{z}_{\mathrm{act}}\in\mathbb{R}^3$、脆弱子句索引分布 $\boldsymbol{z}_{\mathrm{cls}}\in\mathbb{R}^{L}$ 与脆弱语义类型（动作 \texttt{action}、主体物体 \texttt{object}、时序 \texttt{temporal}、数量属性 \texttt{count/attr}）。训练监督信号采自不相交训练集上的反事实消融神谕（Oracle）：凡局部核验能带来最大边幅增益的子句即标为目标索引。
+    \item \textbf{零训练粗排对齐最小分差规则（Min-Gap Rule）：} 针对追求极致轻量化、不希望额外维护选句分类器的部署场景，直接利用一阶段检索器计算各独立子句 $c_i$ 与粗排首位视频 $v_{(1)}$ 及紧随竞争视频 $\{v_{(2)},\dots,v_{(5)}\}$ 的细粒度余弦相似度，选取首位领先优势最薄弱（即最模糊）的子句作为脆弱锚点：
+    \begin{equation}
+    i^*_{\mathrm{rule}} = \arg\min_{i\in\{1,\dots,L\}} \left( s_0(c_i, v_{(1)}) - \max_{k\in\{2,\dots,5\}} s_0(c_i, v_{(k)}) \right).
+    \label{eq:mingap_rule}
+    \end{equation}
+\end{enumerate}
+
+\paragraph{双重语义门控与正负样本边幅 GRPO 优化}
+定位脆弱子句 $c_{i^*}$ 及脆弱维度后，采用参数量仅 3B 的指令微调语言模型 $\pi_{\theta}$（Qwen2.5-3B-Instruct~\citep{yang2024qwen25} 挂载秩 $r=16$ 的 LoRA）生成 $m$ 条局部反事实子句 $\{\tilde{c}_j\}_{j=1}^m$。为彻底根除无约束强化学习中常见的“堆砌猎奇无关词骗取高分”现象，我们对每条生成子句 $\tilde{c}_j$ 施加严格的\textbf{双重有效性与最小编辑门控}：首先，利用冻结的 DeBERTa-v3 自然语言推理模型~\citep{he2023debertav3} 检验双向逻辑关系，要求矛盾概率 $P_{\mathrm{NLI}}(\text{contradiction}\mid c_{i^*},\tilde{c}_j) > \tau_{\mathrm{nli}}$ 且蕴含概率低于阈值（默认 $\tau_{\mathrm{nli}}=0.60$）；其次，计算去停用词后的词元集合重叠率 $\mathrm{Overlap}(c_{i^*},\tilde{c}_j) = |\mathcal{W}(c_{i^*})\cap\mathcal{W}(\tilde{c}_j)| / \max(1, |\mathcal{W}(c_{i^*})|)$，强制要求 $\mathrm{Overlap}(c_{i^*},\tilde{c}_j) \ge \tau_{\mathrm{ov}}$（默认 $\tau_{\mathrm{ov}}=0.45$）且字数偏差不超过原句的 $\pm 50\%$。未通过双重门控的退化改写将被直接剔除或施加负向格式惩罚。
+
+在离线策略优化阶段，对于每条训练样本 $(q, v^+, \{v^-_k\}_{k=1}^{M_-})$（其中 $v^+$ 为真实目标视频，$\{v^-_k\}$ 为一阶段粗排排名前列的硬负样本视频），从当前旧策略 $\pi_{\theta_{\mathrm{old}}}$ 采样一组共 $G$ 个候选反事实组合 $\{\mathcal{H}^{(g)}\}_{g=1}^G$（默认 $G=6$）。我们将每组拼接后的完整假设集送入冻结 $\mathcal{M}_{\mathrm{vlm}}$，定义直接面向检索排序区分度的\textbf{对数几率边幅奖励函数}：
+\begin{equation}
+\begin{aligned}
+R\big(\mathcal{H}^{(g)}\big) &= \tilde{\ell}_{\mathrm{fc}}\!\big(q\mid v^+, \mathcal{H}^{(g)}\big) - \max_{1\le k\le M_-}\tilde{\ell}_{\mathrm{fc}}\!\big(q\mid v^-_k, \mathcal{H}^{(g)}\big) \\
+&\quad + \eta_{\mathrm{val}}\frac{|\mathcal{H}_{\mathrm{valid}}^{(g)}|}{m} - \lambda_{\mathrm{len}}\bar{\Delta}_{\mathrm{len}}\big(\mathcal{H}^{(g)}\big),
+\end{aligned}
+\label{eq:grpo_reward}
+\end{equation}
+其中第一项最大化真实视频相对于最强硬负样本的多选对数几率间隔，$|\mathcal{H}_{\mathrm{valid}}^{(g)}|/m$ 鼓励全部 $m$ 个槽位均通过 NLI 矛盾与词重叠门控，$\bar{\Delta}_{\mathrm{len}}$ 轻微正则化冗余词长（$\eta_{\mathrm{val}}=0.5,\lambda_{\mathrm{len}}=0.02$）。
+
+融合 GRPO~\citep{shao2024deepseekmath} 与 DAPO~\citep{yu2025dapo} 的稳定训练技巧，首先执行动态组过滤（Dynamic Sampling）：若某训练查询组内奖励标准差 $\mathrm{std}(\{R(\mathcal{H}^{(g)})\}_{g=1}^G) < 10^{-3}$（全对或全错导致梯度退化），则跳过该组更新；否则计算组内标准化相对优势 $\hat{A}_g = \big(R(\mathcal{H}^{(g)}) - \mu_R\big)/(\sigma_R + \varepsilon)$，并采用非对称上界裁剪（Clip-Higher，$\epsilon_{\mathrm{low}}=0.20,\epsilon_{\mathrm{high}}=0.28$）最大化词元级代理目标：
+\begin{equation}
+\begin{aligned}
+\mathcal{J}_{\mathrm{GRPO}}(\theta) &= \mathbb{E}\!\left[\frac{1}{\sum_{g=1}^G |y^{(g)}|}\sum_{g=1}^G \sum_{t=1}^{|y^{(g)}|}\Big(\min\big(\rho_{g,t}\hat{A}_g,\right.\\
+&\quad \left.\mathrm{clip}(\rho_{g,t}, 1-\epsilon_{\mathrm{low}}, 1+\epsilon_{\mathrm{high}})\hat{A}_g\big) - \beta_{\mathrm{KL}}\mathbb{D}_{\mathrm{KL}}[\pi_{\theta}\|\pi_{\mathrm{ref}}]\Big)\right],
+\end{aligned}
+\label{eq:grpo_loss}
+\end{equation}
+其中 $\rho_{g,t}(\theta)=\pi_{\theta}(y^{(g)}_t\mid x, y^{(g)}_{<t}) / \pi_{\theta_{\mathrm{old}}}(y^{(g)}_t\mid x, y^{(g)}_{<t})$ 为重要性采样比率，$\beta_{\mathrm{KL}}=0.02$ 防止生成语言崩塌。完整的离线训练与在线级联推理伪代码归纳于算法~\ref{alg:cvr_framework}。
+
+\begin{algorithm}[!t]
+\caption{校准决策路由与靶向反事实强化学习核验流程}
+\label{alg:cvr_framework}
+\fontsize{8pt}{10.5pt}\selectfont
+\begin{algorithmic}[1]
+\Require 查询文本 $q=[c_1,\dots,c_L]$，冻结检索器 $E_{\mathrm{ret}}$，冻结核验模型 $\mathcal{M}_{\mathrm{vlm}}$，路由器 \texttt{LoRA-JEV}，GRPO 策略 $\pi_{\theta^*}$，开发集冻结权重 $(w_c,w_f,w_y)$，温度 $T_{\mathrm{cal}}$，共形风险阈值 $\hat{\tau}_{\alpha}$。
+\Ensure 风险受控的最终候选视频排序 $\hat{\pi}(q)$。
+\State \textbf{// 阶段 1：冻结嵌入检索与原始余弦边幅提取}
+\State 计算余弦相似度 $s_0(q,v)$，提取 Top-$K$ 候选池 $\mathcal{C}_K(q)=(v_{(1)},\dots,v_{(K)})$ 及原始边幅特征。
+\State \textbf{// 阶段 2：温度缩放校准的三阶段自适应决策路由}
+\State 单次前向运行路由器获取路由对数几率 $\boldsymbol{z}_{\mathrm{act}}$ 与脆弱子句槽位，计算校准概率 $\boldsymbol{p}_{\mathrm{act}}=\mathrm{softmax}(\boldsymbol{z}_{\mathrm{act}}/T_{\mathrm{cal}})$。
+\State 根据预算分配策略选择动作 $a(q)\in\{\texttt{Accept},\,\texttt{Light},\,\texttt{Deep}\}$：
+\If{$a(q) = \texttt{Accept}$}
+    \State \textbf{return} 原始粗排顺序 $\mathcal{C}_K(q)$ \Comment{0 次 VLM 请求，零翻转风险}
+\ElsIf{$a(q) = \texttt{Light}$}
+    \For{$k = 1$ \textbf{to} $K_{\mathrm{light}}$} \Comment{默认 $K_{\mathrm{light}}=5$，命中视频前缀缓存}
+        \State 按式~\eqref{eq:yesno_logodds} 提取首词元二元对数几率 $s_{\mathrm{yes}}(q,v_{(k)})$；未测候选置零偏置。
+    \EndFor
+    \State 令融合得分 $S(q,v_{(k)}) \gets w_c s_0(q,v_{(k)}) + w_y \mathrm{clip}(s_{\mathrm{yes}}(q,v_{(k)}), -8, 8)$。
+\Else \Comment{$a(q) = \texttt{Deep}$：深度靶向反事实核验}
+    \State 由路由器槽位或式~\eqref{eq:mingap_rule} 最小分差规则确定脆弱子句索引 $i^*$。
+    \State 调用策略 $\pi_{\theta^*}$ 对 $c_{i^*}$ 生成改写，经 NLI 矛盾（$>\tau_{\mathrm{nli}}$）与词重叠（$\ge 0.45$）门控筛选后按式~\eqref{eq:splice} 拼接得 $\mathcal{H}(q)$。
+    \For{$k = 1$ \textbf{to} $K$}
+        \State 复用 $v_{(k)}$ 前缀缓存，按式~\eqref{eq:yesno_logodds}--\eqref{eq:fc_logodds} 计算 $s_{\mathrm{yes}}(q,v_{(k)})$ 与置换去偏 $\tilde{\ell}_{\mathrm{fc}}(q,v_{(k)})$。
+        \State 按式~\eqref{eq:preserve_margin_fusion} 计算保边幅多证据联合得分 $S(q,v_{(k)})$。
+    \EndFor
+\EndIf
+\State \textbf{// 阶段 3：Neyman--Pearson 共形风险控制门控（NP-CRC）}
+\State 记重排最高分候选为 $v_{\hat{k}}=\arg\max_{v\in\mathcal{C}_K(q)} S(q,v)$，计算似然比统计量 $\Lambda(q)=S(q,v_{\hat{k}})-S(q,v_{(1)})$。
+\If{$v_{\hat{k}} \ne v_{(1)}$ \textbf{and} $\sigma(\Lambda(q)) < \hat{\tau}_{\alpha}$}
+    \State 拒绝高风险翻转，安全回退保留粗排首位 $v_{(1)}$。
+\EndIf
+\State \textbf{return} 更新后的排序列表 $\hat{\pi}(q)$。
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{保边幅多证据对数几率校准融合}
+\label{subsec:fusion}
+
+如何将一阶段几何相似度 $s_0(q,v)$ 与二阶段离散词元核验信号 $s_{\mathrm{yes}}(q,v)$、$\tilde{\ell}_{\mathrm{fc}}(q,v)$ 进行数学一致的融合，是决定跨骨干泛化能力的关键环节。传统重排流水线普遍先对每个查询内部的 $K$ 个粗排分数执行逐查询线性归一化 $\tilde{s}_{\mathrm{mm}}(q,v_{(k)}) = \big(s_0(q,v_{(k)}) - s_{\min}\big)/\big(s_{\max}-s_{\min}+\varepsilon\big)$，再按固定权重 $\beta$ 线性插值。然而，设查询 $q_A$ 的粗排前两名余弦分数为 $(0.620, 0.370)$（绝对领先边幅 $0.250$，首位几乎必对），而模糊查询 $q_B$ 的前两名分数为 $(0.412, 0.411)$（边幅仅 $0.001$，近乎随机平局），逐查询 Min--Max 变换会将两者的首位分数统一映射为 $1.0$，并将 $q_B$ 中微不足道的噪声差距人为放大数百倍，同时彻底剥夺了 $q_A$ 抵御 VLM 偶然感知噪声的先验保护伞。这一尺度畸变在 2B 与 8B 高精度多模态嵌入骨干上尤为致命。
+
+从贝叶斯后验对数几率视角出发，在给定查询 $q$ 下候选视频 $v$ 为真实匹配的对数似然比可分解为一阶段连续表征先验与条件独立的两路核验探针对数似然比之和。为此，本文提出\textbf{保边幅多证据对数几率融合准则（Margin-Preserving Log-Odds Fusion）}，直接在未做逐查询拉伸的原始余弦相似度与截断对数几率空间执行线性可加聚合：
+\begin{equation}
+\begin{aligned}
+S_{\mathrm{joint}}(q,v) &= w_c \cdot s_0(q,v) + w_f \cdot \tilde{\ell}_{\mathrm{fc}}(q,v) \\
+&\quad + w_y \cdot \mathrm{clip}\!\big(s_{\mathrm{yes}}(q,v), -L_{\max}, L_{\max}\big),
+\end{aligned}
+\label{eq:preserve_margin_fusion}
+\end{equation}
+其中若极个别查询未能产出任何通过门控的有效反事实假设（在 ActivityNet 全库 4,917 条查询中仅占 11 条，即 0.22\%），多选槽位 $\tilde{\ell}_{\mathrm{fc}}(q,v)$ 平滑回退为截断二元对数几率以确保数值连续。三个标量融合系数 $(w_c, w_f, w_y)$ 严格在与测试集完全不相交的开发集（\texttt{dev}，$n=500$）上通过网格搜索最大化 R@1 后一次性冻结，实现零测试集信息泄漏。此外，当底层为一阶段分数分布较宽且校准集规模充裕的轻量双编码器（如 150M CLIP4Clip 在简短单句检索数据集上）时，上述三路分数特征还可进一步拼接冻结 \texttt{LoRA-JEV} 隐藏层指代指针特征（\texttt{PointerHead}）并采用五折折外（Out-of-Fold）ListNet 列表交叉熵损失~\citep{cao2007listnet} 训练轻量级列表排序器（记为扩展变体 \texttt{M3}），为弱粗排骨干提供更强的非线性组合纠偏能力。
+
+\subsection{成本感知三阶段路由与 Neyman--Pearson 共形风险控制}
+\label{subsec:routing_crc}
+
+\paragraph{温度缩放校准与边际净收益预算分配}
+微调后的路由器输出的原始动作对数几率 $\boldsymbol{z}_{\mathrm{act}}(q)\in\mathbb{R}^3$ 直接过 Softmax 往往存在置信度偏高现象。我们在独立划分的校准集（\texttt{calib}，$n=500$）上最小化负对数似然损失，拟合标量温度参数 $T_{\mathrm{cal}}>0$~\citep{guo2017calibration}：
+\begin{equation}
+T_{\mathrm{cal}} = \arg\min_{T>0} -\frac{1}{|\mathcal{D}_{\mathrm{calib}}|}\sum_{q\in\mathcal{D}_{\mathrm{calib}}}\log \frac{\exp\!\big(z_{\mathrm{act}, y^*(q)}(q)/T\big)}{\sum_{a\in\{0,1,2\}}\exp\!\big(z_{\mathrm{act}, a}(q)/T\big)},
+\label{eq:temp_scaling}
+\end{equation}
+从而获得校准路由概率 $\boldsymbol{p}_{\mathrm{act}}(q)=(p_{\mathrm{acc}}, p_{\mathrm{lgt}}, p_{\mathrm{deep}})$。设三条核验路径（\texttt{Accept}、\texttt{Light}、\texttt{Deep}）的单查询 VLM 请求开销分别为 $c_0=0$、$c_1=K_{\mathrm{light}}$（默认 $5$）与 $c_2=C_{\mathrm{deep}}$（仅多选置换为 $2K=32$，联合二元核验为 $3K=48$）。给定系统级平均每查询调用预算上限 $B\in[0, C_{\mathrm{deep}}]$，我们依据校准概率与粗排边幅不确定性计算每条查询升级至轻量核验的单位调用边际效用 $u_1(q)=(1-p_{\mathrm{acc}}(q))/c_1$ 以及进一步升级至深度核验的边际效用 $u_2(q)=p_{\mathrm{deep}}(q)/(c_2-c_1)$，按边际效用降序在校准集分位数上确定静态门限，从而在任意给定算力预算 $B$ 下实现零超支、单调帕累托最优的动态流量分配。
+
+\paragraph{Neyman--Pearson 似然比共形风险控制（NP-CRC）}
+在追求高安全性的风险受控运行模式下，记一阶段粗排首位为 $v_{(1)}$，二阶段融合得分最高的候选视频为 $v_{\hat{k}}=\arg\max_{v\in\mathcal{C}_K(q)} S_{\mathrm{joint}}(q,v)$。只有当 $v_{\hat{k}}\ne v_{(1)}$ 时，系统才面临“是否推翻一阶段首位”的二元统计决策：原假设 $H_0$ 为“一阶段首位 $v_{(1)}$ 即为真值（推翻将造成有害翻转）”，备择假设 $H_1$ 为“二阶段新首位 $v_{\hat{k}}$ 为真值（推翻将产生有益纠偏）”。依据 Neyman--Pearson 引理~\citep{neyman1933}，在给定第一类错误率（即条件有害翻转率）上界时，一致最大功效检验由两竞争候选项的对数似然比统计量给出：
+\begin{equation}
+\begin{aligned}
+\Lambda(q) &= S_{\mathrm{joint}}(q, v_{\hat{k}}) - S_{\mathrm{joint}}(q, v_{(1)}) \ge 0,\\
+\psi_{\mathrm{NP}}(q) &= \sigma\!\big(\gamma_{\mathrm{np}}\Lambda(q)\big)\in[0.5, 1),
+\end{aligned}
+\label{eq:np_stat}
+\end{equation}
+其中 $\gamma_{\mathrm{np}}>0$ 为校准集拟合的尺度系数。定义受阈值 $\tau\in[0,1]$ 控制的单调非增有界损失函数 $\ell(q;\tau) = \mathbb{I}\!\big[\mathrm{rank}_{\mathrm{new}}(q;\tau) > 1\big]$，其定义域限定在一阶段粗排原本命中首位的可交换样本子集 $\mathcal{I}_{\mathrm{ok}}=\{i\in\mathcal{D}_{\mathrm{calib}} : \mathrm{rank}_0(q_i)=1\}$ 上（当 $\tau=1$ 时拒绝一切翻转，故 $\ell(q;1)\equiv 0$；当 $\tau$ 减小时允许更多翻转，$\ell(q;\tau)$ 单调不减）。遵循共形风险控制定理~\citep{bates2021rcps,angelopoulos2024crc}，对任意用户指定的最大允许有害翻转率 $\alpha\in(0,1)$，在校准集子集 $\mathcal{I}_{\mathrm{ok}}$ 上求解含有限样本修正项 $(+1)$ 的临界阈值：
+\begin{equation}
+\begin{aligned}
+\hat{\tau}_{\alpha} &= \inf\Bigg\{\tau\in[0,1] : \frac{1}{|\mathcal{I}_{\mathrm{ok}}| + 1}\Bigg(1 \\
+&\quad + \sum_{i\in\mathcal{I}_{\mathrm{ok}}}\mathbb{I}\!\big[v_{\hat{k}}(q_i)\ne v_{(1)}(q_i) \wedge \psi_{\mathrm{NP}}(q_i)\ge\tau\big]\Bigg) \le \alpha\Bigg\}.
+\end{aligned}
+\label{eq:np_crc_threshold}
+\end{equation}
+当校准查询与测试查询及其对应图库满足可交换性（Exchangeability）条件时，由共形风险控制单调性引理直接保证测试集条件期望有害翻转率严格满足有限样本上界：
+\begin{equation}
+\begin{aligned}
+\mathbb{E}\!\left[\mathrm{HFR}_{\mathrm{test}}(\hat{\tau}_{\alpha})\right] &= \mathbb{P}\!\big(\mathrm{rank}_{\hat{\pi}}(q_{\mathrm{test}}) > 1 \;\big|\; \mathrm{rank}_0(q_{\mathrm{test}}) = 1\big) \\
+&\le \alpha.
+\end{aligned}
+\label{eq:crc_guarantee}
+\end{equation}
+在线推理时，凡满足 $\psi_{\mathrm{NP}}(q) \ge \hat{\tau}_{\alpha}$ 的高把握纠偏被放行采纳，而 $\psi_{\mathrm{NP}}(q) < \hat{\tau}_{\alpha}$ 的边缘翻转则被安全拦截并回退至粗排首位 $v_{(1)}$，从机制上阻断了冻结 VLM 噪声对强检索骨干的破坏。
+
+% =====================================================================
+\section{实验与结果分析}
+\label{sec:exp}
+
+\subsection{实验设置}
+\label{subsec:setup}
+
+\subsubsection{数据集与严格零泄漏三分协议}
+\label{subsubsec:datasets}
+
+为全面检验本文方法在长视频多事件段落检索与短视频单句检索两种典型场景下的泛化性能，我们在两个国际公认的权威基准上开展实验：
+\begin{enumerate}
+    \setlength{\itemsep}{2pt}
+    \setlength{\parsep}{0pt}
+    \item \textbf{ActivityNet Captions}~\citep{krishna2017activitynet}：长视频密集事件检索标准基准，平均视频时长约 180 秒，每条段落级查询由多句按时间顺序排列的复杂事件描述拼接而成（测试集平均含 $3.8$ 个事件子句，最长可达 13 个子句以上）。遵循与公开文献~\citep{wang2024internvideo2,reddy2025videocolbert,liu2025lamra,tzachor2026vidvec,qian2026serf} 完全一致的全量段落到视频检索协议，我们在完整的 \texttt{val\_1} 标准测试集（\textbf{4,917 条段落查询 $\times$ 4,917 个候选视频}，共 $2.42\times 10^7$ 个匹配对）上报告主实验结果，并额外在从 \texttt{val\_1} 固定抽样的 $1,000\times 1,000$ 同分布子集上开展图库密度对比分析。所有训练与标定严格限定在官方 \texttt{train.json} 内部：其中前部不相交训练子集用于训练 \texttt{LoRA-JEV} 与 \texttt{GRPO} 策略，另从 \texttt{train.json} 划分出互不重叠的开发集 \texttt{dev}（$n=500$，固定挂载 1,000 个训练视频图库，专用于冻结融合权重）与校准集 \texttt{calib}（$n=500$，专用于拟合温度 $T_{\mathrm{cal}}$ 与共形阈值 $\hat{\tau}_{\alpha}$），与 \texttt{val\_1} 测试集零视频、零文本重叠。
+    \item \textbf{MSR-VTT}~\citep{xu2016msrvtt}：最广泛使用的开放域短视频检索基准，涵盖 20 个语义类别，视频时长为 $10\sim 32$ 秒。我们遵循标准 \textbf{1K-A（JSFusion）} 测试协议（\textbf{1,000 条查询 $\times$ 1,000 个候选视频}）~\citep{luo2022clip4clip,wang2024tmass,zhao2026save}。在训练集中，\texttt{train[0:3000]} 用于微调路由器，而路由器从未见过的独立训练分块 \texttt{Gallery-8}（\texttt{queries\_train[8000:9000]} 及其对应的 1,000 个训练视频，保持与测试集完全相同的 $1,000\times 1,000$ 图库规模以确保严格可交换性）对半划分为 \texttt{dev}（前 500 条）与 \texttt{calib}（后 500 条）。尤为严格的是，MSR-VTT 实验直接\textbf{跨数据集零样本复用}在 ActivityNet 上训练好的 \texttt{Qwen2.5-3B GRPO} 反事实生成器，不利用任何 MSR-VTT 数据重训生成策略，以同步验证反事实生成器的跨领域泛化能力。
+\end{enumerate}
+
+\subsubsection{评价指标与统计显著性检验}
+\label{subsubsec:metrics}
+
+遵循标准检索评测体系，我们报告前 $K$ 召回率（$\mathrm{R@1}$、$\mathrm{R@5}$、$\mathrm{R@10}$，越高越好）、中位排名（$\mathrm{MdR}$，越低越好）与平均排名（$\mathrm{MnR}$，越低越好），并同步给出初始候选池召回上限（$\mathrm{R@16}$）。针对决策安全性与在线服务效率，我们重点度量\textbf{有害翻转率（$\mathrm{HFR}$）}、有益翻转率（$\mathrm{HelpR}$，一阶段未排第 1 的查询被二阶段成功拉回第 1 的比例）、平均每查询 VLM 请求次数（Calls/Query）以及预热在线服务吞吐量（Queries/s）。为确保改进结论的统计严谨性，所有核心消融与策略对比均采用 $B_{\mathrm{boot}}=5,000$ 次查询级配对自助重采样（Paired Bootstrap Resampling），报告 $\Delta\mathrm{R@1}$ 的 95\% 置信区间（CI）与配对显著性 $p$ 值。
+
+\subsubsection{实现细节与跨数量级骨干阶梯}
+\label{subsubsec:impl}
+
+为系统回答“核验收益是否仅局限于弱小双编码器”这一关键问题，我们在消费级硬件预算（两张 NVIDIA GeForce RTX 4090 24\,GB GPU；其中 MSR-VTT 全套三档骨干消融严格绑定在单张 GPU 0 上独立完成）下构建了跨越两个数量级的\textbf{三档零样本一阶段检索骨干阶梯}：（1）\textbf{Tier-1（150M）}：\texttt{CLIP4Clip}（ViT-B/32 均值池化）~\citep{luo2022clip4clip}；（2）\textbf{Tier-2（2B）}：\texttt{Qwen3-VL-Embedding-2B}~\citep{li2026qwen3vlemb}（\texttt{bf16} 精度，ActivityNet 均匀采样 16 帧，MSR-VTT 采样 12 帧）；（3）\textbf{Tier-3（8B）}：\texttt{Qwen3-VL-Embedding-8B}~\citep{li2026qwen3vlemb}。
+
+二阶段冻结视觉语言核验器统一采用 8-bit 浮点量化的 \texttt{Qwen3-VL-8B-Instruct-FP8}，通过独立进程启动的 vLLM 引擎提供服务，开启 \texttt{enable\_prefix\_caching}，固定解码参数 \texttt{temperature = 0}、\texttt{max\_tokens = 1}、\texttt{logprobs = 20}。值得注意的是，\texttt{LoRA-JEV} 路由器（基于 \texttt{Qwen3-4B}，LoRA 秩 $r=16,\alpha=32$，AdamW~\citep{loshchilov2019adamw} 学习率 $1\times 10^{-4}$ 训练 3 轮）与靶向反事实生成策略（基于 \texttt{Qwen2.5-3B-Instruct}，LoRA 秩 $r=16$，组采样规模 $G=6$，学习率 $5\times 10^{-6}$）\textbf{仅在 Tier-1（150M）训练图库上训练一次，直接零样本迁移应用于 Tier-2（2B）和 Tier-3（8B）检索骨干}，全程无需针对大骨干重新训练任何神经网络模块。为消除跨实验缓存近似，我们在 ActivityNet 上累计精确计算并持久化去重核验记录达 165,413 条二元探针与 469,817 条多选探针，在 MSR-VTT 上累计精确计算 56,086 条二元探针与 108,446 条多选探针。
+
+\subsection{与代表性先进方法的定量对比}
+\label{subsec:sota}
+
+\begin{table*}[!t]
+\centering
+\caption{在 ActivityNet Captions 完整标准测试集 \texttt{val\_1}（4,917 查询 $\times$ 4,917 视频）上与代表性公开方法的定量对比。``FT'' 表示在 ActivityNet 训练集上进行了视觉/跨模态端到端微调，``ZS'' 表示零样本视觉表征（不微调任何视觉或多模态主干参数）。``--'' 表示原文献未公开对应指标。表中\textcolor{red}{红色}与\textcolor{blue}{蓝色}分别标示“零样本视觉表征及双编码器微调对比组”中的最优与次优结果；顶部单独列出两个全量视频大模型精调/生成式精排参考上限以保持学术透明。}
+\label{tab:sota_activitynet}
+\normalfont\fontsize{7.4pt}{9.6pt}\selectfont
+\setlength{\tabcolsep}{4.0pt}
+\renewcommand{\arraystretch}{1.15}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l l l c c c c c@{}}
+\toprule
+方法名称 & 发表出处 / 年份 & 视觉—语言表征骨干与评测设置 & 视觉微调 & R@1 ($\uparrow$) & R@5 ($\uparrow$) & R@10 ($\uparrow$) & 较本文 8B 差值 \\
+\midrule
+\multicolumn{8}{l}{\textit{参考上限：十亿级视频基础模型端到端全量微调或专用 7B 生成式全栈校准精排}} \\
+\midrule
+InternVideo2-6B~\citep{wang2024internvideo2,tzachor2026vidvec} & ECCV 2024 & 6B 视频基础模型全参数端到端微调 & FT & 74.10 & -- & -- & $-4.44$ \\
+VidVec-7B~\citep{tzachor2026vidvec} & arXiv 2026 & 7B MLLM 中间层嵌入校准 + 7B 生成式精排 & ZS$^{\ast}$ & 78.40 & -- & -- & $-8.74$ \\
+\midrule
+\multicolumn{8}{l}{\textit{代表性双编码器、晚期交互微调方法与零样本多模态大模型基线}} \\
+\midrule
+CLIP4Clip~\citep{luo2022clip4clip,tzachor2026vidvec} & Neurocomp. 2022 & CLIP ViT-B/32 双编码器端到端微调 & FT & 40.30 & -- & -- & $+29.36$ \\
+SALI + OT~\citep{oyama2026sali} & arXiv 2026 & CLIP4Clip-meanP + 最优传输跨镜头交互 & FT & 40.70 & -- & -- & $+28.96$ \\
+SALI + max~\citep{oyama2026sali} & arXiv 2026 & CLIP4Clip-meanP + 电影语法最大晚期交互 & FT & 41.12 & -- & -- & $+28.54$ \\
+SERF~\citep{qian2026serf} & Multimed. Syst. 2026 & 语义增强与重构反馈双编码器 & FT & 43.50 & -- & -- & $+26.16$ \\
+Video-ColBERT (B/32)~\citep{reddy2025videocolbert} & CVPR 2025 & CLIP ViT-B/32 上下文晚期交互 & FT & 45.50 & -- & -- & $+24.16$ \\
+Video-ColBERT (SigLIP)~\citep{reddy2025videocolbert} & CVPR 2025 & SigLIP-B/16 上下文晚期交互 & FT & 45.80 & -- & -- & $+23.86$ \\
+ViCLIP~\citep{wang2024internvid,tzachor2026vidvec} & ICLR 2024 & InternVid 预训练双编码器微调 & FT & 49.80 & -- & -- & $+19.86$ \\
+Video-ColBERT (B/16)~\citep{reddy2025videocolbert} & CVPR 2025 & CLIP ViT-B/16 上下文晚期交互 & FT & 50.60 & -- & -- & $+19.06$ \\
+InternVideo2-1B (4f)~\citep{wang2024internvideo2} & ECCV 2024 & 1B 视频基础模型（4 帧零样本） & ZS & 56.90 & -- & -- & $+12.76$ \\
+LamRA-7B~\citep{liu2025lamra,tzachor2026vidvec} & CVPR 2025 & 7B 多模态大模型检索指令适配 & ZS & 58.50 & -- & -- & $+11.16$ \\
+InternVideo2-1B (8f)~\citep{wang2024internvideo2} & ECCV 2024 & 1B 视频基础模型（8 帧零样本） & ZS & 60.40 & -- & -- & $+9.26$ \\
+\midrule
+\multicolumn{8}{l}{\textit{本文一阶段零样本复现基线与校准反事实核验框架（冻结全部视觉与 VLM 参数）}} \\
+\midrule
+粗排基线 V0 (150M) & 本工作 & CLIP4Clip ViT-B/32 零样本直推 & ZS & 30.45 & 56.07 & 68.96 & $+39.21$ \\
+粗排基线 V0 (2B) & 本工作 & Qwen3-VL-Embedding-2B 零样本（16 帧） & ZS & 53.33 & 79.87 & 88.24 & $+16.33$ \\
+粗排基线 V0 (8B) & 本工作 & Qwen3-VL-Embedding-8B 零样本（16 帧） & ZS & 60.08 & 83.87 & 91.32 & $+9.58$ \\
+\textbf{本文 V5 (150M)} & 本工作 & CLIP4Clip-B/32 + 靶向 GRPO 联合校准 & ZS & 60.32 & 74.56 & 76.75 & $+9.34$ \\
+\textbf{本文路由 (8B, 5 calls)} & 本工作 & Qwen3-VL-Emb-8B + 校准路由（实测 $7.6\times$ 加速） & ZS & 67.52 & 84.20 & 91.50 & $+2.14$ \\
+\textbf{本文 V4 (8B, 无 Yes/No)} & 本工作 & Qwen3-VL-Emb-8B + 靶向 GRPO 保边幅融合 & ZS & 68.70 & 88.55 & 93.82 & $+0.96$ \\
+\textbf{本文 V5 (2B)} & 本工作 & Qwen3-VL-Emb-2B + 靶向 GRPO 联合校准 & ZS & \textcolor{blue}{69.33} & \textcolor{blue}{87.84} & \textcolor{blue}{91.89} & $+0.33$ \\
+\textbf{本文 V5 (8B)} & 本工作 & Qwen3-VL-Emb-8B + 靶向 GRPO 联合校准 & ZS & \textcolor{red}{69.66} & \textcolor{red}{88.98} & \textcolor{red}{93.88} & 基准 \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{-1mm}
+\end{table*}
+
+\begin{table*}[!t]
+\centering
+\caption{在 MSR-VTT 标准测试集 \texttt{1K-A}（1,000 查询 $\times$ 1,000 视频）上与 2022--2026 年代表性公开方法的定量对比。$^{\S}$ 表示启用了测试集全局先验双软最大（Dual Softmax, DSL）后处理。表中\textcolor{red}{红色}与\textcolor{blue}{蓝色}分别标示最优与次优结果。}
+\label{tab:sota_msrvtt}
+\normalfont\fontsize{7.4pt}{9.6pt}\selectfont
+\setlength{\tabcolsep}{4.2pt}
+\renewcommand{\arraystretch}{1.15}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l l l c c c c c@{}}
+\toprule
+方法名称 & 发表出处 / 年份 & 视觉—语言表征骨干与评测设置 & 视觉微调 & R@1 ($\uparrow$) & R@5 ($\uparrow$) & R@10 ($\uparrow$) & 较本文 8B 差值 \\
+\midrule
+CLIP4Clip~\citep{luo2022clip4clip} & Neurocomp. 2022 & CLIP ViT-B/32 均值池化微调 & FT & 44.50 & 71.40 & 81.60 & $+13.40$ \\
+SALI + max~\citep{oyama2026sali} & arXiv 2026 & CLIP4Clip-meanP 跨镜头最大晚期交互 & FT & 44.83 & -- & -- & $+13.07$ \\
+SALI + OT~\citep{oyama2026sali} & arXiv 2026 & CLIP4Clip-meanP 跨镜头最优传输对齐 & FT & 44.97 & -- & -- & $+12.93$ \\
+Video-ColBERT (B/32)~\citep{reddy2025videocolbert} & CVPR 2025 & CLIP ViT-B/32 上下文晚期交互 & FT & 48.10 & -- & -- & $+9.80$ \\
+SERF~\citep{qian2026serf} & Multimed. Syst. 2026 & 语义增强与重构反馈双编码器 & FT & 48.70 & 75.80 & 84.30 & $+9.20$ \\
+LamRA-7B~\citep{liu2025lamra,tzachor2026vidvec} & CVPR 2025 & 7B 多模态大模型检索适配 & ZS & 48.90 & -- & -- & $+9.00$ \\
+Video-ColBERT (B/16)~\citep{reddy2025videocolbert} & CVPR 2025 & CLIP ViT-B/16 上下文晚期交互 & FT & 51.00 & -- & -- & $+6.90$ \\
+SAVE~\citep{zhao2026save} & CVPR 2026 & 语音感知软对齐视听联合检索（MSRVTT-9k） & FT & 51.30 & -- & -- & $+6.60$ \\
+Video-ColBERT (SigLIP)~\citep{reddy2025videocolbert} & CVPR 2025 & SigLIP-B/16 上下文晚期交互 & FT & 51.50 & -- & -- & $+6.40$ \\
+InternVideo2-1B~\citep{wang2024internvideo2} & ECCV 2024 & 1B 视频基础模型（8 帧零样本） & ZS & 51.90 & -- & -- & $+6.00$ \\
+ViCLIP~\citep{wang2024internvid,tzachor2026vidvec} & ICLR 2024 & InternVid 大规模视文预训练微调 & FT & 52.50 & -- & -- & $+5.40$ \\
+T-MASS (B/32 + DSL)$^{\S}$~\citep{wang2024tmass} & CVPR 2024 & CLIP ViT-B/32 随机弹性文本嵌入 + DSL & FT & 52.70 & 77.10 & 85.60 & $+5.20$ \\
+T-MASS (B/16 + DSL)$^{\S}$~\citep{wang2024tmass} & CVPR 2024 & CLIP ViT-B/16 随机弹性文本嵌入 + DSL & FT & 55.90 & -- & -- & $+2.00$ \\
+\midrule
+粗排基线 V0 (150M) & 本工作 & CLIP4Clip ViT-B/32 零样本直推 & ZS & 39.60 & 67.20 & 78.00 & $+18.30$ \\
+粗排基线 V0 (2B) & 本工作 & Qwen3-VL-Embedding-2B 零样本（12 帧） & ZS & 53.50 & 76.60 & 83.40 & $+4.40$ \\
+粗排基线 V0 (8B) & 本工作 & Qwen3-VL-Embedding-8B 零样本（12 帧） & ZS & 55.50 & 78.20 & 85.60 & $+2.40$ \\
+\textbf{本文 V5 / M3 (150M)} & 本工作 & CLIP4Clip-B/32 + 靶向 GRPO / 冻结 JEV 列表融合 & ZS & 53.70 & 73.70 & 81.20 & $+4.20$ \\
+\textbf{本文路由 (8B, NP-CRC)} & 本工作 & Qwen3-VL-Emb-8B + 风险门控（7.3 次/查询，$\mathrm{HFR}=1.44\%$） & ZS & 56.30 & 78.20 & 85.60 & $+1.60$ \\
+\textbf{本文 V5 (2B)} & 本工作 & Qwen3-VL-Emb-2B + 跨库零样本 GRPO 保边幅校准 & ZS & \textcolor{blue}{57.70} & \textcolor{blue}{79.00} & \textcolor{blue}{85.20} & $+0.20$ \\
+\textbf{本文 V5 (8B)} & 本工作 & Qwen3-VL-Emb-8B + 跨库零样本 GRPO 联合校准 & ZS & \textcolor{red}{57.90} & \textcolor{red}{80.00} & \textcolor{red}{87.50} & 基准 \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{-1mm}
+\end{table*}
+
+表~\ref{tab:sota_activitynet} 与表~\ref{tab:sota_msrvtt} 分别给出了本文框架在 ActivityNet Captions 全量标准测试集（$4,917\times 4,917$）和 MSR-VTT 1K-A（$1,000\times 1,000$）上与 2022--2026 年代表性方法的横向对比结果。
+
+\paragraph{ActivityNet Captions 全库长段落检索对比}
+如表~\ref{tab:sota_activitynet} 所示，在不微调任何视觉编码器或 VLM 参数的前提下，本文完整联合核验模型 \texttt{V5 (8B)} 取得 \textbf{69.66\%} 的 R@1、\textbf{88.98\%} 的 R@5 与 \textbf{93.88\%} 的 R@10（注：在 Stage 18 未启用 11 条空假设平滑回退时为 69.64\% / 93.90\%，两者仅相差 1 条查询即 0.02 个百分点）；即便搭配显存占用仅约 4.5\,GB 的轻量 \texttt{Qwen3-VL-Embedding-2B} 骨干，\texttt{本文 V5 (2B)} 亦达到 \textbf{69.33\%} R@1，仅比 8B 版本低 0.33 个百分点。与近年顶会及期刊方法相比，\texttt{本文 V5 (8B)} 大幅超越 7B 多模态大模型检索助手 LamRA~\citep{liu2025lamra}（$+11.16$ 个百分点）、零样本 InternVideo2-1B~\citep{wang2024internvideo2}（$+9.26$ 个百分点）、晚期交互代表作 Video-ColBERT（ViT-B/16）~\citep{reddy2025videocolbert}（$+19.06$ 个百分点），以及 2026 年最新发表的双编码器增强方法 SERF~\citep{qian2026serf}（$+26.16$ 个百分点）与跨镜头对齐方法 SALI~\citep{oyama2026sali}（$+28.54$ 个百分点）。更值得注意的是，当底层仅使用零样本粗排低至 30.45\% 的轻量 \texttt{CLIP4Clip-B/32 (150M)} 时，挂载本文插件后 R@1 直接暴涨 $+29.87$ 个百分点至 \textbf{60.32\%}，单凭 150M 视觉特征便追平了 1B 规模的 InternVideo2-1B（60.40\%）。在低开销运行点上，平均仅需 5 次单词元请求的校准路由方案即可达到 \textbf{67.52\%} R@1，在节省近 90\% 多模态算力的同时依然领先 LamRA 达 9.02 个百分点。
+
+与此同时，我们在表~\ref{tab:sota_activitynet} 顶部如实列出了全参数端到端微调的 InternVideo2-6B（74.10\%）与专门挖掘 7B 视频大模型中间层表征并耦合文本上下文校准及 7B 生成式精排的 VidVec-7B（78.40\%）~\citep{tzachor2026vidvec}。本文 \texttt{8B+V5}（69.66\%）与两者存在 $4.44\sim 8.74$ 个百分点的客观差距，其物理根源清晰明确：8B 零样本粗排的 Top-16 候选召回上限已达 95.40\%，瓶颈并非一阶段召回，而在于本文刻意坚持\textbf{全流程冻结通用 8-bit 量化 VLM（仅输入均匀抽帧缩略图，不微调任何视觉参数）}，在两张 24\,GB 消费级显卡上仅训练数百万参数的纯文本 LoRA。因此，本文的明确定位并非训练百亿级专用视频基础模型冲击无约束榜单极值，而是提供一套可即插即用于任意现有检索器的低成本、风险可控决策核验层。
+
+\paragraph{MSR-VTT 1K-A 短视频检索对比}
+如表~\ref{tab:sota_msrvtt} 所示，在单张 RTX 4090 上直接跨数据集零样本复用 ActivityNet 训练的 \texttt{GRPO} 反事实策略后，\texttt{本文 V5 (8B)} 与 \texttt{本文 V5 (2B)} 分别取得 \textbf{57.90\%}（OOF ListNet 口径下 R@5 达 80.50\%）与 \textbf{57.70\%} 的 R@1，全面超越包括启用测试集全局双软最大后处理的 T-MASS（ViT-B/16 + DSL，55.90\%，高出 $+2.00$ 个百分点）~\citep{wang2024tmass}、Video-ColBERT（SigLIP-B/16，51.50\%，高出 $+6.40$ 个百分点）~\citep{reddy2025videocolbert}、CVPR 2026 视听联合检索方法 SAVE（51.30\%，高出 $+6.60$ 个百分点）~\citep{zhao2026save} 以及 SERF（48.70\%，高出 $+9.20$ 个百分点）~\citep{qian2026serf} 在内的全部对比方法。在轻量 150M 零样本骨干上，本文校准融合（\texttt{V5}：52.40\%）与冻结 JEV 列表融合（\texttt{M3}：53.70\%）较 39.60\% 粗排提升 $+12.80\sim +14.10$ 个百分点，超越端到端微调的 ViCLIP（52.50\%）与 T-MASS（ViT-B/32 + DSL，52.70\%）。此外，在严苛的 $\alpha=0.03$ 风险受控模式下，\texttt{本文路由 (8B, NP-CRC)} 仅需平均 7.30 次调用/查询即取得 \textbf{56.30\%} R@1，且将有害翻转率严控在 1.44\%（1,000 条查询中仅 8 条误翻）。
+
+\subsection{跨数量级检索骨干扩展规律与消融实验}
+\label{subsec:ablation}
+
+为深入剖析框架内部各组件的因果贡献与跨尺度适用性，我们依次开展：（a）双数据集三档骨干（150M / 2B / 8B）$\times$ 六阶段渐进核验策略消融；（b）开发集重拟合（Refit）下的融合分支留一法消融与同服务实例子句定位公平对比；以及（c）图库规模从 $N=1,000$ 扩展至 $N=4,917$ 的干扰密度敏感性实验。
+
+\subsubsection{三档骨干扩展与渐进核验模块消融}
+\label{subsubsec:backbone_ablation}
+
+\begin{figure}[pos=t,abovecap=2pt,belowcap=0pt]
+    \centering
+    \includegraphics[width=\columnwidth]{Fig.3.pdf}
+    \caption{跨越两个数量级（150M $\to$ 2B $\to$ 8B）的两大核心经验规律。(a) 随着一阶段检索骨干变强，无路由纯 VLM 二元重排与免训练盲改反事实重排的有害翻转率（HFR）在双数据集上呈单调恶化趋势；(b) 本文校准联合核验框架在全部六个“数据集 $\times$ 骨干规模”组合上均取得显著净增益。}
+    \label{fig:backbone_laws}
+    \vspace{-2mm}
+\end{figure}
+
+我们在三档骨干的 Top-16 候选池上统一评估六种渐进配置：\textbf{V0}（一阶段零样本粗排基线）；\textbf{V1}（Top-16 朴素二元 Yes/No 对数几率核验）；\textbf{V2}（免训练通用 \texttt{Qwen2.5-3B} 对整段查询盲目改写生成反事实）；\textbf{V3}（免训练 \texttt{Qwen2.5-3B} 配合 \texttt{LoRA-JEV} 局部脆弱子句拼接，但未经强化学习对齐）；\textbf{V4}（经词重叠保护 \texttt{GRPO} 训练的 3B 策略配合局部脆弱子句拼接）；以及 \textbf{V5}（融合二元对数几率与靶向 \texttt{GRPO} 反事实多选对数几率的完整联合校准模型）。全部融合系数均在各自骨干对应的 \texttt{dev} 集上独立冻结（其中 150M 采用校准对数几率融合，2B 与 8B 采用保边幅对数几率融合以保留强骨干余弦边幅）。完整定量结果汇总于表~\ref{tab:backbone_matrix} 与图~\ref{fig:backbone_laws}。
+
+\begin{table*}[!t]
+\centering
+\caption{双数据集（ActivityNet \texttt{val\_1} 全量 $n=4,917$ 与 MSR-VTT \texttt{1K-A} $n=1,000$）跨越三档检索骨干（150M / 2B / 8B）的渐进核验消融矩阵。``纯 HFR'' 表示不混合一阶段分数的纯 VLM 重排（$\beta=1.0$）有害翻转率，用于直接刻画冻结 VLM 在不同强度检索器上的固有误伤风险；``校准 HFR'' 表示经 \texttt{dev} 冻结融合后的实际翻转率。表中各骨干分块最优检索结果以\textcolor{red}{红色}标出。}
+\label{tab:backbone_matrix}
+\normalfont\fontsize{7.1pt}{9.2pt}\selectfont
+\setlength{\tabcolsep}{3.4pt}
+\renewcommand{\arraystretch}{1.12}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l l | c c c c c c | c c c c c c@{}}
+\toprule
+\multirow{2}{*}{骨干规模} & \multirow{2}{*}{核验变体配置} & \multicolumn{6}{c|}{ActivityNet Captions 全量 \texttt{val\_1} ($4,917\times 4,917$)} & \multicolumn{6}{c}{MSR-VTT 标准集 \texttt{1K-A} ($1,000\times 1,000$)} \\
+\cmidrule(lr){3-8}\cmidrule(lr){9-14}
+ & & R@1$\uparrow$ & R@5$\uparrow$ & R@10$\uparrow$ & MnR$\downarrow$ & 纯HFR$\downarrow$ & 校准HFR & R@1$\uparrow$ & R@5$\uparrow$ & R@10$\uparrow$ & MnR$\downarrow$ & 纯HFR$\downarrow$ & 校准HFR \\
+\midrule
+\multirow{6}{*}{\shortstack[l]{\textbf{Tier-1}\\\textbf{150M}\\CLIP4Clip\\ViT-B/32}}
+ & V0: 一阶段粗排基线 & 30.45 & 56.07 & 68.96 & 21.49 & 0.00 & 0.00 & 39.60 & 67.20 & 78.00 & 17.43 & 0.00 & 0.00 \\
+ & V1: 朴素二元核验 (Yes/No) & 57.41 & 73.70 & 76.65 & 19.63 & 14.30 & 4.41 & 52.00 & 73.00 & 80.60 & 16.75 & 26.26 & 11.87 \\
+ & V2: 免训练 3B 整段盲改 CF & 55.64 & 72.54 & 76.43 & 19.73 & 14.30 & 5.95 & 51.90 & 71.70 & \textcolor{red}{81.40} & 16.81 & 25.25 & 12.37 \\
+ & V3: 免训练 3B + 局部脆弱子句 & 54.67 & 72.69 & 76.57 & 19.74 & 17.50 & 7.75 & 50.50 & 72.10 & 80.90 & 16.79 & 26.52 & 13.38 \\
+ & V4: \textbf{靶向 GRPO 3B} + 局部子句 & 57.62 & 73.72 & 76.63 & 19.62 & \textcolor{red}{13.36} & 5.88 & 52.10 & \textcolor{red}{73.30} & 80.60 & 16.73 & \textcolor{red}{20.96} & 10.10 \\
+ & V5: \textbf{联合校准融合} (本文)$^{\dagger}$ & \textcolor{red}{60.32} & \textcolor{red}{74.56} & \textcolor{red}{76.75} & \textcolor{red}{19.52} & \textcolor{red}{13.36} & 8.08 & \textcolor{red}{52.40} & \textcolor{red}{73.30} & 80.60 & \textcolor{red}{16.71} & \textcolor{red}{20.96} & 7.32 \\
+\midrule
+\multirow{6}{*}{\shortstack[l]{\textbf{Tier-2}\\\textbf{2B}\\Qwen3-VL\\Emb-2B}}
+ & V0: 一阶段粗排基线 & 53.33 & 79.87 & 88.24 & 5.56 & 0.00 & 0.00 & 53.50 & 76.60 & 83.40 & 14.32 & 0.00 & 0.00 \\
+ & V1: 朴素二元核验 (Yes/No) & 66.06 & 86.31 & 91.13 & 4.82 & \textcolor{red}{16.70} & 5.45 & 56.00 & 77.80 & 84.50 & 14.15 & 27.85 & 7.85 \\
+ & V2: 免训练 3B 整段盲改 CF & 65.65 & 86.23 & 91.17 & 4.84 & 18.27 & 7.21 & 56.10 & 77.40 & 84.70 & 14.11 & 25.79 & 7.48 \\
+ & V3: 免训练 3B + 局部脆弱子句 & 65.71 & 86.03 & 91.54 & 4.83 & 21.21 & 7.63 & 56.50 & 78.00 & 84.80 & 14.12 & 27.10 & 7.85 \\
+ & V4: \textbf{靶向 GRPO 3B} + 局部子句 & 67.79 & 87.25 & 91.62 & 4.70 & 17.24 & 6.03 & 57.40 & 78.60 & \textcolor{red}{85.30} & 14.02 & \textcolor{red}{23.18} & \textcolor{red}{5.42} \\
+ & V5: \textbf{联合校准融合} (本文) & \textcolor{red}{69.33} & \textcolor{red}{87.84} & \textcolor{red}{91.89} & \textcolor{red}{4.63} & 17.24 & 8.96 & \textcolor{red}{57.70} & \textcolor{red}{79.00} & 85.20 & \textcolor{red}{14.01} & \textcolor{red}{23.18} & 7.85 \\
+\midrule
+\multirow{6}{*}{\shortstack[l]{\textbf{Tier-3}\\\textbf{8B}\\Qwen3-VL\\Emb-8B}}
+ & V0: 一阶段粗排基线 & 60.08 & 83.87 & 91.32 & 4.27 & 0.00 & 0.00 & 55.50 & 78.20 & 85.60 & 11.73 & 0.00 & 0.00 \\
+ & V1: 朴素二元核验 (Yes/No) & 66.42 & 87.33 & 92.78 & 3.88 & \textcolor{red}{18.21} & 2.61 & 56.50 & \textcolor{red}{80.10} & 86.80 & 11.55 & 28.11 & 6.67 \\
+ & V2: 免训练 3B 整段盲改 CF & 67.46 & 87.92 & 93.43 & 3.80 & 20.21 & 2.88 & 57.20 & 78.80 & 87.00 & 11.57 & 26.31 & 5.77 \\
+ & V3: 免训练 3B + 局部脆弱子句 & 67.05 & 87.49 & 93.35 & 3.82 & 22.68 & 2.74 & 56.80 & \textcolor{red}{80.20} & 87.30 & 11.53 & 27.57 & 6.67 \\
+ & V4: \textbf{靶向 GRPO 3B} + 局部子句 & 68.68 & 88.55 & 93.82 & 3.72 & 19.03 & \textcolor{red}{2.57} & 57.20 & 79.80 & 87.20 & \textcolor{red}{11.48} & \textcolor{red}{21.80} & \textcolor{red}{5.59} \\
+ & V5: \textbf{联合校准融合} (本文)$^{\ddagger}$ & \textcolor{red}{69.64} & \textcolor{red}{88.98} & \textcolor{red}{93.90} & \textcolor{red}{3.67} & 19.03 & 3.18 & \textcolor{red}{57.90} & 80.00 & \textcolor{red}{87.50} & 11.49 & \textcolor{red}{21.80} & 7.57 \\
+\bottomrule
+\multicolumn{14}{l}{\fontsize{6.7pt}{8.5pt}\selectfont 注：$^{\dagger}$ 在 MSR-VTT 150M 骨干上若进一步叠加五折折外 ListNet 与冻结 JEV 指针特征（变体 \texttt{M3}），R@1 达 \textbf{53.70\%}（R@5 = 73.70\%）。}\\
+\multicolumn{14}{l}{\fontsize{6.7pt}{8.5pt}\selectfont $^{\ddagger}$ 在 ActivityNet 8B 上对 11 条无有效假设查询启用二元对数几率回退后（表~\ref{tab:refit_ablation}），V4 与 V5 的 R@1 分别为 \textbf{68.70\%} 与 \textbf{69.66\%}。}
+\end{tabular}%
+}
+\vspace{-1mm}
+\end{table*}
+
+综合表~\ref{tab:backbone_matrix} 与图~\ref{fig:backbone_laws}，可以得出三项具有普遍方法论意义的结论：
+\begin{enumerate}
+    \setlength{\itemsep}{2pt}
+    \setlength{\parsep}{0pt}
+    \item \textbf{强骨干下纯 VLM 重排误伤单调恶化：} 如图~\ref{fig:backbone_laws}(a) 所示，随着一阶段检索器从 150M 升级至 2B 和 8B，候选池召回上限 $\mathrm{R@16}$ 在 ActivityNet 上从 77.45\% 跃升至 93.25\% 与 95.40\%，在 MSR-VTT 上从 83.00\% 升至 87.60\% 与 90.00\%；然而，不混合粗排边幅的纯 VLM 二元重排（$\beta=1.0$）有害翻转率却在 ActivityNet 上从 \textbf{14.30\%}（214 条误翻）恶化至 \textbf{16.70\%}（438 条误翻）与 \textbf{18.21\%}（538 条误翻），免训练盲改反事实（V2）更是高达 \textbf{20.21\%}（将 8B 检索器原本排对的 2,954 条样本翻错了超过五分之一！）；在 MSR-VTT 上纯二元重排 HFR 从 \textbf{26.26\%} 升至 \textbf{27.85\%} 与 \textbf{28.11\%}，直接导致 8B 纯 VLM 重排 R@1（49.50\%）比一阶段粗排（55.50\%）倒退 6.00 个百分点。其内在机理在于：越强的检索骨干已自行攻克绝大多数中等难度查询，此时盲目把高置信正确样本无差别送入存在抽帧信息损失与确认偏置的冻结 VLM，必然引入净负向噪声。这从实证层面确立了保边幅校准融合与选择性路由的必要性。
+    \item \textbf{未经强化学习的局部改写不足以破局，GRPO 边幅对齐是反事实奏效的决定性因素：} 对比 V1、V2、V3 与 V4 可见，免训练 3B 盲改（V2）与免训练局部改写（V3）在 ActivityNet 的 150M（55.64\% / 54.67\% vs.\ 57.41\%）和 2B（65.65\% / 65.71\% vs.\ 66.06\%）上均反低于朴素 Yes/No（V1），说明未受任务奖励引导的小型语言模型生成的干扰项要么过于浅白、要么偏离关键视觉分歧。引入本文词重叠保护的 \texttt{GRPO} 训练后（V4），有效 NLI 矛盾通过率从免训练的 $89.4\%\sim 90.0\%$ 跃升至 \textbf{99.9\%}（$4,912/4,917$），且在严格固定相同选句槽位的配对 Bootstrap 检验（V4 vs.\ V3）中，150M、2B 与 8B 三档骨干上的 $\Delta\mathrm{R@1}$ 分别达到 \textbf{$+2.95\%$}（95\% CI $[+2.07\%, +3.82\%]$，$p<0.0001$）、\textbf{$+2.07\%$}（95\% CI $[+1.08\%, +3.03\%]$，$p<0.0001$）与 \textbf{$+1.63\%$}（95\% CI $[+0.87\%, +2.38\%]$，$p<0.0001$）。在 MSR-VTT 8B 纯 VLM 口径下，跨库零样本复用的 \texttt{GRPO}（52.70\%）亦显著优于免训练 V2（50.50\%，$\Delta=+2.20\%$，$p=0.0296$），并将纯 HFR 降低 4.51 个百分点。
+    \item \textbf{零重训跨骨干与跨数据集泛化：} 如图~\ref{fig:backbone_laws}(b) 所示，尽管 \texttt{LoRA-JEV} 与 \texttt{GRPO} 完全在 150M 骨干的训练分布上学习，直接迁移至 2B 与 8B 骨干并结合二元核验信号后（V5），在 ActivityNet 上分别带来 $+29.87\%$（150M）、$+16.00\%$（2B）与 $+9.56\%\sim +9.58\%$（8B）的巨幅净提升，在 MSR-VTT 上亦稳定获得 $+14.10\%$、$+4.20\%$ 与 $+2.40\%$ 增益（全部 $p<0.01$）。
+\end{enumerate}
+
+\subsubsection{融合证据重拟合留一消融与同服务子句定位公平对比}
+\label{subsubsec:refit_and_clause}
+
+在多信号线性融合系统中，若仅在冻结完整模型权重 $(w_c,w_f,w_y)$ 的前提下直接将某一分支置零（即“冻结移除”），往往会因剩余分支相对尺度失配而夸大被移除模块的贡献；同时，在不同批次服务进程中对比不同选句器亦可能混入 FP8 算子微小数值非确定性。为此，我们在 ActivityNet 8B 全量测试集（$n=4,917$）上补充了两项更为严苛的控制变量实验（表~\ref{tab:refit_ablation}）：（1）每移除一路核验信号，均在 \texttt{dev} 集（$n=500$）上\textbf{重新独立网格搜索最优融合权重}（Refit）后再评估测试集；（2）针对 \texttt{LoRA-JEV} 选句槽位与式~\eqref{eq:mingap_rule}“最小子句粗排分差规则”选句结果存在差异的全部 2,936 条查询（涉及两套反事实假设共 93,808 个多选核验元组），在\textbf{同一个存活的 vLLM 服务实例}中一次性重打分对比。
+
+\begin{table}[width=\columnwidth,pos=t,belowcap=2pt]
+\centering
+\caption{在 ActivityNet 8B 全库（$n=4,917$）上的严格控制变量消融。（上）融合分支留一法消融：对比冻结权重移除与 \texttt{dev} 集独立重拟合（Refit）移除；（下）固定 \texttt{GRPO} 生成器与 \texttt{dev} 权重下，在同一 VLM 服务实例上重打分对比两种脆弱子句定位器。最优结果标为\textcolor{red}{红色}。}
+\label{tab:refit_ablation}
+\normalfont\fontsize{7.2pt}{9.4pt}\selectfont
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{1.14}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}l c c c@{}}
+\toprule
+实验组与变体配置 & R@1 (\%) & 较完整版差值 & 95\% Bootstrap CI \\
+\midrule
+\multicolumn{4}{l}{\textit{(a) 多证据融合信号留一法消融（含 \texttt{dev} 重拟合）}} \\
+\midrule
+完整联合模型 V5 ($w_c,w_f,w_y$) & \textcolor{red}{69.66} & -- & -- \\
+去 Yes/No 分支（冻结权重） & 68.74 & $-0.92$ & $[-1.30, -0.55]$ \\
+去 Yes/No 分支（\textbf{\texttt{dev} 重拟合}，即 V4） & 68.70 & $-0.96$ & $[-1.36, -0.55]$ \\
+去 GRPO 多选分支（冻结权重） & 63.13 & $-6.53$ & $[-7.40, -5.65]$ \\
+去 GRPO 多选分支（\textbf{\texttt{dev} 重拟合}） & 68.60 & $-1.06$ & $[-1.93, -0.16]$ \\
+仅保留 8B 一阶段粗排（V0） & 60.08 & $-9.58$ & $[-10.60, -8.60]$ \\
+\midrule
+\multicolumn{4}{l}{\textit{(b) 脆弱子句定位器同服务实例重打分对比（仅多选 V4 口径）}} \\
+\midrule
+\texttt{LoRA-JEV} 受限选句槽位（全集） & 68.48 & 基准 & -- \\
+零训练最小粗排分差规则（全集） & \textcolor{red}{68.54} & $+0.06$ & $[-0.49, +0.61]$ \\
+\quad $\hookrightarrow$ 选句相异子集 ($n=2,936$)：JEV & 68.94 & 基准 & 单侧 $p=0.610$ \\
+\quad $\hookrightarrow$ 选句相异子集 ($n=2,936$)：规则 & \textcolor{red}{69.04} & $+0.10$ & （统计完全持平） \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{-2mm}
+\end{table}
+
+表~\ref{tab:refit_ablation}(a) 清晰表明：若仅做冻结移除，去掉 \texttt{GRPO} 多选分支看似暴跌 6.53 个百分点，但这部分包含了粗排与二元权重未重调的尺度效应；而在严格执行 \texttt{dev} 集独立重拟合（重拟合最优系数为 $w_c=10.0, w_y=0.2$）后，单独二元分支达到 68.60\%，单独 \texttt{GRPO} 多选分支达到 68.70\%，完整联合模型 \texttt{V5}（69.66\%）依然以 \textbf{$+0.96$ 个百分点}（95\% CI $[0.55, 1.36]$）和 \textbf{$+1.06$ 个百分点}（95\% CI $[0.16, 1.93]$）显著优于任一单路重拟合上限。这证明逐点全局二元相关性与局部反事实相对排他性提供了真正正交的判别信息。
+
+更为有趣且极具工程价值的发现来自表~\ref{tab:refit_ablation}(b)：在消除跨服务数值漂移后，学习型 \texttt{LoRA-JEV} 选句槽位（68.48\%）与式~\eqref{eq:mingap_rule} 零训练最小粗排分差规则（68.54\%）在全集及 2,936 条异句子集上的精度统计完全持平（差值仅 $-0.06$ 个百分点，$p=0.610$）。这一诚实消融揭示了本文反事实机制奏效的本质——只要坚持\textbf{“单子句局部替换 + 原上下文拼接”的最小扰动结构并配合 GRPO 策略优化}，利用一阶段检索器自身的子句级余弦分差即可免费且精准地暴露跨模态脆弱锚点；而学习型 \texttt{LoRA-JEV} 的核心不可替代价值则体现在\textbf{单次前向同步输出高质量校准路由分布}（见第~\ref{subsec:cost_crc} 节低预算与风险门控对比）。
+
+\subsubsection{图库规模与干扰密度敏感性分析}
+\label{subsubsec:gallery_scale}
+
+\begin{table}[width=\columnwidth,pos=t,belowcap=2pt]
+\centering
+\caption{ActivityNet Captions 图库规模与干扰项密度扩展对比（150M 骨干，零重训直推：$N=1,000$ 子集图库 vs.\ $N=4,917$ 全量标准图库，干扰密度增至 $4.9\times$）。关键优势指标以\textcolor{red}{红色}标出。}
+\label{tab:gallery_density}
+\normalfont\fontsize{7.2pt}{9.4pt}\selectfont
+\setlength{\tabcolsep}{2.8pt}
+\renewcommand{\arraystretch}{1.14}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}l c c l@{}}
+\toprule
+评估维度与统计指标 & $N=1,000$ & $N=4,917$ & 密度增至 $4.9\times$ 后的物理规律 \\
+\midrule
+一阶段粗排 R@1 / R@16 上限 & 51.40 / 94.80 & 30.45 / 77.45 & 近似硬负样本剧增，边幅收窄 \\
+纯 Yes/No 有害翻转率 (HFR) & 10.12\% & \textcolor{red}{14.30\%} & 二元核验误伤相对恶化 $+41\%$ \\
+免训练盲改 CF 较 Yes/No 增益 & $+0.20\%$ & \textcolor{red}{$-1.09\%$} & 大规模密集图库下盲改反致掉点 \\
+\textbf{靶向 GRPO 较免训练盲改增益} & $+2.80\%$ & \textcolor{red}{$+3.29\%$} & 图库越难，RL 靶向改写净收益越大 \\
+GRPO 有效 NLI 矛盾假设通过率 & 99.7\% & \textcolor{red}{99.9\%} & 长段落上近 100\% 稳定生成合规探针 \\
+\texttt{LoRA-JEV} 自适应平均请求数 & 8.31 次 & \textcolor{red}{14.95 次} & 零重训自动感知分差收窄并加大核验 \\
+\texttt{LoRA-JEV + NP-CRC} ($\alpha=3\%$) HFR & \textcolor{red}{1.56\%} & \textcolor{red}{2.54\%} & 均严格满足 $<3.0\%$ 风险控制上界 \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{-2mm}
+\end{table}
+
+表~\ref{tab:gallery_density} 对比了同一套训练模型在 $N=1,000$ 子集与 $N=4,917$ 全库上的行为变化。当图库干扰密度扩大 $4.9$ 倍时，纯二元核验 HFR 由 10.12\% 激增至 14.30\%，免训练盲改反事实由微弱正收益（$+0.20\%$）逆转为净掉点（$-1.09\%$）；相反，本文 \texttt{GRPO} 策略相对于免训练盲改的净优势从 $+2.80\%$（$p=0.0052$）进一步扩大至 \textbf{$+3.29\%$}（$p<0.0001$），同时 \texttt{LoRA-JEV} 路由器在零重训条件下自动感知到一阶段余弦分差收窄，将深度核验触发比例由 18.0\% 上调至 38.5\%（平均请求数由 8.31 自适应增至 14.95），配合 NP-CRC 将全库 HFR 压制在 2.54\%（较纯二元核验的 214 条误伤减少 82.2\%）。
+
+\subsection{在线推理成本、预算帕累托与共形风险控制评估}
+\label{subsec:cost_crc}
+
+\begin{figure}[pos=t,abovecap=2pt,belowcap=0pt]
+    \centering
+    \includegraphics[width=\columnwidth]{Fig.4.pdf}
+    \caption{ActivityNet 8B 在线核验效率与预算—精度帕累托分析。(a) 统一保边幅融合口径下，校准 \texttt{LoRA-JEV} 路由在 $0\sim 48$ 次请求/查询全区间呈现严格单调递增的帕累托曲线，低预算段显著优于粗排边幅规则与随机分配；(b) 固定 128 条查询在独立预热 vLLM 服务下的端到端吞吐量实测对比，路由方案实现 $7.6\times$ 实测加速。}
+    \label{fig:pareto_cost}
+    \vspace{-2mm}
+\end{figure}
+
+\paragraph{预热在线服务吞吐量实测}
+为真实度量二阶段核验在生产环境中的端到端计算开销，我们在固定 128 条 ActivityNet 8B 查询子集上开展了严格的在线服务基准测试（表~\ref{tab:online_cost} 与图~\ref{fig:pareto_cost}(b)）。每组策略均独立冷启动新的 vLLM 核验服务进程（禁用任何跨组历史答案缓存），完成模型预热后模拟并发最多 4 路工作协程处理在线核验流（不计入离线视频建库与粗排耗时，精度指标同步列出完整 4,917 测试集对应工作点表现）。如表~\ref{tab:online_cost} 所示，全量联合核验 \texttt{V5}（每条查询固定发起 48 次多模态请求）的实测系统吞吐量仅为 \textbf{0.226 查询/秒}，折合单查询均摊核验耗时高达 \textbf{4.43\,s}；而本文平均预算约 5 次请求/查询的校准 \texttt{LoRA-JEV} 路由（及粗排边幅路由）将在线吞吐量提升至 \textbf{1.717--1.732 查询/秒}，单查询均摊耗时骤降至 \textbf{0.58\,s}，在真实硬件上实现了 \textbf{$7.6\times$ 的端到端吞吐加速}（注：由于压测采用 128 条请求整批同时到达队列、4 路并发消费的压力模型，批内末尾请求的队列等待时间使整批完成 P95 延迟由全量 544.71\,s 同步缩短 $7.8\times$ 至 70.11\,s）。
+
+\begin{table}[width=\columnwidth,pos=t,belowcap=2pt]
+\centering
+\caption{ActivityNet 8B 在线核验服务真实吞吐量与单查询均摊耗时实测（固定 128 条查询，独立启动预热 vLLM 实例，4 并发核验；精度列同步报告全集 $n=4,917$ 表现）。最优指标以\textcolor{red}{红色}标出。}
+\label{tab:online_cost}
+\normalfont\fontsize{7.2pt}{9.4pt}\selectfont
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{1.14}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}l c c c c c@{}}
+\toprule
+在线运行策略 & 请求/查询 & 吞吐量 (q/s)$\uparrow$ & 均摊耗时 (s)$\downarrow$ & 加速比$\uparrow$ & 全集 R@1 (\%) \\
+\midrule
+全量核验 V5 & 48.00 & 0.226 & 4.43 & $1.00\times$ & \textcolor{red}{69.66} \\
+固定轻量 Light & 5.00 & 1.725 & \textcolor{red}{0.58} & $7.63\times$ & 67.28 \\
+粗排边幅路由 & 4.98 & \textcolor{red}{1.732} & \textcolor{red}{0.58} & \textcolor{red}{$7.66\times$} & 67.28 \\
+\textbf{校准 \texttt{LoRA-JEV} 路由} & \textcolor{red}{4.98} & 1.717 & \textcolor{red}{0.58} & $7.60\times$ & \textcolor{blue}{67.52} \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{-2mm}
+\end{table}
+
+\begin{table*}[!t]
+\centering
+\caption{ActivityNet 8B 全量测试集（$n=4,917$）在统一保边幅融合口径下的预算—精度单调帕累托前沿（平均每查询 VLM 请求预算 $B\in\{0,3,5,8,12,16,20,25,48\}$）。三阶段分流计数给出被路由至 \texttt{Accept}（0 次）/ \texttt{Light}（5 次）/ \texttt{Deep}（48 次）的查询条数。各预算档位最优 R@1 以\textcolor{red}{红色}标出。}
+\label{tab:pareto_table}
+\normalfont\fontsize{7.3pt}{9.5pt}\selectfont
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.13}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}c c c c c c c c@{}}
+\toprule
+平均预算 $B$ (请求/查询) & 较全量节省算力 & \texttt{LoRA-JEV} 三阶段分流 (\texttt{Accept} / \texttt{Light} / \texttt{Deep}) & 同预算随机期望 R@1 & 粗排边幅分配 R@1 & \textbf{校准 \texttt{LoRA-JEV} R@1} & \texttt{LoRA-JEV} R@5 & \texttt{LoRA-JEV} HFR (\%) \\
+\midrule
+0.0 & 100.0\% & $4,917 \;/\; 0 \;/\; 0$ & 60.08 & 60.08 & 60.08 & 83.87 & 0.00 \\
+3.0 & 93.8\% & $1,967 \;/\; 2,950 \;/\; 0$ & 64.40 & 64.78 & \textcolor{red}{66.71} ($+1.93$) & 83.87 & 4.50 \\
+5.0 & 89.6\% & $1,247 \;/\; 3,525 \;/\; 145$ & 65.52 & 67.28 & \textcolor{red}{67.52} ($+0.24$) & 84.20 & 4.64 \\
+8.0 & 83.3\% & $1,195 \;/\; 3,240 \;/\; 482$ & 65.76 & 67.58 & \textcolor{red}{67.74} ($+0.16$) & 84.83 & 4.54 \\
+12.0 & 75.0\% & $1,140 \;/\; 2,844 \;/\; 933$ & 66.06 & \textcolor{red}{68.21} & 67.91 ($-0.30$) & 85.89 & 4.50 \\
+16.0 & 66.7\% & $1,111 \;/\; 2,419 \;/\; 1,387$ & 66.32 & \textcolor{red}{68.86} & 68.46 ($-0.40$) & 86.52 & 4.06 \\
+20.0 & 58.3\% & $1,065 \;/\; 2,013 \;/\; 1,839$ & 66.61 & \textcolor{red}{68.90} & 68.74 ($-0.16$) & 87.74 & 3.76 \\
+25.0 & 47.9\% & $1,007 \;/\; 1,506 \;/\; 2,404$ & 66.97 & 69.25 & \textcolor{red}{69.35} ($+0.10$) & 88.33 & 3.42 \\
+48.0 & 0.0\% & $0 \;/\; 0 \;/\; 4,917$ & 69.66 & 69.66 & \textcolor{red}{69.66} & \textcolor{red}{88.98} & \textcolor{red}{3.18} \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{-1mm}
+\end{table*}
+
+\paragraph{单调预算帕累托与风险门控路由器对比}
+表~\ref{tab:pareto_table} 与图~\ref{fig:pareto_cost}(a) 展示了统一保边幅融合口径下从 0 到 48 次请求/查询的完整预算推进轨迹。随着可用调用预算增加，校准 \texttt{LoRA-JEV} 路由的 R@1 呈现\textbf{严格单调递增}（$60.08\% \to 66.71\% \to 67.52\% \to 67.74\% \to 67.91\% \to 68.46\% \to 68.74\% \to 69.35\% \to 69.66\%$），同时中后段 HFR 从 4.64\% 单调收敛至 3.18\%。特别在极低预算 $B=3.0$ 次/查询（节省 93.8\% 请求）时，\texttt{LoRA-JEV} 对 1,967 条高把握样本零成本直出，取得 \textbf{66.71\%} R@1，大幅领先粗排边幅分配（64.78\%，$+1.93$ 个百分点）与随机分配（64.40\%，$+2.31$ 个百分点）。
+
+进一步在满足严格可交换性的 MSR-VTT 8B（$1,000\times 1,000$）基准上对比四种不同路由器接入相同 $\alpha=0.03$ NP-CRC 安全门控的表现（表~\ref{tab:msrvtt_routers}）：分数多层感知机（\texttt{score\_mlp}）与未经微调的零样本路由器（\texttt{zeroshot\_jev}）因路由分布失准，重排后 R@1（54.40\%、55.20\%）反低于 55.50\% 的一阶段粗排；粗排分差阈值路由（\texttt{margin\_threshold}）仅微涨 $+0.10\%$ 至 55.60\%（16 条误伤，$\mathrm{HFR}=2.88\%$）；唯有本文\textbf{温度校准 \texttt{LoRA-JEV + NP-CRC}} 在节省 77.2\% 多选算力（7.30 次请求/查询）的同时，实现显著正向净增益（\textbf{56.30\%} R@1），并将有害翻转压缩至全场最低的 \textbf{1.44\%}（仅 8 条误伤，较无路由二元核验的 156 条误伤削减 94.9\%）。
+
+\begin{table}[width=\columnwidth,pos=t,belowcap=2pt]
+\centering
+\caption{在可交换图库 MSR-VTT 8B（$1,000\times 1,000$）上不同路由策略耦合相同 NP-CRC（预设风险上界 $\alpha=3.0\%$）的安全性与精度对比。最优结果标为\textcolor{red}{红色}。}
+\label{tab:msrvtt_routers}
+\normalfont\fontsize{7.1pt}{9.3pt}\selectfont
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{1.14}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}l c c c c@{}}
+\toprule
+路由与风险控制策略 & 请求/查询 & R@1 (\%)$\uparrow$ & 误翻条数$\downarrow$ & 实测 HFR (\%)$\downarrow$ \\
+\midrule
+8B 一阶段粗排基线 (V0) & 0.00 & 55.50 & 0 & 0.00 \\
+无路由纯 Yes/No (Top-16) & 16.00 & 49.50 & 156 & 28.11 \\
+\texttt{score\_mlp} + NP-CRC & 2.60 & 54.40 & 17 & 3.06 \\
+\texttt{zeroshot\_jev} + NP-CRC & \textcolor{red}{0.94} & 55.20 & 14 & 2.52 \\
+\texttt{margin\_threshold} + NP-CRC & 4.96 & 55.60 & 16 & 2.88 \\
+\textbf{\texttt{LoRA-JEV} + NP-CRC (本文)} & 7.30 & \textcolor{red}{56.30} & \textcolor{red}{8} & \textcolor{red}{1.44} \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{-2mm}
+\end{table}
+
+\subsection{超参数敏感性与定性可视化分析}
+\label{subsec:sensitivity_qual}
+
+\begin{figure}[pos=t,abovecap=2pt,belowcap=0pt]
+    \centering
+    \includegraphics[width=\columnwidth]{Fig.5.pdf}
+    \caption{关键推理超参数敏感性与共形安全边界验证。(a) ActivityNet 8B 上候选池规模 $K\in\{5,8,10,12,16\}$ 对三类核验配置 R@1 的影响；(b) MSR-VTT 8B 可交换图库上预设风险水平 $\alpha\in[1\%, 10\%]$ 与测试集实测经验 HFR 的对应关系（绿色阴影为理论安全满足域 $\mathrm{HFR}\le\alpha$）。}
+    \label{fig:sensitivity}
+    \vspace{-2mm}
+\end{figure}
+
+\begin{table}[width=\columnwidth,pos=t,belowcap=2pt]
+\centering
+\caption{候选池大小 $K$（ActivityNet 8B）与共形风险水平 $\alpha$（MSR-VTT 8B）超参数敏感性详表。满足理论风险上界 $\mathrm{HFR}\le\alpha$ 标记为 \cmark。}
+\label{tab:sensitivity}
+\normalfont\fontsize{7.1pt}{9.2pt}\selectfont
+\setlength{\tabcolsep}{2.8pt}
+\renewcommand{\arraystretch}{1.12}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}c c c c c | c c c c@{}}
+\toprule
+\multicolumn{5}{c|}{候选池规模 $K$ 敏感性 (ANet 8B)} & \multicolumn{4}{c}{风险水平 $\alpha$ 敏感性 (MSR-VTT 8B)} \\
+\cmidrule(lr){1-5}\cmidrule(lr){6-9}
+$K$ & 上限 & V1 & V4 & \textbf{V5} & $\alpha$ (\%) & 实测 HFR & R@1 & 达标 \\
+\midrule
+5 & 83.87 & 67.28 & 67.66 & 68.44 & 1.0 & \textcolor{red}{0.00\%} & 55.90 & \cmark \\
+8 & 88.79 & 68.05 & 68.44 & 69.33 & 2.0 & 1.44\% & \textcolor{red}{56.30} & \cmark \\
+10 & 91.32 & 68.31 & 68.56 & 69.47 & 3.0 & 1.44\% & \textcolor{red}{56.30} & \cmark \\
+12 & 92.94 & 68.46 & 68.60 & 69.55 & 5.0 & 1.44\% & \textcolor{red}{56.30} & \cmark \\
+16 & \textcolor{red}{95.40} & \textcolor{red}{68.60} & \textcolor{red}{68.70} & \textcolor{red}{69.66} & 10.0 & 1.44\% & \textcolor{red}{56.30} & \cmark \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{-2mm}
+\end{table}
+
+\paragraph{候选池大小 $K$ 与风险水平 $\alpha$ 敏感性}
+图~\ref{fig:sensitivity} 与表~\ref{tab:sensitivity} 评估了两个核心推理超参数的稳健性。首先，随着重排候选池规模 $K$ 从 5 逐步扩展至 16，ActivityNet 8B 的候选召回上限由 83.87\% 升至 95.40\%，本文 \texttt{V5} 联合校准模型的 R@1 同步由 68.44\% 单调平滑增长至 69.66\%（且在每一个 $K$ 取值下，\texttt{V5} 均稳定高于单独 \texttt{GRPO V4} 与重拟合 \texttt{Yes/No V1} 约 $0.8\sim 1.1$ 个百分点）；当 $K\ge 10$ 后边际精度增益趋于平缓（$K=10$ 已达 69.47\%），表明在对延迟敏感的场景中可将深度核验池截断为 $K=8$ 或 $10$ 以进一步降低计算负载。其次，在图~\ref{fig:sensitivity}(b) 中，当预设风险上限 $\alpha$ 遍历 $\{1\%, 2\%, 3\%, 5\%, 8\%, 10\%\}$ 全区间时，MSR-VTT 8B 上的测试集经验 HFR 曲线全程严格位于对角风险上界 $\mathrm{HFR}=\alpha$ 下方的安全满足域内：在极端严苛的 $\alpha=1\%$ 下，校准阈值 $\hat{\tau}_{0.01}=0.9924$ 实现了 \textbf{0.00\% 有害翻转}（零误伤）且仍将 R@1 稳步提升至 55.90\%；在 $\alpha\ge 2\%$ 时，经验 HFR 稳定保持在 1.44\%（8 条误伤），R@1 达 56.30\%。
+
+\begin{figure*}[width=\textwidth,pos=t,align=\raggedright,abovecap=2pt,belowcap=0pt]
+    {\centering
+    \includegraphics[width=1.0\linewidth]{Fig.6.pdf}
+    \par}
+    \caption{ActivityNet Captions（8B 骨干）上的真实视频帧定性案例与失败边界剖析。左侧四列展示目标视频均匀提取的真实关键帧，右侧面板给出多事件查询结构及各阶段排序演化：案例 A（\texttt{val1\_0131}）展示校准路由通过直接 \texttt{Accept} 成功拦截二元核验误伤；案例 B（\texttt{val1\_0005}）展示针对第 6 子句生成最小编辑反事实假设消除近邻混淆；案例 C（\texttt{val1\_0207}）诚实展示真实视频落出 Top-16 候选池的典型失败边界。}
+    \label{fig:qualitative}
+    \vspace{-2mm}
+\end{figure*}
+
+\paragraph{定性可视化与边界案例剖析}
+图~\ref{fig:qualitative} 展示了从 ActivityNet Captions 测试集提取的三组代表性真实视频帧案例，直观印证了本文各模块的微观决策机理：
+\begin{itemize}
+    \setlength{\itemsep}{2pt}
+    \setlength{\parsep}{0pt}
+    \item \textbf{案例 A（路由拦截二元核验误伤，\texttt{val1\_0131}）：} 该查询包含多达 13 个快速剪切蒙太奇事件（日夜切换、看台合影、小男孩对着镜头做鬼脸、桌上足球、人群越墙庆祝等）。8B 多模态嵌入利用 16 帧全局聚合以高达 $0.1008$ 的余弦边幅稳居粗排第 1；然而无路由二元 Yes/No 探针因均匀抽帧恰好漏掉“男孩瞬间鬼脸”镜头而降低肯定分，将真值误降至第 3 名。本文校准路由器准确识别出极高的一阶段边幅置信度，直接触发 \texttt{Accept}（0 次 VLM 请求），零成本阻断了该次有害翻转。
+    \item \textbf{案例 B（局部脆弱子句靶向 GRPO 纠偏，\texttt{val1\_0005}）：} 该长视频包含 7 个水上运动事件，前五句与末句均为单人滑水、落水与草地野餐，导致粗排将其他湖面滑水视频排在前三（真值排第 4），且朴素 Yes/No 对前五名近似滑水视频一律给出高肯定分（真值反跌至第 5）。本文模型精准定位第 6 子句 $c_6=$“一对男女坐在充气圈上滑水”为关键区分锚点，\texttt{GRPO} 策略在严格保留其余 6 句原文不变的前提下，合成三条高重叠最小编辑反事实（如将第 6 句替换为“两名女子坐在草坪椅上吃零食而非男女滑水”或“一群朋友在沙滩打排球”），迫使冻结 VLM 聚焦检验画面中是否真实存在“双人充气圈滑水”事件（见图~\ref{fig:qualitative} 中帧 \texttt{f11}），成功将真值拉回第 1 名。
+    \item \textbf{案例 C（候选池截断边界，\texttt{val1\_0207}）：} 查询描述田径运动员投掷球体、佩戴奖牌挥手与裁判测量距离。由于远景草坪上的投掷小球尺寸极小，图库中大量相似田径赛场视频稀释了嵌入相似度，导致一阶段粗排仅列第 22 名（超出 $K=16$ 截断池），二阶段核验因而无法触及真值。
+\end{itemize}
+
+% =====================================================================
+\section{讨论与局限性}
+\label{sec:discussion}
+
+尽管广泛实验证实了本文框架在精度、效率与风险控制上的显著优势，但从严谨的系统工程与统计理论视角审视，仍有三点方法论边界值得深入探讨：
+
+\paragraph{1. 图库规模偏移对共形可交换性假设的影响}
+式~\eqref{eq:crc_guarantee} 的有限样本风险上界严格建立在校准集与测试集满足可交换性的前提之上。在图库规模一致（均为 $1,000\times 1,000$）的 MSR-VTT 8B 与 ActivityNet 1K 子集上，预设 $\alpha=3.0\%$ 时测试集实测 HFR 分别为 1.44\% 与 1.56\%，完美落入理论保证区间。然而，在我们的跨规模零重训压力测试中——即固定使用挂载 $1,000$ 个训练视频图库的 \texttt{calib} 集标定阈值，直接零调整迁移至 $4,917$ 个视频的全量 ActivityNet 测试集——虽然 150M 骨干实测 HFR 为 2.54\%（仍低于 3.0\%），但 8B 骨干在 $\alpha=3.0\%$ 下的全库实测 HFR 为 \textbf{3.39\%}（仅轻微超出目标上限 0.39 个百分点，但较无门控纯 VLM 的 19.03\% 仍削减了 82.2\% 的误伤）。其统计根源清晰可解：当测试图库容量扩大 $4.9$ 倍时，每个查询周围的最强硬负样本最大相似度极值分布右移，破坏了校准集与测试集之间关于似然比 $\Lambda(q)$ 的严格同分布可交换性。在实际专家系统部署中，可通过与线上真实索引同规模的影子图库做离线标定，或引入基于极值理论与重要性加权共形风险控制的密度自适应阈值校正加以消除。
+
+\paragraph{2. 学习型路由器与零训练规则选句的工程权衡}
+第~\ref{subsubsec:refit_and_clause} 节的同服务重打分实验表明，在选句环节，零训练“最小粗排子句分差规则”与微调 \texttt{LoRA-JEV} 槽位达到了完全同等的下游核验精度（68.54\% vs.\ 68.48\%）；而在低预算决策路由（如表~\ref{tab:pareto_table} 中 $B=3$ 时高出 $+1.93\%$）与可交换安全门控（如表~\ref{tab:msrvtt_routers} 中高出 $+0.70\%$ 且误伤减半）环节，校准 \texttt{LoRA-JEV} 仍显著占优。这一现象为实际工业落地提供了高度灵活的双档部署范式：在算力受限但追求最高全量精度的批处理场景，可直接采用“零训练最小分差规则选句 + 靶向 \texttt{GRPO} 3B 生成器 + 保边幅融合”，省去路由器推理；而在高并发在线检索与低风险容忍场景，则启用完整校准 \texttt{LoRA-JEV + NP-CRC} 级联。
+
+\paragraph{3. 候选池召回上限与均匀稀疏抽帧局限}
+如图~\ref{fig:qualitative} 案例 C 所示，任何二阶段重排方法的理论上限均受制于一阶段候选池召回率 $\mathrm{R@}K$（8B 骨干在 ActivityNet 与 MSR-VTT 上 $K=16$ 的上限分别为 95.40\% 与 90.00\%）。此外，为匹配单卡前缀缓存吞吐，本文对候选视频采取均匀固定帧数采样（$12\sim 16$ 帧），面对长达数分钟视频中仅持续不到 1 秒的瞬时微动作（如眨眼、手势或微小器械交互）时仍可能发生视觉漏检。未来工作可结合不确定性触发的自适应候选池扩容（例如对极低边幅查询动态将 $K$ 扩至 32）以及由脆弱子句引导的局部高帧率关键片段重采样。
+
+% =====================================================================
+\section{结论}
+\label{sec:conclusion}
+
+针对两阶段文本到视频检索中冻结视觉语言大模型因确认偏置引发有害翻转以及全量核验延迟高昂的核心难题，本文提出了一种无需微调任何视觉或多模态参数的校准决策路由与强化学习反事实核验框架。本文首先通过跨越 150M、2B 与 8B 三个数量级的系统实验揭示：一阶段检索骨干越强，无路由纯 VLM 重排的有害翻转率反而越严重。围绕这一关键发现，本文在核验层提出局部脆弱子句拆解与词重叠保护的 GRPO 反事实强化学习策略，配合保留原始余弦边幅的多证据对数几率融合准则，有效消解多事件长查询的细粒度语义歧义；在决策层构建温度缩放校准的三阶段自适应级联路由与基于对数似然比的 Neyman--Pearson 共形风险控制机制，兼顾高吞吐服务与可证明的排序安全性。
+
+在 ActivityNet Captions 完整标准集（$4,917\times 4,917$）与 MSR-VTT 1K-A（$1,000\times 1,000$）上的全面评估表明：本文方法在三档检索骨干上均实现显著精度提升，最高达到 69.66\% 与 57.90\% R@1，大幅超越多种 2024--2026 年代表性检索模型；在线服务实测取得 $7.6\times$ 吞吐加速，且在同规模可交换图库上严格将经验有害翻转率约束在预设风险水平 $\alpha$ 以内。未来我们将进一步探索面向超大规模动态流式视频库的密度自适应共形校准与子句引导的时空自适应帧采样技术。
+
+\section*{利益冲突声明}
+作者声明不存在任何可能影响本文所报告研究工作的已知竞争性财务利益或个人关系。
+
+\section*{数据可用性声明}
+本研究使用的 ActivityNet Captions 与 MSR-VTT 基准数据集均为公开可用的标准学术数据集。
+
+\printcredits
+
+\section*{生成式人工智能与人工智能辅助技术使用声明}
+在本文准备与撰写过程中，作者仅使用人工智能辅助工具进行版面校对与文字表达润色。作者已对所有内容、实验数据与公式推导进行了全面核查与编辑，并对稿件内容的真实性与完整性承担全部责任。
+
+% ===================== References =====================
+\begingroup
+\color{black}
+\hypersetup{urlcolor=black,citecolor=black}
+\renewcommand*{\bibfont}{\fontsize{8pt}{10pt}\selectfont}
+\setlength{\bibsep}{0pt}
+\setlength{\bibhang}{0.5in}
+\input{components/references/references.tex}
+\endgroup
+
+\end{document}

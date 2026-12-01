@@ -1,0 +1,85 @@
+{
+  "created_utc": "2026-11-24T06:39:27.861832+00:00",
+  "source": "/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/fanganC/runs/aligned-full-20261122",
+  "source_snapshot_manifest_sha256": "b353da40b0a03d4cf1655ddf60fb25c474c9e6531fa62e38d781581556264cc7",
+  "clip_archive_sha256": "58496ada5b0bbd672771d7b940f4f921b3e3f74e656829575f9b64e3a8179ae2",
+  "source_split": {
+    "train_galleries": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "decision_fit_reserved": [
+      4,
+      5
+    ],
+    "development": [
+      6
+    ],
+    "calibration": [
+      7
+    ],
+    "holdout": [
+      8
+    ]
+  },
+  "test_set_used": false,
+  "new_vlm_calls": 0,
+  "base_model": "/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/data/models/qwen3-4b",
+  "mode": "frozen",
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "config": {
+    "source": "fanganC/runs/aligned-full-20261122",
+    "mode": "frozen",
+    "device": "cuda:0",
+    "seed": 42,
+    "max_len": 512,
+    "eval_batch_size": 4,
+    "micro_batch": 2,
+    "grad_accum": 4,
+    "epochs": 2,
+    "early_stopping_patience": 2,
+    "min_delta": 0.0001,
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "head_lr": 0.0001,
+    "lora_lr": "5e-06",
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "pointer_dim": 128,
+    "dropout": 0.1,
+    "teacher_temperature": 0.25,
+    "rank_temperature": 1.0,
+    "rank_kd_weight": 0.0,
+    "rank_hard_weight": 0.25,
+    "route_kd_weight": 0.5,
+    "route_hard_weight": 0.25,
+    "route_label_smoothing": 0.02,
+    "route_temperature_grid": [
+      0.5,
+      0.65,
+      0.8,
+      1.0,
+      1.2,
+      1.5,
+      2.0,
+      2.5,
+      3.0
+    ]
+  },
+  "code_sha256": {
+    "fanganE/model.py": "c06ae598da051ea31b3b31d5d953a337a380d13cfe274af6cb8b58ea85642a0e",
+    "fanganE/losses.py": "51062e43ef8485138eb8618e0f18cb96521ce1a7d92b1de831639181d011512f",
+    "fanganE/data.py": "24d691a5a5073f751587577b1e56a9698dcca426e18b717052addb572d42f39a",
+    "fanganE/policy.py": "2f1fcbda932a1d019b29a7bbc12d0daf2da30712ba3f942e6296fa61d12d5e30",
+    "fanganE/train.py": "a20348e8d722f4a6e7156e062c886ee6b21405b064a76add9c853f1585d7390a",
+    "fanganD/lib.py": "e14d239b2df0ce570a3971e35b05daebe8f07491cf44b7ef22ccf40f89b184e7",
+    "fanganC/vendor/pointer.py": "db669cc1539542e16e66ff9b6e94b7f5828404baf676d8c8b3bdf0843a356dd9",
+    "cvr/router.py": "9895e7009aabc79580ff04347637b1ed4f5b4ff5ff4d54d3f158f4d64e0f9b9b"
+  },
+  "command": "python -m fanganE --config fanganE/config.yaml --mode frozen --out /media/omnisky/11D1C4300244251B1/xlm/ChildVedio/fanganE/runs/frozen-no-rank-kl-20261124-143714",
+  "elapsed_seconds": 132.50447010993958,
+  "peak_cuda_allocated_gb": 7.612183570861816
+}

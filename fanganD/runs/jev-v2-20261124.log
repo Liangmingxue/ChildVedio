@@ -1,0 +1,13 @@
+D0 {'seed': 0, 'dev_R1': 58.94736842105262, 'dev_listwise_loss': 1.2625273141129392}
+D0 {'seed': 1, 'dev_R1': 58.94736842105262, 'dev_listwise_loss': 1.2613683856765328}
+D0 {'seed': 2, 'dev_R1': 58.245614035087726, 'dev_listwise_loss': 1.262424162133616}
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 20441.23it/s]
+D2 0 508 dev_listwise_loss 1.2761837244033813
+D2 0 1016 dev_listwise_loss 1.2674355506896973
+D2 1 508 dev_listwise_loss 1.2448320388793945
+D2 1 1016 dev_listwise_loss 1.2521321773529053
+D3 0 508 dev_listwise_loss 1.252866506576538
+D3 0 1016 dev_listwise_loss 1.2621184587478638
+D3 1 508 dev_listwise_loss 1.2435903549194336
+D3 1 1016 dev_listwise_loss 1.246794581413269

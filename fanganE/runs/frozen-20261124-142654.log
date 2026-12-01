@@ -1,0 +1,11 @@
+Physical GPU 0; visible as cuda:0; mode=frozen; output=fanganE/runs/frozen-20261124-142654
+[2026-11-24T06:26:55.567065+00:00] Loading source snapshot: fanganC/runs/aligned-full-20261122
+[2026-11-24T06:27:11.127388+00:00] Gallery split sizes: train=4000 (galleries 0-3), decision_fit=2000 (galleries 4-5, untouched), dev=1000, calib=1000, holdout=1000
+[2026-11-24T06:27:11.127774+00:00] Loading Qwen backbone: /media/omnisky/11D1C4300244251B1/xlm/ChildVedio/data/models/qwen3-4b (frozen)
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 17206.25it/s]
+[2026-11-24T06:27:12.574806+00:00] Precomputing frozen Qwen hidden states
+[2026-11-24T06:29:04.114241+00:00] {"epoch": 1, "train_loss": 0.8716417321041227, "train_queries": 4000, "optimizer_steps": 500, "dev": {"total": 0.8431606888771057, "rank_kl": 0.07411579042673111, "rank_ce": 1.5011825561523438, "route_kl": 0.26241347193717957, "route_ce": 1.0501701831817627}, "dev_cascade_R1": 52.2, "dev_deep_queries": 717}
+[2026-11-24T06:29:07.754163+00:00] {"epoch": 2, "train_loss": 0.8036353028565645, "train_queries": 4000, "optimizer_steps": 500, "dev": {"total": 0.858266294002533, "rank_kl": 0.05281908065080643, "rank_ce": 1.5464472770690918, "route_kl": 0.2534666359424591, "route_ce": 1.1684083938598633}, "dev_cascade_R1": 50.7, "dev_deep_queries": 717}
+[2026-11-24T06:29:07.773298+00:00] Running offline predictions for calibration and the untouched holdout gallery
+[2026-11-24T06:29:08.427426+00:00] Complete: holdout R@1=51.200, D0 R@1=57.800, calls=27816/27824

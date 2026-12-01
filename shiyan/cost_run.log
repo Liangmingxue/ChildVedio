@@ -1,0 +1,14 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 16332.22it/s]
+[vlm-cache] Seeded 165413 Yes/No pairs and 469817 Forced-Choice tuples!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 18474.04it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 16769.25it/s]
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights: 100%|██████████| 434/434 [00:00<00:00, 17754.27it/s]
+Starting light
+[vlm] Server ready on http://127.0.0.1:18026/health (30.0s)
+Starting margin
+[vlm] Server ready on http://127.0.0.1:18026/health (30.0s)
+Starting jev
+[vlm] Server ready on http://127.0.0.1:18026/health (30.0s)
+Starting v5
+[vlm] Server ready on http://127.0.0.1:18026/health (30.0s)

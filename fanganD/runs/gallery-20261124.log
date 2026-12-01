@@ -1,0 +1,24 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 19266.80it/s]
+warm {'epoch': 1, 'step': 250, 'dev_ce': 1.1746177673339844, 'fixed_hits': 593}
+warm {'epoch': 1, 'step': 500, 'dev_ce': 1.1929330825805664, 'fixed_hits': 593}
+warm {'epoch': 2, 'step': 250, 'dev_ce': 1.1865756511688232, 'fixed_hits': 591}
+warm {'epoch': 2, 'step': 500, 'dev_ce': 1.1783252954483032, 'fixed_hits': 594}
+D3 {'epoch': 1, 'step': 250, 'dev_ce': 1.1688904762268066, 'fixed_hits': 593}
+D3 {'epoch': 1, 'step': 500, 'dev_ce': 1.1741880178451538, 'fixed_hits': 590}
+D3 {'epoch': 2, 'step': 250, 'dev_ce': 1.1729201078414917, 'fixed_hits': 588}
+D3 {'epoch': 2, 'step': 500, 'dev_ce': 1.1745232343673706, 'fixed_hits': 589}
+CRC calibrated on gallery 7
+A {'epoch': 1, 'step': 250, 'dev_ce': 1.113461971282959, 'fixed_hits': 592}
+A {'epoch': 1, 'step': 500, 'dev_ce': 1.1163673400878906, 'fixed_hits': 591}
+A {'epoch': 2, 'step': 250, 'dev_ce': 1.123134970664978, 'fixed_hits': 591}
+A {'epoch': 2, 'step': 500, 'dev_ce': 1.1108107566833496, 'fixed_hits': 592}
+B {'epoch': 1, 'step': 250, 'dev_ce': 1.1133806705474854, 'fixed_hits': 594}
+B {'epoch': 1, 'step': 500, 'dev_ce': 1.1160964965820312, 'fixed_hits': 590}
+B {'epoch': 2, 'step': 250, 'dev_ce': 1.122825264930725, 'fixed_hits': 589}
+B {'epoch': 2, 'step': 500, 'dev_ce': 1.1088237762451172, 'fixed_hits': 597}
+C {'epoch': 1, 'step': 250, 'dev_ce': 1.1133207082748413, 'fixed_hits': 593}
+C {'epoch': 1, 'step': 500, 'dev_ce': 1.1138436794281006, 'fixed_hits': 591}
+C {'epoch': 2, 'step': 250, 'dev_ce': 1.1280111074447632, 'fixed_hits': 590}
+C {'epoch': 2, 'step': 500, 'dev_ce': 1.1170010566711426, 'fixed_hits': 590}
+Completed gallery 8 evaluation fanganD/runs/gallery-20261124/results.json

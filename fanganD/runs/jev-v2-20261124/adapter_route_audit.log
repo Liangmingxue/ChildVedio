@@ -1,0 +1,10 @@
+Saved LoRA B matrices with nonzero entries: 252/252
+D2 = frozen backbone and D2 head. off/on = D3 head with adapter disabled/enabled. _r suffix = source of upgrade assignments. Metrics count pre-CRC Top-1 hits.
+n 285 hits {'D2': 163, 'off': 160, 'on': 166, 'on_fixed2': 165, 'off_fixed2': 160, 'D2_ron': 163, 'D2_roff': 163, 'D2_rD2': 163, 'on_ron': 166, 'on_roff': 165, 'on_rD2': 165, 'off_ron': 161, 'off_roff': 160, 'off_rD2': 160}
+vs D2 top1 changed 11 fix harm 5 2 routes changed 45
+vs off top1 changed 8 fix harm 6 0 routes changed 45
+light/deep always [('D2', [155, 163]), ('off', [157, 160]), ('on', [158, 165])]
+n 1000 hits {'D2': 538, 'off': 536, 'on': 532, 'on_fixed2': 536, 'off_fixed2': 536, 'D2_ron': 533, 'D2_roff': 538, 'D2_rD2': 538, 'on_ron': 532, 'on_roff': 536, 'on_rD2': 536, 'off_ron': 534, 'off_roff': 536, 'off_rD2': 536}
+vs D2 top1 changed 53 fix harm 5 11 routes changed 134
+vs off top1 changed 29 fix harm 4 8 routes changed 151
+light/deep always [('D2', [503, 537]), ('off', [503, 535]), ('on', [499, 535])]

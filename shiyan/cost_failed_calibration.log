@@ -1,0 +1,25 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 19004.25it/s]
+[vlm-cache] Seeded 165413 Yes/No pairs and 469817 Forced-Choice tuples!
+Traceback (most recent call last):
+  File "/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/shiyan/cost_benchmark.py", line 104, in <module>
+    asyncio.run(main())
+  File "/home/omnisky/miniconda3/envs/chart-vllm/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/omnisky/miniconda3/envs/chart-vllm/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/omnisky/miniconda3/envs/chart-vllm/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/shiyan/cost_benchmark.py", line 69, in main
+    audit=prepare(audit=True)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/shiyan/activitynet.py", line 72, in prepare
+    return audit_labels(cal, val_rows, preds, temp)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/shiyan/route_calibration.py", line 23, in audit_labels
+    (s.score_light_candidates(r,5,0.7), s.score_deep_candidates(r,fc,16,beta=0.75,use_light_evidence=False))]
+     ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'backbone' has no attribute 'score_light_candidates'. Did you mean: 'score_deep_candidates'?

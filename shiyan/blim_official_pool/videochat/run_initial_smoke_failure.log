@@ -1,0 +1,24 @@
+Fetching 22 files:   0%|          | 0/22 [00:00<?, ?it/s]Fetching 22 files: 100%|██████████| 22/22 [00:00<00:00, 877.35it/s]
+None
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/shiyan/blim_official_pool/videochat/assets/data/ActivityNet/features.tar.gz.partaa
+/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/shiyan/blim_official_pool/videochat/assets/data/ActivityNet/features.tar.gz.partab
+Extracted official features for 5904/5904 candidate videos.
+You are offline and the cache for model files in Transformers v4.22.0 has been updated while your local cache seems to be the one of a previous version. It is very likely that all your calls to any `from_pretrained()` method will fail. Remove the offline mode and enable internet connection to have your cache be updated automatically, then you can go back to offline mode.
+0it [00:00, ?it/s]0it [00:00, ?it/s]
+You need to install flash_attn
+Loading vision tower: umt-hd-large
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.89s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.15s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:07<00:02,  2.80s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  2.10s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  2.20s/it]
+Some weights of VideoChatFlashQwenForCausalLM were not initialized from the model checkpoint at /media/omnisky/11D1C4300244251B1/xlm/ChildVedio/shiyan/blim_official_pool/videochat/assets/model and are newly initialized: ['model.mm_projector.tvg_mlp.0.bias', 'model.mm_projector.tvg_mlp.0.weight', 'model.mm_projector.tvg_mlp.2.bias', 'model.mm_projector.tvg_mlp.2.weight', 'visual_head.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Traceback (most recent call last):
+  File "/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/shiyan/blim_official_pool/videochat/score_v5.py", line 239, in <module>
+    main()
+  File "/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/shiyan/blim_official_pool/videochat/score_v5.py", line 235, in main
+    run_worker(args, rows)
+  File "/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/shiyan/blim_official_pool/videochat/score_v5.py", line 165, in run_worker
+    verifier = VideoChatVerifier(check_logits=args.smoke)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/shiyan/blim_official_pool/videochat/score_v5.py", line 66, in __init__
+    raise RuntimeError(f"Incomplete VideoChat load: {missing[:12]}, {loading_info['mismatched_keys'][:12]}")
+RuntimeError: Incomplete VideoChat load: ['model.mm_projector.tvg_mlp.0.bias', 'model.mm_projector.tvg_mlp.0.weight', 'model.mm_projector.tvg_mlp.2.bias', 'model.mm_projector.tvg_mlp.2.weight'], []

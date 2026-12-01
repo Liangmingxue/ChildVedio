@@ -1,0 +1,288 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyperFirstAtBeginDocument{\AtBeginDocument}
+\HyperFirstAtBeginDocument{\ifx\hyper@anchor\@undefined
+\global\let\oldcontentsline\contentsline
+\gdef\contentsline#1#2#3#4{\oldcontentsline{#1}{#2}{#3}}
+\global\let\oldnewlabel\newlabel
+\gdef\newlabel#1#2{\newlabelxx{#1}#2}
+\gdef\newlabelxx#1#2#3#4#5#6{\oldnewlabel{#1}{{#2}{#3}}}
+\AtEndDocument{\ifx\hyper@anchor\@undefined
+\let\contentsline\oldcontentsline
+\let\newlabel\oldnewlabel
+\fi}
+\fi}
+\global\let\hyper@last\relax 
+\gdef\HyperFirstAtBeginDocument#1{#1}
+\providecommand*\HyPL@Entry[1]{}
+\citation{luo2022clip4clip,eltahir2024autoarabic,nallappan2024cbvr,wang2026lagc}
+\citation{luo2022clip4clip}
+\citation{gorti2022xpool}
+\citation{wang2024tmass}
+\citation{reddy2025videocolbert}
+\citation{wang2024internvideo2}
+\citation{liu2025lamra}
+\citation{li2026qwen3vlemb}
+\citation{qian2026serf,oyama2026sali}
+\citation{li2023blip2,sun2023chatgpt,tzachor2026vidvec}
+\citation{pezeshkpour2024order,zheng2024selection}
+\HyPL@Entry{0<</S/D>>}
+\@writefile{toc}{\contentsline {section}{\numberline {1}引言}{1}{section.1}\protected@file@percent }
+\newlabel{sec:intro}{{1}{1}{引言}{section.1}{}}
+\citation{kwon2023vllm}
+\citation{bates2021rcps,angelopoulos2024crc}
+\citation{hu2022lora}
+\citation{shao2024deepseekmath,yu2025dapo}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces 文本到视频二阶段核验范式对比。(a) “神谕式”重排：对所有查询以绝对式提问核验，并以归一化分数无条件推翻粗排，强骨干下有害翻转率（HFR）上升且吞吐仅 0.23 查询/秒；(b) 本文的“证人式”核验：仅在不确定查询上以反事实对比提问补充证据，保留粗排边幅，并在共形风险门控下决定是否推翻，实现 $7.6\times $ 吞吐加速与风险受控的精度提升。}}{2}{figure.3}\protected@file@percent }
+\newlabel{fig:paradigm}{{1}{2}{文本到视频二阶段核验范式对比。(a) “神谕式”重排：对所有查询以绝对式提问核验，并以归一化分数无条件推翻粗排，强骨干下有害翻转率（HFR）上升且吞吐仅 0.23 查询/秒；(b) 本文的“证人式”核验：仅在不确定查询上以反事实对比提问补充证据，保留粗排边幅，并在共形风险门控下决定是否推翻，实现 $7.6\times $ 吞吐加速与风险受控的精度提升。}{figure.3}{}}
+\citation{ko2025blim}
+\citation{luo2022clip4clip}
+\citation{radford2021clip}
+\citation{bain2021frozen}
+\citation{wang2024internvid}
+\citation{wang2024tmass}
+\citation{qian2026serf}
+\citation{zhao2026save}
+\citation{wang2026lagc}
+\citation{gorti2022xpool}
+\citation{ma2022xclip}
+\citation{reddy2025videocolbert}
+\citation{oyama2026sali}
+\citation{wang2024internvideo2}
+\citation{liu2025lamra}
+\citation{li2026qwen3vlemb}
+\citation{tzachor2026vidvec}
+\citation{li2023blip2,sun2023chatgpt,liu2025lamra,ko2025blim}
+\citation{sun2023chatgpt}
+\citation{liu2025lamra}
+\citation{pezeshkpour2024order}
+\citation{zheng2024selection}
+\citation{ko2025blim}
+\citation{kaushik2020learning}
+\citation{shao2024deepseekmath}
+\citation{yu2025dapo}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces MSR-VTT 1K-A 上无路由 VLM 二元重排的翻转分析。(a) 一阶段骨干由 150M 增强至 8B 时，有益翻转减少、有害翻转增多，净收益由正转负；(b) 8B 骨干下按一阶段前两名边幅 $\Delta _0$ 四分位统计的翻转次数：低边幅区间 VLM 纠正与误伤相当，高边幅区间则只有误伤。}}{3}{figure.5}\protected@file@percent }
+\newlabel{fig:motivation}{{2}{3}{MSR-VTT 1K-A 上无路由 VLM 二元重排的翻转分析。(a) 一阶段骨干由 150M 增强至 8B 时，有益翻转减少、有害翻转增多，净收益由正转负；(b) 8B 骨干下按一阶段前两名边幅 $\Delta _0$ 四分位统计的翻转次数：低边幅区间 VLM 纠正与误伤相当，高边幅区间则只有误伤。}{figure.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {2}相关工作}{3}{section.9}\protected@file@percent }
+\newlabel{sec:related}{{2}{3}{相关工作}{section.9}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1}文本到视频检索表征学习与骨干网络}{3}{subsection.10}\protected@file@percent }
+\newlabel{subsec:rel_backbone}{{2.1}{3}{文本到视频检索表征学习与骨干网络}{subsection.10}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2}视觉语言模型重排与反事实推理}{3}{subsection.11}\protected@file@percent }
+\newlabel{subsec:rel_cf}{{2.2}{3}{视觉语言模型重排与反事实推理}{subsection.11}{}}
+\citation{chen2023frugalgpt}
+\citation{guo2017calibration}
+\citation{bates2021rcps}
+\citation{angelopoulos2024crc}
+\citation{neyman1933}
+\citation{kwon2023vllm}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces 本文提出的校准决策路由与强化学习反事实核验系统总体架构。左侧（阶段 I）展示离线纯文本策略学习与无泄漏三分标定流程：包括多槽位受限词元解码路由器 \texttt  {LoRA-JEV}、基于 NLI 矛盾门控与词重叠约束的局部脆弱子句 GRPO 反事实策略训练，以及在独立开发集（\texttt  {dev}）与校准集（\texttt  {calib}）上的融合系数和风险阈值标定。右侧（阶段 II）展示在线零生成首词元核验级联与 Neyman--Pearson 共形风险控制推理流程。}}{4}{figure.16}\protected@file@percent }
+\newlabel{fig:architecture}{{3}{4}{本文提出的校准决策路由与强化学习反事实核验系统总体架构。左侧（阶段 I）展示离线纯文本策略学习与无泄漏三分标定流程：包括多槽位受限词元解码路由器 \texttt {LoRA-JEV}、基于 NLI 矛盾门控与词重叠约束的局部脆弱子句 GRPO 反事实策略训练，以及在独立开发集（\texttt {dev}）与校准集（\texttt {calib}）上的融合系数和风险阈值标定。右侧（阶段 II）展示在线零生成首词元核验级联与 Neyman--Pearson 共形风险控制推理流程。}{figure.16}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3}自适应模型级联与共形风险控制}{4}{subsection.12}\protected@file@percent }
+\newlabel{subsec:rel_crc}{{2.3}{4}{自适应模型级联与共形风险控制}{subsection.12}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3}本文方法}{4}{section.13}\protected@file@percent }
+\newlabel{sec:method}{{3}{4}{本文方法}{section.13}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}问题定义与总体架构}{4}{subsection.14}\protected@file@percent }
+\newlabel{subsec:overview}{{3.1}{4}{问题定义与总体架构}{subsection.14}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}基于视频前缀缓存的首词元对数几率核验}{4}{subsection.17}\protected@file@percent }
+\newlabel{subsec:vlm_probe}{{3.2}{4}{基于视频前缀缓存的首词元对数几率核验}{subsection.17}{}}
+\@writefile{toc}{\contentsline {paragraph}{二元匹配对数几率探针（Yes/No Probing）}{4}{section*.18}\protected@file@percent }
+\newlabel{eq:yesno_logodds}{{1}{4}{二元匹配对数几率探针（Yes/No Probing）}{equation.19}{}}
+\citation{pezeshkpour2024order,zheng2024selection}
+\citation{yang2025qwen3}
+\citation{yang2024qwen25}
+\citation{he2023debertav3}
+\citation{shao2024deepseekmath}
+\citation{yu2025dapo}
+\@writefile{toc}{\contentsline {paragraph}{循环置换去偏的反事实多选探针（Permutation-Debiased Forced-Choice Probing）}{5}{section*.20}\protected@file@percent }
+\newlabel{eq:fc_logodds}{{2}{5}{循环置换去偏的反事实多选探针（Permutation-Debiased Forced-Choice Probing）}{equation.21}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3}脆弱子句定位与词重叠保护的靶向反事实强化学习}{5}{subsection.22}\protected@file@percent }
+\newlabel{subsec:grpo}{{3.3}{5}{脆弱子句定位与词重叠保护的靶向反事实强化学习}{subsection.22}{}}
+\@writefile{toc}{\contentsline {paragraph}{多事件脆弱子句定位与局部拼接}{5}{section*.23}\protected@file@percent }
+\newlabel{eq:splice}{{3}{5}{多事件脆弱子句定位与局部拼接}{equation.24}{}}
+\newlabel{eq:mingap_rule}{{4}{5}{多事件脆弱子句定位与局部拼接}{equation.27}{}}
+\@writefile{toc}{\contentsline {paragraph}{双重语义门控与正负样本边幅 GRPO 优化}{5}{section*.28}\protected@file@percent }
+\newlabel{eq:grpo_reward}{{5}{5}{双重语义门控与正负样本边幅 GRPO 优化}{equation.29}{}}
+\citation{cao2007listnet}
+\citation{guo2017calibration}
+\citation{neyman1933}
+\@writefile{loa}{\contentsline {algorithm}{\numberline {1}{\ignorespaces 校准决策路由与靶向反事实强化学习核验流程}}{6}{algorithm.31}\protected@file@percent }
+\newlabel{alg:cvr_framework}{{1}{6}{双重语义门控与正负样本边幅 GRPO 优化}{algorithm.31}{}}
+\newlabel{eq:grpo_loss}{{6}{6}{双重语义门控与正负样本边幅 GRPO 优化}{equation.30}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4}保边幅多证据对数几率校准融合}{6}{subsection.32}\protected@file@percent }
+\newlabel{subsec:fusion}{{3.4}{6}{保边幅多证据对数几率校准融合}{subsection.32}{}}
+\newlabel{eq:preserve_margin_fusion}{{7}{6}{保边幅多证据对数几率校准融合}{equation.33}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.5}成本感知三阶段路由与 Neyman--Pearson 共形风险控制}{6}{subsection.34}\protected@file@percent }
+\newlabel{subsec:routing_crc}{{3.5}{6}{成本感知三阶段路由与 Neyman--Pearson 共形风险控制}{subsection.34}{}}
+\@writefile{toc}{\contentsline {paragraph}{温度缩放校准与边际净收益预算分配}{6}{section*.35}\protected@file@percent }
+\newlabel{eq:temp_scaling}{{8}{6}{温度缩放校准与边际净收益预算分配}{equation.36}{}}
+\@writefile{toc}{\contentsline {paragraph}{Neyman--Pearson 似然比共形风险控制（NP-CRC）}{6}{section*.37}\protected@file@percent }
+\citation{bates2021rcps,angelopoulos2024crc}
+\citation{krishna2017activitynet}
+\citation{wang2024internvideo2,reddy2025videocolbert,liu2025lamra,tzachor2026vidvec,qian2026serf}
+\citation{xu2016msrvtt}
+\citation{luo2022clip4clip,wang2024tmass,zhao2026save}
+\citation{luo2022clip4clip}
+\citation{wang2024internvideo2}
+\citation{ko2025blim}
+\citation{li2026qwen3vlemb}
+\citation{li2026qwen3vlemb}
+\citation{ko2025blim}
+\newlabel{eq:np_stat}{{9}{7}{Neyman--Pearson 似然比共形风险控制（NP-CRC）}{equation.38}{}}
+\newlabel{eq:np_crc_threshold}{{10}{7}{Neyman--Pearson 似然比共形风险控制（NP-CRC）}{equation.39}{}}
+\newlabel{eq:crc_guarantee}{{11}{7}{Neyman--Pearson 似然比共形风险控制（NP-CRC）}{equation.40}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4}实验与结果分析}{7}{section.41}\protected@file@percent }
+\newlabel{sec:exp}{{4}{7}{实验与结果分析}{section.41}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}实验设置}{7}{subsection.42}\protected@file@percent }
+\newlabel{subsec:setup}{{4.1}{7}{实验设置}{subsection.42}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {4.1.1}数据集与严格零泄漏三分协议}{7}{subsubsection.43}\protected@file@percent }
+\newlabel{subsubsec:datasets}{{4.1.1}{7}{数据集与严格零泄漏三分协议}{subsubsection.43}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {4.1.2}评价指标与统计显著性检验}{7}{subsubsection.46}\protected@file@percent }
+\newlabel{subsubsec:metrics}{{4.1.2}{7}{评价指标与统计显著性检验}{subsubsection.46}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {4.1.3}实现细节与跨数量级骨干阶梯}{7}{subsubsection.47}\protected@file@percent }
+\newlabel{subsubsec:impl}{{4.1.3}{7}{实现细节与跨数量级骨干阶梯}{subsubsection.47}{}}
+\citation{ko2025blim}
+\citation{loshchilov2019adamw}
+\citation{wang2024internvideo2,ko2025blim}
+\citation{ko2025blim}
+\citation{reddy2025videocolbert}
+\citation{reddy2025videocolbert}
+\citation{wang2024internvid,ko2025blim}
+\citation{reddy2025videocolbert}
+\citation{wang2024internvideo2}
+\citation{liu2025lamra}
+\citation{wang2024internvideo2}
+\citation{ko2025blim}
+\citation{ko2025blim}
+\citation{liu2025lamra}
+\citation{reddy2025videocolbert}
+\citation{liu2025lamra}
+\citation{reddy2025videocolbert}
+\citation{zhao2026save}
+\citation{reddy2025videocolbert}
+\citation{wang2024internvideo2}
+\citation{wang2024internvid,ko2025blim}
+\citation{wang2024tmass}
+\citation{wang2024tmass}
+\citation{ko2025blim}
+\citation{ko2025blim}
+\citation{sun2023chatgpt,liu2025lamra}
+\citation{wang2024internvideo2}
+\citation{ko2025blim}
+\citation{li2023blip2,liu2025lamra}
+\citation{sun2023chatgpt,liu2025lamra}
+\citation{ko2025blim}
+\citation{li2023blip2,liu2025lamra}
+\citation{ko2025blim}
+\citation{liu2025lamra}
+\citation{liu2025lamra}
+\citation{ko2025blim}
+\citation{wang2024internvideo2}
+\citation{liu2025lamra}
+\citation{ko2025blim}
+\citation{liu2025lamra}
+\citation{liu2025lamra}
+\citation{liu2025lamra}
+\citation{ko2025blim}
+\citation{ko2025blim}
+\citation{ko2025blim}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces 在 ActivityNet Captions 完整标准测试集 \texttt  {val\_1}（4,917 查询 $\times $ 4,917 视频，统一 16 帧）上与代表性公开方法的定量对比。``FT'' 表示在目标训练集上进行视觉/跨模态全参数微调，``PEFT'' 表示在目标集上微调多模态大模型重排器，``ZS'' 表示零样本视觉表征（冻结全部视觉与 VLM 参数）。}}{8}{table.50}\protected@file@percent }
+\newlabel{tab:sota_activitynet}{{1}{8}{在 ActivityNet Captions 完整标准测试集 \texttt {val\_1}（4,917 查询 $\times $ 4,917 视频，统一 16 帧）上与代表性公开方法的定量对比。``FT'' 表示在目标训练集上进行视觉/跨模态全参数微调，``PEFT'' 表示在目标集上微调多模态大模型重排器，``ZS'' 表示零样本视觉表征（冻结全部视觉与 VLM 参数）。}{table.50}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}与代表性先进方法及顶会重排基线的定量对比}{8}{subsection.48}\protected@file@percent }
+\newlabel{subsec:sota}{{4.2}{8}{与代表性先进方法及顶会重排基线的定量对比}{subsection.48}{}}
+\@writefile{toc}{\contentsline {paragraph}{ActivityNet Captions 与 MSR-VTT 系统级对比}{8}{section*.55}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{同底座顶会重排范式正面受控对比（表\nobreakspace  {}\ref  {tab:rerank_head2head}）}{8}{section*.56}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces 在 MSR-VTT 标准测试集 \texttt  {1K-A}（1,000 查询 $\times $ 1,000 视频，统一 16 帧）上与代表性顶会方法的定量对比。$^{\S  }$ 表示启用了测试集全局先验双软最大（Dual Softmax, DSL）后处理。}}{9}{table.52}\protected@file@percent }
+\newlabel{tab:sota_msrvtt}{{2}{9}{在 MSR-VTT 标准测试集 \texttt {1K-A}（1,000 查询 $\times $ 1,000 视频，统一 16 帧）上与代表性顶会方法的定量对比。$^{\S }$ 表示启用了测试集全局先验双软最大（Dual Softmax, DSL）后处理。}{table.52}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces 同粗排候选池、同 16 帧冻结视觉语言模型（\texttt  {Qwen3-VL-8B-FP8} 及 BLiM 原装 \texttt  {VideoChat-Flash-Qwen2-7B}）下与代表性顶会多模态大模型重排范式的严格受控对比。为排除融合策略差异带来的不公平性，所有对比重排基线均同时评估：（1）纯重排（$\beta =1.0$）R@1 与固有有害翻转率（纯 HFR）；（2）原文献惯用的 \texttt  {dev} 最优 Min--Max 插值（MM）；（3）赋予与本文完全相同的 \texttt  {dev} 独立重拟合保边幅融合（PM）。$\Delta \mathrm  {R@1}$ 与单侧显著性 $p$ 值由 $5,000$ 次查询级配对 Bootstrap 给出。各档位最优指标以\leavevmode {\color  {red}红色}标出。}}{9}{table.54}\protected@file@percent }
+\newlabel{tab:rerank_head2head}{{3}{9}{同粗排候选池、同 16 帧冻结视觉语言模型（\texttt {Qwen3-VL-8B-FP8} 及 BLiM 原装 \texttt {VideoChat-Flash-Qwen2-7B}）下与代表性顶会多模态大模型重排范式的严格受控对比。为排除融合策略差异带来的不公平性，所有对比重排基线均同时评估：（1）纯重排（$\beta =1.0$）R@1 与固有有害翻转率（纯 HFR）；（2）原文献惯用的 \texttt {dev} 最优 Min--Max 插值（MM）；（3）赋予与本文完全相同的 \texttt {dev} 独立重拟合保边幅融合（PM）。$\Delta \mathrm {R@1}$ 与单侧显著性 $p$ 值由 $5,000$ 次查询级配对 Bootstrap 给出。各档位最优指标以\textcolor {red}{红色}标出。}{table.54}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}跨数量级检索骨干扩展规律与消融实验}{10}{subsection.57}\protected@file@percent }
+\newlabel{subsec:ablation}{{4.3}{10}{跨数量级检索骨干扩展规律与消融实验}{subsection.57}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {4.3.1}三档骨干扩展与渐进核验模块消融}{10}{subsubsection.58}\protected@file@percent }
+\newlabel{subsubsec:backbone_ablation}{{4.3.1}{10}{三档骨干扩展与渐进核验模块消融}{subsubsection.58}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces 跨越两个数量级（150M $\to $ 2B $\to $ 8B）的两大核心经验规律。(a) 随着一阶段检索骨干变强，无路由纯 VLM 二元重排与免训练盲改反事实重排的有害翻转率（HFR）在双数据集上呈单调恶化趋势；(b) 本文校准联合核验框架在全部六个“数据集 $\times $ 骨干规模”组合上均取得显著净增益。}}{10}{figure.60}\protected@file@percent }
+\newlabel{fig:backbone_laws}{{4}{10}{跨越两个数量级（150M $\to $ 2B $\to $ 8B）的两大核心经验规律。(a) 随着一阶段检索骨干变强，无路由纯 VLM 二元重排与免训练盲改反事实重排的有害翻转率（HFR）在双数据集上呈单调恶化趋势；(b) 本文校准联合核验框架在全部六个“数据集 $\times $ 骨干规模”组合上均取得显著净增益。}{figure.60}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces 双数据集（ActivityNet \texttt  {val\_1} 全量 $n=4,917$ 与 MSR-VTT \texttt  {1K-A} $n=1,000$）跨越三档检索骨干（150M / 2B / 8B）的渐进核验消融矩阵。``纯 HFR'' 表示不混合一阶段分数的纯 VLM 重排（$\beta =1.0$）有害翻转率，用于直接刻画冻结 VLM 在不同强度检索器上的固有误伤风险；``校准 HFR'' 表示经 \texttt  {dev} 冻结融合后的实际翻转率。表中各骨干分块最优检索结果以\leavevmode {\color  {red}红色}标出。}}{11}{table.62}\protected@file@percent }
+\newlabel{tab:backbone_matrix}{{4}{11}{双数据集（ActivityNet \texttt {val\_1} 全量 $n=4,917$ 与 MSR-VTT \texttt {1K-A} $n=1,000$）跨越三档检索骨干（150M / 2B / 8B）的渐进核验消融矩阵。``纯 HFR'' 表示不混合一阶段分数的纯 VLM 重排（$\beta =1.0$）有害翻转率，用于直接刻画冻结 VLM 在不同强度检索器上的固有误伤风险；``校准 HFR'' 表示经 \texttt {dev} 冻结融合后的实际翻转率。表中各骨干分块最优检索结果以\textcolor {red}{红色}标出。}{table.62}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {4.3.2}融合证据重拟合留一消融与同服务子句定位公平对比}{11}{subsubsection.66}\protected@file@percent }
+\newlabel{subsubsec:refit_and_clause}{{4.3.2}{11}{融合证据重拟合留一消融与同服务子句定位公平对比}{subsubsection.66}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces 在 ActivityNet 8B 全库（$n=4,917$）上的严格控制变量消融。（上）融合分支留一法消融：对比冻结权重移除与 \texttt  {dev} 集独立重拟合（Refit）移除；（下）固定 \texttt  {GRPO} 生成器与 \texttt  {dev} 权重下，在同一 VLM 服务实例上重打分对比两种脆弱子句定位器。最优结果标为\leavevmode {\color  {red}红色}。}}{11}{table.68}\protected@file@percent }
+\newlabel{tab:refit_ablation}{{5}{11}{在 ActivityNet 8B 全库（$n=4,917$）上的严格控制变量消融。（上）融合分支留一法消融：对比冻结权重移除与 \texttt {dev} 集独立重拟合（Refit）移除；（下）固定 \texttt {GRPO} 生成器与 \texttt {dev} 权重下，在同一 VLM 服务实例上重打分对比两种脆弱子句定位器。最优结果标为\textcolor {red}{红色}。}{table.68}{}}
+\citation{ko2025blim}
+\citation{liu2025lamra}
+\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces ActivityNet Captions 图库规模与干扰项密度扩展对比（150M 骨干，零重训直推：$N=1,000$ 子集图库 vs.\ $N=4,917$ 全量标准图库，干扰密度增至 $4.9\times $）。关键优势指标以\leavevmode {\color  {red}红色}标出。}}{12}{table.71}\protected@file@percent }
+\newlabel{tab:gallery_density}{{6}{12}{ActivityNet Captions 图库规模与干扰项密度扩展对比（150M 骨干，零重训直推：$N=1,000$ 子集图库 vs.\ $N=4,917$ 全量标准图库，干扰密度增至 $4.9\times $）。关键优势指标以\textcolor {red}{红色}标出。}{table.71}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces ActivityNet 8B 在线核验效率与预算—精度帕累托分析。(a) 统一保边幅融合口径下，校准 \texttt  {LoRA-JEV} 路由在 $0\sim 48$ 次请求/查询全区间呈现严格单调递增的帕累托曲线，低预算段显著优于粗排边幅规则与随机分配；(b) 固定 128 条查询在独立预热 vLLM 服务下的端到端吞吐量实测对比，路由方案实现 $7.6\times $ 实测加速。}}{12}{figure.74}\protected@file@percent }
+\newlabel{fig:pareto_cost}{{5}{12}{ActivityNet 8B 在线核验效率与预算—精度帕累托分析。(a) 统一保边幅融合口径下，校准 \texttt {LoRA-JEV} 路由在 $0\sim 48$ 次请求/查询全区间呈现严格单调递增的帕累托曲线，低预算段显著优于粗排边幅规则与随机分配；(b) 固定 128 条查询在独立预热 vLLM 服务下的端到端吞吐量实测对比，路由方案实现 $7.6\times $ 实测加速。}{figure.74}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {4.3.3}图库规模与干扰密度敏感性分析}{12}{subsubsection.69}\protected@file@percent }
+\newlabel{subsubsec:gallery_scale}{{4.3.3}{12}{图库规模与干扰密度敏感性分析}{subsubsection.69}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4}在线推理成本、预算帕累托与共形风险控制评估}{12}{subsection.72}\protected@file@percent }
+\newlabel{subsec:cost_crc}{{4.4}{12}{在线推理成本、预算帕累托与共形风险控制评估}{subsection.72}{}}
+\@writefile{toc}{\contentsline {paragraph}{预热在线服务吞吐量实测}{12}{section*.75}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {7}{\ignorespaces ActivityNet 8B 在线核验服务真实吞吐量与单查询均摊耗时实测（固定 128 条查询，独立启动预热 vLLM 实例，4 并发核验；精度列同步报告全集 $n=4,917$ 保边幅表现）。最优指标以\leavevmode {\color  {red}红色}标出。}}{12}{table.77}\protected@file@percent }
+\newlabel{tab:online_cost}{{7}{12}{ActivityNet 8B 在线核验服务真实吞吐量与单查询均摊耗时实测（固定 128 条查询，独立启动预热 vLLM 实例，4 并发核验；精度列同步报告全集 $n=4,917$ 保边幅表现）。最优指标以\textcolor {red}{红色}标出。}{table.77}{}}
+\@writefile{toc}{\contentsline {paragraph}{单调预算帕累托与风险门控路由器对比}{12}{section*.80}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.5}超参数敏感性与定性可视化分析}{12}{subsection.83}\protected@file@percent }
+\newlabel{subsec:sensitivity_qual}{{4.5}{12}{超参数敏感性与定性可视化分析}{subsection.83}{}}
+\@writefile{toc}{\contentsline {paragraph}{候选池大小 $K$ 与风险水平 $\alpha $ 敏感性}{12}{section*.88}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {8}{\ignorespaces ActivityNet 8B 全量测试集（$n=4,917$）在统一保边幅融合口径下的预算—精度单调帕累托前沿（平均每查询 VLM 请求预算 $B\in \{0,3,5,8,12,16,20,25,48\}$）。三阶段分流计数给出被路由至 \texttt  {Accept}（0 次）/ \texttt  {Light}（5 次）/ \texttt  {Deep}（48 次）的查询条数。各预算档位最优 R@1 以\leavevmode {\color  {red}红色}标出。}}{13}{table.79}\protected@file@percent }
+\newlabel{tab:pareto_table}{{8}{13}{ActivityNet 8B 全量测试集（$n=4,917$）在统一保边幅融合口径下的预算—精度单调帕累托前沿（平均每查询 VLM 请求预算 $B\in \{0,3,5,8,12,16,20,25,48\}$）。三阶段分流计数给出被路由至 \texttt {Accept}（0 次）/ \texttt {Light}（5 次）/ \texttt {Deep}（48 次）的查询条数。各预算档位最优 R@1 以\textcolor {red}{红色}标出。}{table.79}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {9}{\ignorespaces 在可交换图库 MSR-VTT 8B（$1,000\times 1,000$）上不同路由策略耦合相同 NP-CRC（预设风险上界 $\alpha =3.0\%$）的安全性与精度对比。最优结果标为\leavevmode {\color  {red}红色}。}}{13}{table.82}\protected@file@percent }
+\newlabel{tab:msrvtt_routers}{{9}{13}{在可交换图库 MSR-VTT 8B（$1,000\times 1,000$）上不同路由策略耦合相同 NP-CRC（预设风险上界 $\alpha =3.0\%$）的安全性与精度对比。最优结果标为\textcolor {red}{红色}。}{table.82}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces 关键推理超参数敏感性与共形安全边界验证。(a) ActivityNet 8B 上候选池规模 $K\in \{5,8,10,12,16\}$ 对三类核验配置 R@1 的影响；(b) MSR-VTT 8B 可交换图库上预设风险水平 $\alpha \in [1\%, 10\%]$ 与测试集实测经验 HFR 的对应关系（绿色阴影为理论安全满足域 $\mathrm  {HFR}\le \alpha $）。}}{13}{figure.85}\protected@file@percent }
+\newlabel{fig:sensitivity}{{6}{13}{关键推理超参数敏感性与共形安全边界验证。(a) ActivityNet 8B 上候选池规模 $K\in \{5,8,10,12,16\}$ 对三类核验配置 R@1 的影响；(b) MSR-VTT 8B 可交换图库上预设风险水平 $\alpha \in [1\%, 10\%]$ 与测试集实测经验 HFR 的对应关系（绿色阴影为理论安全满足域 $\mathrm {HFR}\le \alpha $）。}{figure.85}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {10}{\ignorespaces 候选池大小 $K$（ActivityNet 8B）与共形风险水平 $\alpha $（MSR-VTT 8B）超参数敏感性详表。满足理论风险上界 $\mathrm  {HFR}\le \alpha $ 标记为 {\Pifont {pzd}\char 51}。}}{13}{table.87}\protected@file@percent }
+\newlabel{tab:sensitivity}{{10}{13}{候选池大小 $K$（ActivityNet 8B）与共形风险水平 $\alpha $（MSR-VTT 8B）超参数敏感性详表。满足理论风险上界 $\mathrm {HFR}\le \alpha $ 标记为 \cmark 。}{table.87}{}}
+\@writefile{toc}{\contentsline {paragraph}{定性可视化与边界案例剖析}{13}{section*.91}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5}讨论与局限性}{13}{section.92}\protected@file@percent }
+\newlabel{sec:discussion}{{5}{13}{讨论与局限性}{section.92}{}}
+\@writefile{toc}{\contentsline {paragraph}{1. 图库规模偏移对共形可交换性假设的影响}{13}{section*.93}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces ActivityNet Captions（8B 骨干）上的真实视频帧定性案例与失败边界剖析。左侧四列展示目标视频均匀提取的真实关键帧，右侧面板给出多事件查询结构及各阶段排序演化：案例 A（\texttt  {val1\_0131}）展示校准路由通过直接 \texttt  {Accept} 成功拦截二元核验误伤；案例 B（\texttt  {val1\_0005}）展示针对第 6 子句生成最小编辑反事实假设消除近邻混淆；案例 C（\texttt  {val1\_0207}）诚实展示真实视频落出 Top-16 候选池的典型失败边界。}}{14}{figure.90}\protected@file@percent }
+\newlabel{fig:qualitative}{{7}{14}{ActivityNet Captions（8B 骨干）上的真实视频帧定性案例与失败边界剖析。左侧四列展示目标视频均匀提取的真实关键帧，右侧面板给出多事件查询结构及各阶段排序演化：案例 A（\texttt {val1\_0131}）展示校准路由通过直接 \texttt {Accept} 成功拦截二元核验误伤；案例 B（\texttt {val1\_0005}）展示针对第 6 子句生成最小编辑反事实假设消除近邻混淆；案例 C（\texttt {val1\_0207}）诚实展示真实视频落出 Top-16 候选池的典型失败边界。}{figure.90}{}}
+\@writefile{toc}{\contentsline {paragraph}{2. 学习型路由器与零训练规则选句的工程权衡}{14}{section*.94}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{3. 候选池召回上限与均匀稀疏抽帧局限}{14}{section*.95}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6}结论}{14}{section.96}\protected@file@percent }
+\newlabel{sec:conclusion}{{6}{14}{结论}{section.96}{}}
+\bibcite{angelopoulos2024crc}{{1}{2024}{{Angelopoulos et al.}}{{}}}
+\bibcite{bain2021frozen}{{2}{2021}{{Bain et al.}}{{}}}
+\bibcite{bates2021rcps}{{3}{2021}{{Bates et al.}}{{}}}
+\bibcite{cao2007listnet}{{4}{2007}{{Cao et al.}}{{}}}
+\bibcite{chen2023frugalgpt}{{5}{2023}{{Chen et al.}}{{}}}
+\bibcite{eltahir2024autoarabic}{{6}{2024}{{Eltahir et al.}}{{}}}
+\bibcite{gorti2022xpool}{{7}{2022}{{Gorti et al.}}{{}}}
+\bibcite{guo2017calibration}{{8}{2017}{{Guo et al.}}{{}}}
+\bibcite{he2023debertav3}{{9}{2023}{{He et al.}}{{}}}
+\bibcite{hu2022lora}{{10}{2022}{{Hu et al.}}{{}}}
+\bibcite{kaushik2020learning}{{11}{2020}{{Kaushik et al.}}{{}}}
+\bibcite{ko2025blim}{{12}{2025}{{Ko et al.}}{{}}}
+\bibcite{krishna2017activitynet}{{13}{2017}{{Krishna et al.}}{{}}}
+\bibcite{kwon2023vllm}{{14}{2023}{{Kwon et al.}}{{}}}
+\bibcite{li2023blip2}{{15}{2023}{{J. Li et al.}}{{}}}
+\bibcite{li2026qwen3vlemb}{{16}{2026}{{M. Li et al.}}{{}}}
+\bibcite{liu2025lamra}{{17}{2025}{{Liu et al.}}{{}}}
+\bibcite{loshchilov2019adamw}{{18}{2019}{{Loshchilov\ESWAand  {} Hutter}}{{}}}
+\bibcite{luo2022clip4clip}{{19}{2022}{{Luo et al.}}{{}}}
+\bibcite{ma2022xclip}{{20}{2022}{{Ma et al.}}{{}}}
+\bibcite{nallappan2024cbvr}{{21}{2024}{{Nallappan\ESWAand  {} Velswamy}}{{}}}
+\bibcite{neyman1933}{{22}{1933}{{Neyman\ESWAand  {} Pearson}}{{}}}
+\bibcite{oyama2026sali}{{23}{2026}{{Oyama et al.}}{{}}}
+\bibcite{paszke2019pytorch}{{24}{2019}{{Paszke et al.}}{{}}}
+\bibcite{pezeshkpour2024order}{{25}{2024}{{Pezeshkpour\ESWAand  {} Hruschka}}{{}}}
+\bibcite{qian2026serf}{{26}{2026}{{Qian et al.}}{{}}}
+\bibcite{radford2021clip}{{27}{2021}{{Radford et al.}}{{}}}
+\bibcite{reddy2025videocolbert}{{28}{2025}{{Reddy et al.}}{{}}}
+\bibcite{shao2024deepseekmath}{{29}{2024}{{Shao et al.}}{{}}}
+\bibcite{sun2023chatgpt}{{30}{2023}{{Sun et al.}}{{}}}
+\bibcite{tzachor2026vidvec}{{31}{2026}{{Tzachor et al.}}{{}}}
+\bibcite{wang2024tmass}{{32}{2024}{{J. Wang et al.}}{{}}}
+\bibcite{wang2024internvid}{{33}{2024}{{Y. Wang, He, et al.}}{{}}}
+\bibcite{wang2024internvideo2}{{34}{2024}{{Y. Wang, Li, et al.}}{{}}}
+\bibcite{wang2026lagc}{{35}{2026}{{Z. Wang et al.}}{{}}}
+\bibcite{xu2016msrvtt}{{36}{2016}{{Xu et al.}}{{}}}
+\bibcite{yang2024qwen25}{{37}{2024}{{Yang et al.}}{{}}}
+\bibcite{yang2025qwen3}{{38}{2025}{{Yang et al.}}{{}}}
+\bibcite{yu2025dapo}{{39}{2025}{{Yu et al.}}{{}}}
+\bibcite{zhai2023siglip}{{40}{2023}{{Zhai et al.}}{{}}}
+\bibcite{zhao2026save}{{41}{2026}{{Zhao et al.}}{{}}}
+\bibcite{zheng2024selection}{{42}{2024}{{Zheng et al.}}{{}}}
+\csxdef{lastpage}{16}
+\gdef \@abspage@last{16}

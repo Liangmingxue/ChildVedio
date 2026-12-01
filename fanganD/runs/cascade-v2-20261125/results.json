@@ -1,0 +1,2080 @@
+{
+  "gallery8_holdout": {
+    "benchmark": "Gallery-8 Disjoint Holdout (n=1000)",
+    "selected_ranker": "M3_multimodal_frozen",
+    "router_hparams": {
+      "lam0": 1.5,
+      "tau_accept": 0.005865029282287167,
+      "dev_accepted_queries": 200,
+      "lam1": 0.5,
+      "tau_abstain": 0.01
+    },
+    "router_fit_info": {
+      "stage0": {
+        "best_l2": 0.5,
+        "temperature": 1.0699082620817328
+      },
+      "stage1": {
+        "best_l2": 0.5,
+        "temperature": 0.9346595735734281
+      }
+    },
+    "ablation": {
+      "coarse_accept_only": {
+        "R@1": 50.6,
+        "R@5": 77.7,
+        "R@10": 87.2,
+        "MdR": 1.0,
+        "MnR": 8.92,
+        "calls": 0,
+        "HFR": 0.0
+      },
+      "M1_D0_original_cascade": {
+        "R@1": 57.8,
+        "R@5": 80.7,
+        "R@10": 87.4,
+        "MdR": 1.0,
+        "MnR": 8.56,
+        "calls": 27800,
+        "calls_per_query": 27.8,
+        "route_counts": {
+          "accept": 0,
+          "light": 280,
+          "deep": 720
+        },
+        "fixes": 114,
+        "harms": 42,
+        "HFR": 8.3
+      },
+      "M2_oof_enriched_mlp": {
+        "R@1": 57.49999999999999,
+        "R@5": 81.89999999999999,
+        "R@10": 87.5,
+        "MdR": 1.0,
+        "MnR": 8.515,
+        "calls": 27816,
+        "calls_per_query": 27.816,
+        "route_counts": {
+          "accept": 0,
+          "light": 280,
+          "deep": 720
+        },
+        "fixes": 122,
+        "harms": 53,
+        "HFR": 10.47
+      },
+      "M2b_oof_cross_cand_set_attn": {
+        "R@1": 57.699999999999996,
+        "R@5": 81.69999999999999,
+        "R@10": 87.7,
+        "MdR": 1.0,
+        "MnR": 8.524,
+        "calls": 27800,
+        "calls_per_query": 27.8,
+        "route_counts": {
+          "accept": 0,
+          "light": 280,
+          "deep": 720
+        },
+        "fixes": 126,
+        "harms": 55,
+        "HFR": 10.87
+      },
+      "M3_multimodal_frozen_jev_ptr": {
+        "R@1": 58.4,
+        "R@5": 81.8,
+        "R@10": 87.8,
+        "MdR": 1.0,
+        "MnR": 8.499,
+        "calls": 27800,
+        "calls_per_query": 27.8,
+        "route_counts": {
+          "accept": 0,
+          "light": 280,
+          "deep": 720
+        },
+        "fixes": 125,
+        "harms": 47,
+        "HFR": 9.29
+      },
+      "M3_lora_cf_hyps_ablation": {
+        "R@1": 58.8,
+        "R@5": 82.3,
+        "R@10": 87.2,
+        "MdR": 1.0,
+        "MnR": 8.525,
+        "calls": 27800,
+        "calls_per_query": 27.8,
+        "route_counts": {
+          "accept": 0,
+          "light": 280,
+          "deep": 720
+        },
+        "fixes": 134,
+        "harms": 52,
+        "HFR": 10.28,
+        "dev_ce": 1.1562182903289795
+      },
+      "M4_multimodal_plus_3stage_fill": {
+        "R@1": 57.8,
+        "R@5": 81.10000000000001,
+        "R@10": 87.4,
+        "MdR": 1.0,
+        "MnR": 8.552,
+        "calls": 27803,
+        "calls_per_query": 27.803,
+        "route_counts": {
+          "accept": 201,
+          "light": 48,
+          "deep": 751
+        },
+        "fixes": 115,
+        "harms": 43,
+        "HFR": 8.5
+      },
+      "M5_multimodal_plus_3stage_abstain": {
+        "R@1": 57.49999999999999,
+        "R@5": 80.10000000000001,
+        "R@10": 87.8,
+        "MdR": 1.0,
+        "MnR": 8.577,
+        "calls": 16507,
+        "calls_per_query": 16.507,
+        "route_counts": {
+          "accept": 201,
+          "light": 402,
+          "deep": 397
+        },
+        "fixes": 111,
+        "harms": 42,
+        "HFR": 8.3
+      },
+      "M6_crc_alpha0.05_old_gap": {
+        "R@1": 57.3,
+        "R@5": 79.5,
+        "R@10": 87.9,
+        "MdR": 1.0,
+        "MnR": 8.621,
+        "threshold": 0.0873538944425756,
+        "fixes": 95,
+        "harms": 28,
+        "HFR": 5.53,
+        "calls": 16507
+      },
+      "M6_crc_alpha0.05_neyman_pearson": {
+        "R@1": 57.49999999999999,
+        "R@5": 79.9,
+        "R@10": 87.8,
+        "MdR": 1.0,
+        "MnR": 8.597,
+        "threshold": 0.3806413786412932,
+        "fixes": 96,
+        "harms": 27,
+        "HFR": 5.34,
+        "calls": 16507
+      }
+    },
+    "pareto_by_budget": {
+      "2500": {
+        "untrained_heuristic_route": {
+          "R@1": 55.900000000000006,
+          "R@5": 78.0,
+          "R@10": 87.2,
+          "MdR": 1.0,
+          "MnR": 8.769,
+          "calls": 2500,
+          "calls_per_query": 2.5,
+          "route_counts": {
+            "accept": 500,
+            "light": 500,
+            "deep": 0
+          },
+          "fixes": 83,
+          "harms": 30,
+          "HFR": 5.93
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 55.800000000000004,
+          "R@5": 77.9,
+          "R@10": 86.9,
+          "MdR": 1.0,
+          "MnR": 8.8,
+          "calls": 2500,
+          "calls_per_query": 2.5,
+          "route_counts": {
+            "accept": 500,
+            "light": 500,
+            "deep": 0
+          },
+          "fixes": 81,
+          "harms": 29,
+          "HFR": 5.73
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 55.800000000000004,
+          "R@5": 77.9,
+          "R@10": 86.9,
+          "MdR": 1.0,
+          "MnR": 8.8,
+          "calls": 2500,
+          "calls_per_query": 2.5,
+          "route_counts": {
+            "accept": 500,
+            "light": 500,
+            "deep": 0
+          },
+          "fixes": 81,
+          "harms": 29,
+          "HFR": 5.73
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": -0.1,
+          "ci95": [
+            -1.5,
+            1.3
+          ],
+          "p_delta_le_0": 0.5814
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": -0.1,
+          "ci95": [
+            -1.5,
+            1.3
+          ],
+          "p_delta_le_0": 0.5814
+        }
+      },
+      "4000": {
+        "untrained_heuristic_route": {
+          "R@1": 57.199999999999996,
+          "R@5": 78.7,
+          "R@10": 86.9,
+          "MdR": 1.0,
+          "MnR": 8.715,
+          "calls": 4000,
+          "calls_per_query": 4.0,
+          "route_counts": {
+            "accept": 200,
+            "light": 800,
+            "deep": 0
+          },
+          "fixes": 107,
+          "harms": 41,
+          "HFR": 8.1
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 57.199999999999996,
+          "R@5": 78.7,
+          "R@10": 86.9,
+          "MdR": 1.0,
+          "MnR": 8.71,
+          "calls": 3995,
+          "calls_per_query": 3.995,
+          "route_counts": {
+            "accept": 201,
+            "light": 799,
+            "deep": 0
+          },
+          "fixes": 104,
+          "harms": 38,
+          "HFR": 7.51
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 57.199999999999996,
+          "R@5": 78.7,
+          "R@10": 86.9,
+          "MdR": 1.0,
+          "MnR": 8.71,
+          "calls": 3995,
+          "calls_per_query": 3.995,
+          "route_counts": {
+            "accept": 201,
+            "light": 799,
+            "deep": 0
+          },
+          "fixes": 104,
+          "harms": 38,
+          "HFR": 7.51
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": 0.0,
+          "ci95": [
+            -0.6,
+            0.6
+          ],
+          "p_delta_le_0": 0.564
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": 0.0,
+          "ci95": [
+            -0.6,
+            0.6
+          ],
+          "p_delta_le_0": 0.564
+        }
+      },
+      "5000": {
+        "untrained_heuristic_route": {
+          "R@1": 57.49999999999999,
+          "R@5": 79.0,
+          "R@10": 87.0,
+          "MdR": 1.0,
+          "MnR": 8.683,
+          "calls": 5000,
+          "calls_per_query": 5.0,
+          "route_counts": {
+            "accept": 0,
+            "light": 1000,
+            "deep": 0
+          },
+          "fixes": 110,
+          "harms": 41,
+          "HFR": 8.1
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 57.3,
+          "R@5": 78.7,
+          "R@10": 87.0,
+          "MdR": 1.0,
+          "MnR": 8.686,
+          "calls": 4987,
+          "calls_per_query": 4.987,
+          "route_counts": {
+            "accept": 201,
+            "light": 765,
+            "deep": 34
+          },
+          "fixes": 106,
+          "harms": 39,
+          "HFR": 7.71
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 57.3,
+          "R@5": 78.7,
+          "R@10": 87.0,
+          "MdR": 1.0,
+          "MnR": 8.686,
+          "calls": 4987,
+          "calls_per_query": 4.987,
+          "route_counts": {
+            "accept": 201,
+            "light": 765,
+            "deep": 34
+          },
+          "fixes": 106,
+          "harms": 39,
+          "HFR": 7.71
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": -0.2,
+          "ci95": [
+            -1.0,
+            0.6
+          ],
+          "p_delta_le_0": 0.7132
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": -0.2,
+          "ci95": [
+            -1.0,
+            0.6
+          ],
+          "p_delta_le_0": 0.7132
+        }
+      },
+      "8000": {
+        "untrained_heuristic_route": {
+          "R@1": 57.599999999999994,
+          "R@5": 78.7,
+          "R@10": 87.2,
+          "MdR": 1.0,
+          "MnR": 8.698,
+          "calls": 7992,
+          "calls_per_query": 7.992,
+          "route_counts": {
+            "accept": 0,
+            "light": 906,
+            "deep": 94
+          },
+          "fixes": 110,
+          "harms": 40,
+          "HFR": 7.91
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 57.099999999999994,
+          "R@5": 79.2,
+          "R@10": 87.1,
+          "MdR": 1.0,
+          "MnR": 8.663,
+          "calls": 7995,
+          "calls_per_query": 7.995,
+          "route_counts": {
+            "accept": 201,
+            "light": 670,
+            "deep": 129
+          },
+          "fixes": 106,
+          "harms": 41,
+          "HFR": 8.1
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 57.099999999999994,
+          "R@5": 79.2,
+          "R@10": 87.1,
+          "MdR": 1.0,
+          "MnR": 8.663,
+          "calls": 7995,
+          "calls_per_query": 7.995,
+          "route_counts": {
+            "accept": 201,
+            "light": 670,
+            "deep": 129
+          },
+          "fixes": 106,
+          "harms": 41,
+          "HFR": 8.1
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": -0.5,
+          "ci95": [
+            -1.7999999999999998,
+            0.8
+          ],
+          "p_delta_le_0": 0.7818
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": -0.5,
+          "ci95": [
+            -1.7999999999999998,
+            0.8
+          ],
+          "p_delta_le_0": 0.7818
+        }
+      },
+      "10000": {
+        "untrained_heuristic_route": {
+          "R@1": 57.599999999999994,
+          "R@5": 79.2,
+          "R@10": 87.1,
+          "MdR": 1.0,
+          "MnR": 8.683,
+          "calls": 9976,
+          "calls_per_query": 9.976,
+          "route_counts": {
+            "accept": 0,
+            "light": 842,
+            "deep": 158
+          },
+          "fixes": 111,
+          "harms": 41,
+          "HFR": 8.1
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 57.3,
+          "R@5": 79.7,
+          "R@10": 87.2,
+          "MdR": 1.0,
+          "MnR": 8.614,
+          "calls": 9995,
+          "calls_per_query": 9.995,
+          "route_counts": {
+            "accept": 201,
+            "light": 607,
+            "deep": 192
+          },
+          "fixes": 108,
+          "harms": 41,
+          "HFR": 8.1
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 57.3,
+          "R@5": 79.7,
+          "R@10": 87.2,
+          "MdR": 1.0,
+          "MnR": 8.614,
+          "calls": 9995,
+          "calls_per_query": 9.995,
+          "route_counts": {
+            "accept": 201,
+            "light": 607,
+            "deep": 192
+          },
+          "fixes": 108,
+          "harms": 41,
+          "HFR": 8.1
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": -0.3,
+          "ci95": [
+            -1.7999999999999998,
+            1.2
+          ],
+          "p_delta_le_0": 0.6698
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": -0.3,
+          "ci95": [
+            -1.7999999999999998,
+            1.2
+          ],
+          "p_delta_le_0": 0.6698
+        }
+      },
+      "12000": {
+        "untrained_heuristic_route": {
+          "R@1": 57.4,
+          "R@5": 79.60000000000001,
+          "R@10": 87.0,
+          "MdR": 1.0,
+          "MnR": 8.675,
+          "calls": 11992,
+          "calls_per_query": 11.992,
+          "route_counts": {
+            "accept": 0,
+            "light": 779,
+            "deep": 221
+          },
+          "fixes": 112,
+          "harms": 44,
+          "HFR": 8.7
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 57.3,
+          "R@5": 80.10000000000001,
+          "R@10": 87.5,
+          "MdR": 1.0,
+          "MnR": 8.581,
+          "calls": 11995,
+          "calls_per_query": 11.995,
+          "route_counts": {
+            "accept": 201,
+            "light": 544,
+            "deep": 255
+          },
+          "fixes": 108,
+          "harms": 41,
+          "HFR": 8.1
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 57.3,
+          "R@5": 80.10000000000001,
+          "R@10": 87.5,
+          "MdR": 1.0,
+          "MnR": 8.581,
+          "calls": 11995,
+          "calls_per_query": 11.995,
+          "route_counts": {
+            "accept": 201,
+            "light": 544,
+            "deep": 255
+          },
+          "fixes": 108,
+          "harms": 41,
+          "HFR": 8.1
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": -0.1,
+          "ci95": [
+            -1.6024999999999991,
+            1.4000000000000001
+          ],
+          "p_delta_le_0": 0.578
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": -0.1,
+          "ci95": [
+            -1.6024999999999991,
+            1.4000000000000001
+          ],
+          "p_delta_le_0": 0.578
+        }
+      },
+      "15000": {
+        "untrained_heuristic_route": {
+          "R@1": 58.3,
+          "R@5": 80.4,
+          "R@10": 87.1,
+          "MdR": 1.0,
+          "MnR": 8.619,
+          "calls": 15000,
+          "calls_per_query": 15.0,
+          "route_counts": {
+            "accept": 0,
+            "light": 684,
+            "deep": 316
+          },
+          "fixes": 117,
+          "harms": 40,
+          "HFR": 7.91
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 57.599999999999994,
+          "R@5": 80.0,
+          "R@10": 87.8,
+          "MdR": 1.0,
+          "MnR": 8.569,
+          "calls": 14987,
+          "calls_per_query": 14.987,
+          "route_counts": {
+            "accept": 201,
+            "light": 449,
+            "deep": 350
+          },
+          "fixes": 111,
+          "harms": 41,
+          "HFR": 8.1
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 57.599999999999994,
+          "R@5": 80.0,
+          "R@10": 87.8,
+          "MdR": 1.0,
+          "MnR": 8.569,
+          "calls": 14971,
+          "calls_per_query": 14.971,
+          "route_counts": {
+            "accept": 201,
+            "light": 450,
+            "deep": 349
+          },
+          "fixes": 111,
+          "harms": 41,
+          "HFR": 8.1
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": -0.7000000000000001,
+          "ci95": [
+            -2.1,
+            0.7000000000000001
+          ],
+          "p_delta_le_0": 0.8534
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": -0.7000000000000001,
+          "ci95": [
+            -2.1,
+            0.7000000000000001
+          ],
+          "p_delta_le_0": 0.8534
+        }
+      },
+      "20000": {
+        "untrained_heuristic_route": {
+          "R@1": 58.3,
+          "R@5": 81.3,
+          "R@10": 87.5,
+          "MdR": 1.0,
+          "MnR": 8.545,
+          "calls": 19992,
+          "calls_per_query": 19.992,
+          "route_counts": {
+            "accept": 0,
+            "light": 526,
+            "deep": 474
+          },
+          "fixes": 122,
+          "harms": 45,
+          "HFR": 8.89
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 57.599999999999994,
+          "R@5": 80.7,
+          "R@10": 87.4,
+          "MdR": 1.0,
+          "MnR": 8.569,
+          "calls": 19995,
+          "calls_per_query": 19.995,
+          "route_counts": {
+            "accept": 201,
+            "light": 292,
+            "deep": 507
+          },
+          "fixes": 113,
+          "harms": 43,
+          "HFR": 8.5
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 57.49999999999999,
+          "R@5": 80.10000000000001,
+          "R@10": 87.8,
+          "MdR": 1.0,
+          "MnR": 8.577,
+          "calls": 16507,
+          "calls_per_query": 16.507,
+          "route_counts": {
+            "accept": 201,
+            "light": 402,
+            "deep": 397
+          },
+          "fixes": 111,
+          "harms": 42,
+          "HFR": 8.3
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": -0.8,
+          "ci95": [
+            -1.7999999999999998,
+            0.2
+          ],
+          "p_delta_le_0": 0.9492
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": -0.7000000000000001,
+          "ci95": [
+            -1.7000000000000002,
+            0.3
+          ],
+          "p_delta_le_0": 0.9324
+        }
+      },
+      "25000": {
+        "untrained_heuristic_route": {
+          "R@1": 58.4,
+          "R@5": 81.39999999999999,
+          "R@10": 87.8,
+          "MdR": 1.0,
+          "MnR": 8.51,
+          "calls": 25000,
+          "calls_per_query": 25.0,
+          "route_counts": {
+            "accept": 0,
+            "light": 368,
+            "deep": 632
+          },
+          "fixes": 125,
+          "harms": 47,
+          "HFR": 9.29
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 57.8,
+          "R@5": 81.10000000000001,
+          "R@10": 87.5,
+          "MdR": 1.0,
+          "MnR": 8.543,
+          "calls": 24987,
+          "calls_per_query": 24.987,
+          "route_counts": {
+            "accept": 201,
+            "light": 136,
+            "deep": 663
+          },
+          "fixes": 115,
+          "harms": 43,
+          "HFR": 8.5
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 57.49999999999999,
+          "R@5": 80.10000000000001,
+          "R@10": 87.8,
+          "MdR": 1.0,
+          "MnR": 8.577,
+          "calls": 16507,
+          "calls_per_query": 16.507,
+          "route_counts": {
+            "accept": 201,
+            "light": 402,
+            "deep": 397
+          },
+          "fixes": 111,
+          "harms": 42,
+          "HFR": 8.3
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": -0.8999999999999999,
+          "ci95": [
+            -1.7999999999999998,
+            0.0
+          ],
+          "p_delta_le_0": 0.981
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": -0.6,
+          "ci95": [
+            -1.3,
+            0.1
+          ],
+          "p_delta_le_0": 0.964
+        }
+      },
+      "27824": {
+        "untrained_heuristic_route": {
+          "R@1": 58.4,
+          "R@5": 81.8,
+          "R@10": 87.8,
+          "MdR": 1.0,
+          "MnR": 8.499,
+          "calls": 27800,
+          "calls_per_query": 27.8,
+          "route_counts": {
+            "accept": 0,
+            "light": 280,
+            "deep": 720
+          },
+          "fixes": 125,
+          "harms": 47,
+          "HFR": 9.29
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 57.8,
+          "R@5": 81.10000000000001,
+          "R@10": 87.4,
+          "MdR": 1.0,
+          "MnR": 8.552,
+          "calls": 27803,
+          "calls_per_query": 27.803,
+          "route_counts": {
+            "accept": 201,
+            "light": 48,
+            "deep": 751
+          },
+          "fixes": 115,
+          "harms": 43,
+          "HFR": 8.5
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 57.49999999999999,
+          "R@5": 80.10000000000001,
+          "R@10": 87.8,
+          "MdR": 1.0,
+          "MnR": 8.577,
+          "calls": 16507,
+          "calls_per_query": 16.507,
+          "route_counts": {
+            "accept": 201,
+            "light": 402,
+            "deep": 397
+          },
+          "fixes": 111,
+          "harms": 42,
+          "HFR": 8.3
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": -0.8999999999999999,
+          "ci95": [
+            -1.7999999999999998,
+            0.0
+          ],
+          "p_delta_le_0": 0.981
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": -0.6,
+          "ci95": [
+            -1.3,
+            0.1
+          ],
+          "p_delta_le_0": 0.964
+        }
+      }
+    },
+    "crc": {
+      "temperatures": {
+        "1": 0.9207293877305422,
+        "2": 0.9777274753808262
+      },
+      "curves": {
+        "alpha_0.03": {
+          "old_top1_top2_gap": {
+            "R@1": 56.49999999999999,
+            "R@5": 79.3,
+            "R@10": 87.6,
+            "MdR": 1.0,
+            "MnR": 8.706,
+            "threshold": 0.26285134672483274,
+            "fixes": 75,
+            "harms": 16,
+            "HFR": 3.16,
+            "calls": 16507
+          },
+          "neyman_pearson_llr": {
+            "R@1": 56.89999999999999,
+            "R@5": 79.4,
+            "R@10": 87.9,
+            "MdR": 1.0,
+            "MnR": 8.626,
+            "threshold": 1.151148117666719,
+            "fixes": 76,
+            "harms": 13,
+            "HFR": 2.57,
+            "calls": 16507
+          }
+        },
+        "alpha_0.05": {
+          "old_top1_top2_gap": {
+            "R@1": 57.3,
+            "R@5": 79.5,
+            "R@10": 87.9,
+            "MdR": 1.0,
+            "MnR": 8.621,
+            "threshold": 0.0873538944425756,
+            "fixes": 95,
+            "harms": 28,
+            "HFR": 5.53,
+            "calls": 16507
+          },
+          "neyman_pearson_llr": {
+            "R@1": 57.49999999999999,
+            "R@5": 79.9,
+            "R@10": 87.8,
+            "MdR": 1.0,
+            "MnR": 8.597,
+            "threshold": 0.3806413786412932,
+            "fixes": 96,
+            "harms": 27,
+            "HFR": 5.34,
+            "calls": 16507
+          }
+        },
+        "alpha_0.08": {
+          "old_top1_top2_gap": {
+            "R@1": 57.49999999999999,
+            "R@5": 80.10000000000001,
+            "R@10": 87.8,
+            "MdR": 1.0,
+            "MnR": 8.577,
+            "threshold": 3.995788126318067e-05,
+            "fixes": 111,
+            "harms": 42,
+            "HFR": 8.3,
+            "calls": 16507
+          },
+          "neyman_pearson_llr": {
+            "R@1": 57.4,
+            "R@5": 80.0,
+            "R@10": 87.9,
+            "MdR": 1.0,
+            "MnR": 8.58,
+            "threshold": 0.0984482971731333,
+            "fixes": 106,
+            "harms": 38,
+            "HFR": 7.51,
+            "calls": 16507
+          }
+        },
+        "alpha_0.10": {
+          "old_top1_top2_gap": {
+            "R@1": 57.49999999999999,
+            "R@5": 80.10000000000001,
+            "R@10": 87.8,
+            "MdR": 1.0,
+            "MnR": 8.577,
+            "threshold": 3.995788126318067e-05,
+            "fixes": 111,
+            "harms": 42,
+            "HFR": 8.3,
+            "calls": 16507
+          },
+          "neyman_pearson_llr": {
+            "R@1": 57.4,
+            "R@5": 80.0,
+            "R@10": 87.9,
+            "MdR": 1.0,
+            "MnR": 8.58,
+            "threshold": 0.0984482971731333,
+            "fixes": 106,
+            "harms": 38,
+            "HFR": 7.51,
+            "calls": 16507
+          }
+        }
+      }
+    },
+    "paired_bootstrap": {
+      "M3_frozen_vs_M1_D0": {
+        "delta": 0.6,
+        "ci95": [
+          -1.0,
+          2.1999999999999997
+        ],
+        "p_delta_le_0": 0.252
+      },
+      "M5_full_vs_M1_D0": {
+        "delta": -0.3,
+        "ci95": [
+          -1.9,
+          1.3
+        ],
+        "p_delta_le_0": 0.6602
+      },
+      "M5_abstain_vs_M3_heur": {
+        "delta": -0.8999999999999999,
+        "ci95": [
+          -1.7999999999999998,
+          0.0
+        ],
+        "p_delta_le_0": 0.981
+      },
+      "CRC_NP_vs_old_gap_alpha0.05": {
+        "delta": 0.2,
+        "ci95": [
+          -0.5,
+          0.8999999999999999
+        ],
+        "p_delta_le_0": 0.3404
+      },
+      "M3_lora_vs_M3_frozen": {
+        "delta": 0.4,
+        "ci95": [
+          -0.8,
+          1.7000000000000002
+        ],
+        "p_delta_le_0": 0.3
+      }
+    },
+    "elapsed_seconds": 555.77
+  },
+  "msrvtt_jsfusion_test": {
+    "benchmark": "MSR-VTT 1K-A JSFusion Test (n=1000)",
+    "selected_ranker": "M3_multimodal_frozen",
+    "router_hparams": {
+      "lam0": 1.5,
+      "tau_accept": 0.005865029282287167,
+      "dev_accepted_queries": 200,
+      "lam1": 0.5,
+      "tau_abstain": 0.01
+    },
+    "router_fit_info": {
+      "stage0": {
+        "best_l2": 0.5,
+        "temperature": 0.9777274753808262
+      },
+      "stage1": {
+        "best_l2": 0.5,
+        "temperature": 1.1192082481698125
+      }
+    },
+    "ablation": {
+      "coarse_accept_only": {
+        "R@1": 39.6,
+        "R@5": 67.2,
+        "R@10": 78.0,
+        "MdR": 2.0,
+        "MnR": 17.433,
+        "calls": 0,
+        "HFR": 0.0
+      },
+      "M0_margin_baseline": {
+        "R@1": 50.6,
+        "R@5": 73.3,
+        "R@10": 80.7,
+        "MdR": 1.0,
+        "MnR": 16.77,
+        "calls": 27824,
+        "route_counts": {
+          "accept": 124,
+          "light": 0,
+          "deep": 876
+        },
+        "fixes": 134,
+        "harms": 24,
+        "HFR": 6.06
+      },
+      "M1_D0_original_cascade": {
+        "R@1": 52.2,
+        "R@5": 73.8,
+        "R@10": 80.30000000000001,
+        "MdR": 1.0,
+        "MnR": 16.727,
+        "calls": 27800,
+        "calls_per_query": 27.8,
+        "route_counts": {
+          "accept": 0,
+          "light": 282,
+          "deep": 718
+        },
+        "fixes": 152,
+        "harms": 26,
+        "HFR": 6.57
+      },
+      "M2_oof_enriched_mlp": {
+        "R@1": 53.2,
+        "R@5": 74.0,
+        "R@10": 80.7,
+        "MdR": 1.0,
+        "MnR": 16.684,
+        "calls": 27800,
+        "calls_per_query": 27.8,
+        "route_counts": {
+          "accept": 0,
+          "light": 282,
+          "deep": 718
+        },
+        "fixes": 155,
+        "harms": 19,
+        "HFR": 4.8
+      },
+      "M2b_oof_cross_cand_set_attn": {
+        "R@1": 53.5,
+        "R@5": 73.7,
+        "R@10": 81.10000000000001,
+        "MdR": 1.0,
+        "MnR": 16.671,
+        "calls": 27800,
+        "calls_per_query": 27.8,
+        "route_counts": {
+          "accept": 0,
+          "light": 282,
+          "deep": 718
+        },
+        "fixes": 158,
+        "harms": 19,
+        "HFR": 4.8
+      },
+      "M3_multimodal_frozen_jev_ptr": {
+        "R@1": 53.7,
+        "R@5": 73.7,
+        "R@10": 80.7,
+        "MdR": 1.0,
+        "MnR": 16.67,
+        "calls": 27800,
+        "calls_per_query": 27.8,
+        "route_counts": {
+          "accept": 0,
+          "light": 282,
+          "deep": 718
+        },
+        "fixes": 160,
+        "harms": 19,
+        "HFR": 4.8
+      },
+      "M3_lora_cf_hyps_ablation": {
+        "R@1": 53.300000000000004,
+        "R@5": 73.9,
+        "R@10": 80.60000000000001,
+        "MdR": 1.0,
+        "MnR": 16.683,
+        "calls": 27800,
+        "calls_per_query": 27.8,
+        "route_counts": {
+          "accept": 0,
+          "light": 282,
+          "deep": 718
+        },
+        "fixes": 164,
+        "harms": 27,
+        "HFR": 6.82,
+        "dev_ce": 1.1390596628189087
+      },
+      "M4_multimodal_plus_3stage_fill": {
+        "R@1": 51.6,
+        "R@5": 73.1,
+        "R@10": 79.9,
+        "MdR": 1.0,
+        "MnR": 16.806,
+        "calls": 25085,
+        "calls_per_query": 25.085,
+        "route_counts": {
+          "accept": 319,
+          "light": 0,
+          "deep": 681
+        },
+        "fixes": 135,
+        "harms": 15,
+        "HFR": 3.79
+      },
+      "M5_multimodal_plus_3stage_abstain": {
+        "R@1": 51.7,
+        "R@5": 72.5,
+        "R@10": 79.80000000000001,
+        "MdR": 1.0,
+        "MnR": 16.823,
+        "calls": 18781,
+        "calls_per_query": 18.781,
+        "route_counts": {
+          "accept": 319,
+          "light": 199,
+          "deep": 482
+        },
+        "fixes": 135,
+        "harms": 14,
+        "HFR": 3.54
+      },
+      "M6_crc_alpha0.05_old_gap": {
+        "R@1": 49.7,
+        "R@5": 70.7,
+        "R@10": 78.9,
+        "MdR": 2.0,
+        "MnR": 17.01,
+        "threshold": 0.10308893187928406,
+        "fixes": 108,
+        "harms": 7,
+        "HFR": 1.77,
+        "calls": 18781
+      },
+      "M6_crc_alpha0.05_neyman_pearson": {
+        "R@1": 49.8,
+        "R@5": 72.0,
+        "R@10": 79.10000000000001,
+        "MdR": 2.0,
+        "MnR": 16.927,
+        "threshold": 0.4722313406603874,
+        "fixes": 109,
+        "harms": 7,
+        "HFR": 1.77,
+        "calls": 18781
+      }
+    },
+    "pareto_by_budget": {
+      "2500": {
+        "untrained_heuristic_route": {
+          "R@1": 47.099999999999994,
+          "R@5": 69.39999999999999,
+          "R@10": 79.3,
+          "MdR": 2.0,
+          "MnR": 17.117,
+          "calls": 2500,
+          "calls_per_query": 2.5,
+          "route_counts": {
+            "accept": 500,
+            "light": 500,
+            "deep": 0
+          },
+          "fixes": 90,
+          "harms": 15,
+          "HFR": 3.79
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 47.8,
+          "R@5": 69.6,
+          "R@10": 78.60000000000001,
+          "MdR": 2.0,
+          "MnR": 17.12,
+          "calls": 2500,
+          "calls_per_query": 2.5,
+          "route_counts": {
+            "accept": 500,
+            "light": 500,
+            "deep": 0
+          },
+          "fixes": 94,
+          "harms": 12,
+          "HFR": 3.03
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 47.8,
+          "R@5": 69.6,
+          "R@10": 78.60000000000001,
+          "MdR": 2.0,
+          "MnR": 17.12,
+          "calls": 2500,
+          "calls_per_query": 2.5,
+          "route_counts": {
+            "accept": 500,
+            "light": 500,
+            "deep": 0
+          },
+          "fixes": 94,
+          "harms": 12,
+          "HFR": 3.03
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": 0.7000000000000001,
+          "ci95": [
+            -0.6,
+            2.0024999999999635
+          ],
+          "p_delta_le_0": 0.1706
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": 0.7000000000000001,
+          "ci95": [
+            -0.6,
+            2.0024999999999635
+          ],
+          "p_delta_le_0": 0.1706
+        }
+      },
+      "4000": {
+        "untrained_heuristic_route": {
+          "R@1": 49.9,
+          "R@5": 70.8,
+          "R@10": 79.5,
+          "MdR": 2.0,
+          "MnR": 16.983,
+          "calls": 4000,
+          "calls_per_query": 4.0,
+          "route_counts": {
+            "accept": 200,
+            "light": 800,
+            "deep": 0
+          },
+          "fixes": 123,
+          "harms": 20,
+          "HFR": 5.05
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 50.3,
+          "R@5": 70.6,
+          "R@10": 79.3,
+          "MdR": 1.0,
+          "MnR": 16.994,
+          "calls": 3997,
+          "calls_per_query": 3.997,
+          "route_counts": {
+            "accept": 319,
+            "light": 662,
+            "deep": 19
+          },
+          "fixes": 121,
+          "harms": 14,
+          "HFR": 3.54
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 50.3,
+          "R@5": 70.6,
+          "R@10": 79.3,
+          "MdR": 1.0,
+          "MnR": 16.994,
+          "calls": 3997,
+          "calls_per_query": 3.997,
+          "route_counts": {
+            "accept": 319,
+            "light": 662,
+            "deep": 19
+          },
+          "fixes": 121,
+          "harms": 14,
+          "HFR": 3.54
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": 0.4,
+          "ci95": [
+            -0.7000000000000001,
+            1.5
+          ],
+          "p_delta_le_0": 0.2744
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": 0.4,
+          "ci95": [
+            -0.7000000000000001,
+            1.5
+          ],
+          "p_delta_le_0": 0.2744
+        }
+      },
+      "5000": {
+        "untrained_heuristic_route": {
+          "R@1": 50.3,
+          "R@5": 70.6,
+          "R@10": 79.60000000000001,
+          "MdR": 1.0,
+          "MnR": 16.976,
+          "calls": 5000,
+          "calls_per_query": 5.0,
+          "route_counts": {
+            "accept": 0,
+            "light": 1000,
+            "deep": 0
+          },
+          "fixes": 127,
+          "harms": 20,
+          "HFR": 5.05
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 50.5,
+          "R@5": 70.8,
+          "R@10": 79.2,
+          "MdR": 1.0,
+          "MnR": 16.985,
+          "calls": 4989,
+          "calls_per_query": 4.989,
+          "route_counts": {
+            "accept": 319,
+            "light": 631,
+            "deep": 50
+          },
+          "fixes": 124,
+          "harms": 15,
+          "HFR": 3.79
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 50.5,
+          "R@5": 70.8,
+          "R@10": 79.2,
+          "MdR": 1.0,
+          "MnR": 16.985,
+          "calls": 4989,
+          "calls_per_query": 4.989,
+          "route_counts": {
+            "accept": 319,
+            "light": 631,
+            "deep": 50
+          },
+          "fixes": 124,
+          "harms": 15,
+          "HFR": 3.79
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": 0.2,
+          "ci95": [
+            -1.0,
+            1.4000000000000001
+          ],
+          "p_delta_le_0": 0.4048
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": 0.2,
+          "ci95": [
+            -1.0,
+            1.4000000000000001
+          ],
+          "p_delta_le_0": 0.4048
+        }
+      },
+      "8000": {
+        "untrained_heuristic_route": {
+          "R@1": 51.5,
+          "R@5": 71.0,
+          "R@10": 79.7,
+          "MdR": 1.0,
+          "MnR": 16.928,
+          "calls": 7976,
+          "calls_per_query": 7.976,
+          "route_counts": {
+            "accept": 0,
+            "light": 906,
+            "deep": 94
+          },
+          "fixes": 137,
+          "harms": 18,
+          "HFR": 4.55
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 50.8,
+          "R@5": 71.39999999999999,
+          "R@10": 79.4,
+          "MdR": 1.0,
+          "MnR": 16.931,
+          "calls": 7997,
+          "calls_per_query": 7.997,
+          "route_counts": {
+            "accept": 319,
+            "light": 537,
+            "deep": 144
+          },
+          "fixes": 128,
+          "harms": 16,
+          "HFR": 4.04
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 50.8,
+          "R@5": 71.39999999999999,
+          "R@10": 79.4,
+          "MdR": 1.0,
+          "MnR": 16.931,
+          "calls": 7997,
+          "calls_per_query": 7.997,
+          "route_counts": {
+            "accept": 319,
+            "light": 537,
+            "deep": 144
+          },
+          "fixes": 128,
+          "harms": 16,
+          "HFR": 4.04
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": -0.7000000000000001,
+          "ci95": [
+            -2.1999999999999997,
+            0.7000000000000001
+          ],
+          "p_delta_le_0": 0.8472
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": -0.7000000000000001,
+          "ci95": [
+            -2.1999999999999997,
+            0.7000000000000001
+          ],
+          "p_delta_le_0": 0.8472
+        }
+      },
+      "10000": {
+        "untrained_heuristic_route": {
+          "R@1": 51.9,
+          "R@5": 71.6,
+          "R@10": 79.7,
+          "MdR": 1.0,
+          "MnR": 16.879,
+          "calls": 9992,
+          "calls_per_query": 9.992,
+          "route_counts": {
+            "accept": 0,
+            "light": 843,
+            "deep": 157
+          },
+          "fixes": 141,
+          "harms": 18,
+          "HFR": 4.55
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 50.9,
+          "R@5": 71.6,
+          "R@10": 79.3,
+          "MdR": 1.0,
+          "MnR": 16.928,
+          "calls": 9997,
+          "calls_per_query": 9.997,
+          "route_counts": {
+            "accept": 319,
+            "light": 474,
+            "deep": 207
+          },
+          "fixes": 130,
+          "harms": 17,
+          "HFR": 4.29
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 50.9,
+          "R@5": 71.6,
+          "R@10": 79.3,
+          "MdR": 1.0,
+          "MnR": 16.928,
+          "calls": 9997,
+          "calls_per_query": 9.997,
+          "route_counts": {
+            "accept": 319,
+            "light": 474,
+            "deep": 207
+          },
+          "fixes": 130,
+          "harms": 17,
+          "HFR": 4.29
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": -1.0,
+          "ci95": [
+            -2.5,
+            0.5
+          ],
+          "p_delta_le_0": 0.9204
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": -1.0,
+          "ci95": [
+            -2.5,
+            0.5
+          ],
+          "p_delta_le_0": 0.9204
+        }
+      },
+      "12000": {
+        "untrained_heuristic_route": {
+          "R@1": 52.400000000000006,
+          "R@5": 72.1,
+          "R@10": 79.80000000000001,
+          "MdR": 1.0,
+          "MnR": 16.843,
+          "calls": 11992,
+          "calls_per_query": 11.992,
+          "route_counts": {
+            "accept": 0,
+            "light": 780,
+            "deep": 220
+          },
+          "fixes": 146,
+          "harms": 18,
+          "HFR": 4.55
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 51.6,
+          "R@5": 72.1,
+          "R@10": 79.60000000000001,
+          "MdR": 1.0,
+          "MnR": 16.868,
+          "calls": 11997,
+          "calls_per_query": 11.997,
+          "route_counts": {
+            "accept": 319,
+            "light": 411,
+            "deep": 270
+          },
+          "fixes": 135,
+          "harms": 15,
+          "HFR": 3.79
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 51.6,
+          "R@5": 72.1,
+          "R@10": 79.60000000000001,
+          "MdR": 1.0,
+          "MnR": 16.868,
+          "calls": 11997,
+          "calls_per_query": 11.997,
+          "route_counts": {
+            "accept": 319,
+            "light": 411,
+            "deep": 270
+          },
+          "fixes": 135,
+          "harms": 15,
+          "HFR": 3.79
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": -0.8,
+          "ci95": [
+            -2.3,
+            0.7000000000000001
+          ],
+          "p_delta_le_0": 0.865
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": -0.8,
+          "ci95": [
+            -2.3,
+            0.7000000000000001
+          ],
+          "p_delta_le_0": 0.865
+        }
+      },
+      "15000": {
+        "untrained_heuristic_route": {
+          "R@1": 52.5,
+          "R@5": 72.3,
+          "R@10": 79.80000000000001,
+          "MdR": 1.0,
+          "MnR": 16.817,
+          "calls": 14984,
+          "calls_per_query": 14.984,
+          "route_counts": {
+            "accept": 0,
+            "light": 686,
+            "deep": 314
+          },
+          "fixes": 148,
+          "harms": 19,
+          "HFR": 4.8
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 51.800000000000004,
+          "R@5": 72.6,
+          "R@10": 79.80000000000001,
+          "MdR": 1.0,
+          "MnR": 16.82,
+          "calls": 14989,
+          "calls_per_query": 14.989,
+          "route_counts": {
+            "accept": 319,
+            "light": 317,
+            "deep": 364
+          },
+          "fixes": 136,
+          "harms": 14,
+          "HFR": 3.54
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 51.800000000000004,
+          "R@5": 72.6,
+          "R@10": 79.80000000000001,
+          "MdR": 1.0,
+          "MnR": 16.82,
+          "calls": 14973,
+          "calls_per_query": 14.973,
+          "route_counts": {
+            "accept": 319,
+            "light": 318,
+            "deep": 363
+          },
+          "fixes": 136,
+          "harms": 14,
+          "HFR": 3.54
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": -0.7000000000000001,
+          "ci95": [
+            -2.1999999999999997,
+            0.8
+          ],
+          "p_delta_le_0": 0.8464
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": -0.7000000000000001,
+          "ci95": [
+            -2.1999999999999997,
+            0.8
+          ],
+          "p_delta_le_0": 0.8464
+        }
+      },
+      "20000": {
+        "untrained_heuristic_route": {
+          "R@1": 53.7,
+          "R@5": 73.0,
+          "R@10": 80.4,
+          "MdR": 1.0,
+          "MnR": 16.732,
+          "calls": 19992,
+          "calls_per_query": 19.992,
+          "route_counts": {
+            "accept": 0,
+            "light": 528,
+            "deep": 472
+          },
+          "fixes": 160,
+          "harms": 19,
+          "HFR": 4.8
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 51.6,
+          "R@5": 72.7,
+          "R@10": 79.80000000000001,
+          "MdR": 1.0,
+          "MnR": 16.815,
+          "calls": 19997,
+          "calls_per_query": 19.997,
+          "route_counts": {
+            "accept": 319,
+            "light": 159,
+            "deep": 522
+          },
+          "fixes": 135,
+          "harms": 15,
+          "HFR": 3.79
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 51.7,
+          "R@5": 72.5,
+          "R@10": 79.80000000000001,
+          "MdR": 1.0,
+          "MnR": 16.823,
+          "calls": 18781,
+          "calls_per_query": 18.781,
+          "route_counts": {
+            "accept": 319,
+            "light": 199,
+            "deep": 482
+          },
+          "fixes": 135,
+          "harms": 14,
+          "HFR": 3.54
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": -2.0,
+          "ci95": [
+            -3.3000000000000003,
+            -0.8
+          ],
+          "p_delta_le_0": 0.9996
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": -2.1,
+          "ci95": [
+            -3.4000000000000004,
+            -0.8999999999999999
+          ],
+          "p_delta_le_0": 0.9996
+        }
+      },
+      "25000": {
+        "untrained_heuristic_route": {
+          "R@1": 53.6,
+          "R@5": 73.6,
+          "R@10": 80.60000000000001,
+          "MdR": 1.0,
+          "MnR": 16.679,
+          "calls": 25000,
+          "calls_per_query": 25.0,
+          "route_counts": {
+            "accept": 0,
+            "light": 370,
+            "deep": 630
+          },
+          "fixes": 160,
+          "harms": 20,
+          "HFR": 5.05
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 51.6,
+          "R@5": 73.1,
+          "R@10": 79.80000000000001,
+          "MdR": 1.0,
+          "MnR": 16.808,
+          "calls": 24989,
+          "calls_per_query": 24.989,
+          "route_counts": {
+            "accept": 319,
+            "light": 3,
+            "deep": 678
+          },
+          "fixes": 135,
+          "harms": 15,
+          "HFR": 3.79
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 51.7,
+          "R@5": 72.5,
+          "R@10": 79.80000000000001,
+          "MdR": 1.0,
+          "MnR": 16.823,
+          "calls": 18781,
+          "calls_per_query": 18.781,
+          "route_counts": {
+            "accept": 319,
+            "light": 199,
+            "deep": 482
+          },
+          "fixes": 135,
+          "harms": 14,
+          "HFR": 3.54
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": -1.9,
+          "ci95": [
+            -3.1,
+            -0.7000000000000001
+          ],
+          "p_delta_le_0": 0.9998
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": -2.0,
+          "ci95": [
+            -3.1,
+            -0.8999999999999999
+          ],
+          "p_delta_le_0": 1.0
+        }
+      },
+      "27824": {
+        "untrained_heuristic_route": {
+          "R@1": 53.7,
+          "R@5": 73.7,
+          "R@10": 80.7,
+          "MdR": 1.0,
+          "MnR": 16.67,
+          "calls": 27800,
+          "calls_per_query": 27.8,
+          "route_counts": {
+            "accept": 0,
+            "light": 282,
+            "deep": 718
+          },
+          "fixes": 160,
+          "harms": 19,
+          "HFR": 4.8
+        },
+        "M4_learned_3stage_fill": {
+          "R@1": 51.6,
+          "R@5": 73.1,
+          "R@10": 79.9,
+          "MdR": 1.0,
+          "MnR": 16.806,
+          "calls": 25085,
+          "calls_per_query": 25.085,
+          "route_counts": {
+            "accept": 319,
+            "light": 0,
+            "deep": 681
+          },
+          "fixes": 135,
+          "harms": 15,
+          "HFR": 3.79
+        },
+        "M5_learned_3stage_abstain": {
+          "R@1": 51.7,
+          "R@5": 72.5,
+          "R@10": 79.80000000000001,
+          "MdR": 1.0,
+          "MnR": 16.823,
+          "calls": 18781,
+          "calls_per_query": 18.781,
+          "route_counts": {
+            "accept": 319,
+            "light": 199,
+            "deep": 482
+          },
+          "fixes": 135,
+          "harms": 14,
+          "HFR": 3.54
+        },
+        "paired_M5_vs_heuristic": {
+          "delta": -2.0,
+          "ci95": [
+            -3.2,
+            -0.8999999999999999
+          ],
+          "p_delta_le_0": 0.9998
+        },
+        "paired_M4_vs_heuristic": {
+          "delta": -2.1,
+          "ci95": [
+            -3.2,
+            -1.0
+          ],
+          "p_delta_le_0": 1.0
+        }
+      }
+    },
+    "crc": {
+      "temperatures": {
+        "1": 0.9207293877305422,
+        "2": 1.0539623269551548
+      },
+      "curves": {
+        "alpha_0.03": {
+          "old_top1_top2_gap": {
+            "R@1": 48.0,
+            "R@5": 69.69999999999999,
+            "R@10": 78.60000000000001,
+            "MdR": 2.0,
+            "MnR": 17.105,
+            "threshold": 0.1917719838770749,
+            "fixes": 90,
+            "harms": 6,
+            "HFR": 1.52,
+            "calls": 18781
+          },
+          "neyman_pearson_llr": {
+            "R@1": 48.6,
+            "R@5": 71.2,
+            "R@10": 79.0,
+            "MdR": 2.0,
+            "MnR": 16.983,
+            "threshold": 0.8644992874145112,
+            "fixes": 94,
+            "harms": 4,
+            "HFR": 1.01,
+            "calls": 18781
+          }
+        },
+        "alpha_0.05": {
+          "old_top1_top2_gap": {
+            "R@1": 49.7,
+            "R@5": 70.7,
+            "R@10": 78.9,
+            "MdR": 2.0,
+            "MnR": 17.01,
+            "threshold": 0.10308893187928406,
+            "fixes": 108,
+            "harms": 7,
+            "HFR": 1.77,
+            "calls": 18781
+          },
+          "neyman_pearson_llr": {
+            "R@1": 49.8,
+            "R@5": 72.0,
+            "R@10": 79.10000000000001,
+            "MdR": 2.0,
+            "MnR": 16.927,
+            "threshold": 0.4722313406603874,
+            "fixes": 109,
+            "harms": 7,
+            "HFR": 1.77,
+            "calls": 18781
+          }
+        },
+        "alpha_0.08": {
+          "old_top1_top2_gap": {
+            "R@1": 51.800000000000004,
+            "R@5": 72.6,
+            "R@10": 79.7,
+            "MdR": 1.0,
+            "MnR": 16.828,
+            "threshold": 0.006412556320279705,
+            "fixes": 135,
+            "harms": 13,
+            "HFR": 3.28,
+            "calls": 18781
+          },
+          "neyman_pearson_llr": {
+            "R@1": 51.800000000000004,
+            "R@5": 72.6,
+            "R@10": 79.80000000000001,
+            "MdR": 1.0,
+            "MnR": 16.821,
+            "threshold": 0.033350605385252585,
+            "fixes": 135,
+            "harms": 13,
+            "HFR": 3.28,
+            "calls": 18781
+          }
+        },
+        "alpha_0.10": {
+          "old_top1_top2_gap": {
+            "R@1": 51.7,
+            "R@5": 72.5,
+            "R@10": 79.7,
+            "MdR": 1.0,
+            "MnR": 16.829,
+            "threshold": 0.00157751069361306,
+            "fixes": 135,
+            "harms": 14,
+            "HFR": 3.54,
+            "calls": 18781
+          },
+          "neyman_pearson_llr": {
+            "R@1": 51.7,
+            "R@5": 72.5,
+            "R@10": 79.80000000000001,
+            "MdR": 1.0,
+            "MnR": 16.823,
+            "threshold": 0.003723896527220827,
+            "fixes": 135,
+            "harms": 14,
+            "HFR": 3.54,
+            "calls": 18781
+          }
+        }
+      }
+    },
+    "paired_bootstrap": {
+      "M3_frozen_vs_M1_D0": {
+        "delta": 1.5,
+        "ci95": [
+          0.1,
+          2.9000000000000004
+        ],
+        "p_delta_le_0": 0.0192
+      },
+      "M5_full_vs_M1_D0": {
+        "delta": -0.5,
+        "ci95": [
+          -2.1999999999999997,
+          1.0999999999999999
+        ],
+        "p_delta_le_0": 0.7512
+      },
+      "M5_abstain_vs_M3_heur": {
+        "delta": -2.0,
+        "ci95": [
+          -3.2,
+          -0.8999999999999999
+        ],
+        "p_delta_le_0": 0.9998
+      },
+      "CRC_NP_vs_old_gap_alpha0.05": {
+        "delta": 0.1,
+        "ci95": [
+          -0.6,
+          0.8999999999999999
+        ],
+        "p_delta_le_0": 0.4524
+      },
+      "M3_lora_vs_M3_frozen": {
+        "delta": -0.4,
+        "ci95": [
+          -1.5,
+          0.6
+        ],
+        "p_delta_le_0": 0.8076
+      },
+      "M5_full_vs_M0_margin": {
+        "delta": 1.0999999999999999,
+        "ci95": [
+          -1.0,
+          3.2
+        ],
+        "p_delta_le_0": 0.164
+      },
+      "M6_NP_CRC_vs_M0_margin": {
+        "delta": -0.8,
+        "ci95": [
+          -2.7,
+          1.2
+        ],
+        "p_delta_le_0": 0.803
+      }
+    },
+    "elapsed_seconds": 701.96
+  }
+}

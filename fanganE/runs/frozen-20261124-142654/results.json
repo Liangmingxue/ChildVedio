@@ -1,0 +1,86 @@
+{
+  "method": "fanganE",
+  "mode": "frozen",
+  "selection": {
+    "criterion": "minimum development composite distillation loss",
+    "best_epoch": 1,
+    "best_dev_loss": 0.8431606888771057,
+    "best_dev": {
+      "epoch": 1,
+      "train_loss": 0.8716417321041227,
+      "train_queries": 4000,
+      "optimizer_steps": 500,
+      "dev": {
+        "total": 0.8431606888771057,
+        "rank_kl": 0.07411579042673111,
+        "rank_ce": 1.5011825561523438,
+        "route_kl": 0.26241347193717957,
+        "route_ce": 1.0501701831817627
+      },
+      "dev_cascade_R1": 52.2,
+      "dev_deep_queries": 717
+    }
+  },
+  "calibration": {
+    "gallery": 7,
+    "temperature": 0.8,
+    "soft_target_cross_entropy": 0.6459049140967428,
+    "soft_target_brier": 0.09685072040002846,
+    "hard_outcome_accuracy": 0.849,
+    "outcome_names": [
+      "harm",
+      "unchanged",
+      "fix"
+    ]
+  },
+  "holdout_gallery_8": {
+    "evaluation_protocol": "one-time offline replay; no new VLM calls",
+    "fanganE": {
+      "R@1": 51.2,
+      "R@5": 78.3,
+      "R@10": 86.3,
+      "MdR": 1.0,
+      "MnR": 8.936,
+      "queries": 1000,
+      "deep_queries": 719,
+      "vlm_calls": 27816,
+      "budget": 27824,
+      "fixes_vs_original": 121,
+      "harms_vs_original": 115,
+      "route_counts": {
+        "light": 281,
+        "deep": 719
+      }
+    },
+    "D0_light_confidence_cascade": {
+      "R@1": 57.8,
+      "R@5": 80.7,
+      "R@10": 87.4,
+      "MdR": 1.0,
+      "MnR": 8.56,
+      "queries": 1000,
+      "deep_queries": 720,
+      "vlm_calls": 27800,
+      "budget": 27824,
+      "fixes_vs_original": 114,
+      "harms_vs_original": 42,
+      "route_counts": {
+        "light": 280,
+        "deep": 720
+      }
+    },
+    "paired_bootstrap_vs_D0": {
+      "delta": -6.6000000000000005,
+      "ci95": [
+        -8.702499999999999,
+        -4.5
+      ],
+      "p_delta_le_0": 1.0
+    }
+  },
+  "budget": {
+    "calls": 27816,
+    "maximum": 27824,
+    "within_budget": true
+  }
+}

@@ -1,0 +1,36 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 19523.22it/s]
+[anet-iv2] Generating 503 uncached clause GRPO counterfactuals...
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 20311.89it/s]
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights: 100%|██████████| 434/434 [00:00<00:00, 14866.49it/s]
+[vlm-cache] Seeded 165413 Yes/No pairs and 469817 Forced-Choice tuples!
+[vlm-cache-16f] Loaded 26017 Yes/No and 38288 FC 16-frame entries
+[vlm-cache-16f] Loaded 0 Yes/No and 0 FC 16-frame entries
+Original V5 replay 66.93%, weights (12, 0.15, 0.1); missing Yes/No 14807, FC 24335
+Traceback (most recent call last):
+  File "/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/shiyan/blim_official_pool/run.py", line 178, in <module>
+    main()
+  File "/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/shiyan/blim_official_pool/run.py", line 163, in main
+    asyncio.run(score((sorted(yes,key=lambda t:(t[-1],t)), sorted(fc,key=lambda t:(t[-1],t))),tokenizer))
+  File "/home/omnisky/miniconda3/envs/chart-vllm/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/omnisky/miniconda3/envs/chart-vllm/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/omnisky/miniconda3/envs/chart-vllm/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/shiyan/blim_official_pool/run.py", line 107, in score
+    await asyncio.gather(*(s22._score_all_missing_on_gpu(
+  File "/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/scripts/22_internvideo2_1b_benchmark.py", line 716, in _score_all_missing_on_gpu
+    await asyncio.to_thread(_wait_vlm_ready, proc, port, 300)
+  File "/home/omnisky/miniconda3/envs/chart-vllm/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/omnisky/miniconda3/envs/chart-vllm/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/temp/run_activitynet_pilot.py", line 230, in _wait_vlm_ready
+    raise RuntimeError(f"vLLM server exited early with code {proc.returncode}")
+RuntimeError: vLLM server exited early with code 1

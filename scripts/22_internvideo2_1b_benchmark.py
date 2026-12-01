@@ -188,7 +188,38 @@ def _load_internvideo2_1b(device, n_frames: int = 16, max_txt_l: int = 64):
     }
     miv2.interpolate_pos_embed_internvideo2_new(state_dict, model.vision_encoder, orig_t_size=4)
     model.load_state_dict(state_dict, strict=True)
+
+    # Use PyTorch SDPA for O(N) memory and 5x faster 16-frame ViT-1B inference (verified cos=0.999997)
+    import torch.nn.functional as _F
+
+    def _sdpa_attn(self, x):
+        B, N, C = x.shape
+        qkv = self.qkv(x).reshape(B, N, 3, self.num_heads, C // self.num_heads).permute(2, 0, 3, 1, 4)
+        q, k, v = qkv.unbind(0)
+        if self.qk_normalization:
+            B_, H_, N_, D_ = q.shape
+            q = self.q_norm(q.transpose(1, 2).flatten(-2, -1)).view(B_, N_, H_, D_).transpose(1, 2)
+            k = self.k_norm(k.transpose(1, 2).flatten(-2, -1)).view(B_, N_, H_, D_).transpose(1, 2)
+        out = _F.scaled_dot_product_attention(q, k, v, scale=self.scale).transpose(1, 2).reshape(B, N, C)
+        return self.proj_drop(self.proj(out))
+
+    miv2.Attention._naive_attn = _sdpa_attn
     return model.to(device, dtype=torch.bfloat16).eval()
+
+
+def _tokenize_iv2_no_sep(tokenizer, texts: list[str], max_length: int, device):
+    """Match OpenGVLab custom BertTokenizer.build_inputs_with_special_tokens: `[CLS] X` WITHOUT `[SEP]`."""
+    tok_out = tokenizer(
+        texts, padding="max_length", truncation=True, max_length=max_length + 1, return_tensors="pt"
+    )
+    sep_mask = tok_out.input_ids == tokenizer.sep_token_id
+    tok_out.input_ids[sep_mask] = tokenizer.pad_token_id
+    tok_out.attention_mask[sep_mask] = 0
+    tok_out["input_ids"] = tok_out.input_ids[:, :max_length]
+    tok_out["attention_mask"] = tok_out.attention_mask[:, :max_length]
+    if "token_type_ids" in tok_out:
+        tok_out["token_type_ids"] = tok_out.token_type_ids[:, :max_length]
+    return tok_out.to(device)
 
 
 # =============================================================================
@@ -216,7 +247,9 @@ def run_iv2_embed_worker(args) -> None:
     def _load_vid_batch(vids: list[str]) -> torch.Tensor:
         arrs = []
         for vid in vids:
-            paths = load_frame_paths(manifest["frames_dir"], vid, N_FRAMES)
+            paths = list(load_frame_paths(manifest["frames_dir"], vid, N_FRAMES))
+            if len(paths) < N_FRAMES:
+                paths = paths + [paths[-1]] * (N_FRAMES - len(paths))
             imgs = np.stack([
                 np.asarray(Image.open(p).convert("RGB").resize((224, 224), Image.BICUBIC), dtype=np.float32) / 255.0
                 for p in paths
@@ -251,9 +284,7 @@ def run_iv2_embed_worker(args) -> None:
                 tchunks = []
                 with torch.inference_mode():
                     for i in tqdm(range(0, len(txts), 128), desc=f"IV2-1B {key_name}"):
-                        tok_out = model.tokenizer(
-                            txts[i: i + 128], padding="max_length", truncation=True, max_length=mlen, return_tensors="pt"
-                        ).to(device)
+                        tok_out = _tokenize_iv2_no_sep(model.tokenizer, txts[i: i + 128], mlen, device)
                         _, pt = model.encode_text(tok_out)
                         tf = F.normalize(model.text_proj(pt).float(), dim=-1)
                         tchunks.append(tf.cpu().numpy().astype(np.float32))
@@ -280,9 +311,7 @@ def run_iv2_embed_worker(args) -> None:
         with torch.inference_mode():
             for i in range(0, len(unique_qs), 128):
                 sub_q = unique_qs[i: i + 128]
-                tok_out = model.tokenizer(
-                    sub_q, padding="max_length", truncation=True, max_length=max_txt_l, return_tensors="pt"
-                ).to(device)
+                tok_out = _tokenize_iv2_no_sep(model.tokenizer, sub_q, max_txt_l, device)
                 t_emb, _ = model.encode_text(tok_out)
                 for j, qstr in enumerate(sub_q):
                     q_to_layer18[qstr] = (t_emb[j].detach(), tok_out.attention_mask[j].detach())
@@ -595,7 +624,8 @@ def _prepare_anet_iv2(out_dir: Path) -> dict:
 
     shortlists_path = out_dir / "shortlists_iv2_anet_16f.json"
     if not shortlists_path.is_file():
-        d = np.load(merged_npz)
+        with np.load(merged_npz) as _zf:
+            d = {k: _zf[k] for k in _zf.files}
         n_g2_v, n_g2_q = len(g2_v), len(g2_q)
         segs = [d["clauses"][a:b] for a, b in zip(cuts[:-1], cuts[1:])]
         dev_idx = [i for i, q in enumerate(g2_q) if q["split"] == "dev"]
@@ -1052,7 +1082,7 @@ def main() -> None:
         return
 
     from transformers import AutoTokenizer
-    from cvr.utils import set_seed, write_json
+    from cvr.utils import read_json, set_seed, write_json
 
     set_seed(42)
     tok = AutoTokenizer.from_pretrained(VLM_MODEL_PATH, trust_remote_code=True)
@@ -1075,11 +1105,16 @@ def main() -> None:
     res_dir = ROOT / "results/msrvtt_16f_and_rerank_20261130"
     res_dir.mkdir(parents=True, exist_ok=True)
 
-    print("=== [1/2] Preparing & Evaluating InternVideo2-1B (16f) on MSR-VTT 1K-A ===", flush=True)
-    ms_out = base_out / "msrvtt"
-    _prepare_msrvtt_iv2(ms_out)
-    ms_res = _evaluate_iv2_dataset("msrvtt_1ka_iv2_16f", False, ms_out, str(ROOT / "data/msrvtt/frames"), tok, s16, s20, s21)
-    write_json(str(base_out / "msrvtt_internvideo2_1b_16f.json"), ms_res)
+    ms_json_path = base_out / "msrvtt_internvideo2_1b_16f.json"
+    if ms_json_path.is_file():
+        print(f"=== [1/2] Loaded cached MSR-VTT 1K-A InternVideo2-1B result from {ms_json_path} ===", flush=True)
+        ms_res = read_json(str(ms_json_path))
+    else:
+        print("=== [1/2] Preparing & Evaluating InternVideo2-1B (16f) on MSR-VTT 1K-A ===", flush=True)
+        ms_out = base_out / "msrvtt"
+        _prepare_msrvtt_iv2(ms_out)
+        ms_res = _evaluate_iv2_dataset("msrvtt_1ka_iv2_16f", False, ms_out, str(ROOT / "data/msrvtt/frames"), tok, s16, s20, s21)
+        write_json(str(ms_json_path), ms_res)
 
     print("\n=== [2/2] Preparing & Evaluating InternVideo2-1B (16f) on ActivityNet val_1 Full (4,917) ===", flush=True)
     an_out = base_out / "activitynet"

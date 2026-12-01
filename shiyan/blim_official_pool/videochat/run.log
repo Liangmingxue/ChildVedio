@@ -1,0 +1,12 @@
+Fetching 22 files:   0%|          | 0/22 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 22 files: 100%|██████████| 22/22 [00:00<00:00, 837.60it/s]
+None
+/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/shiyan/blim_official_pool/videochat/assets/data/ActivityNet/features.tar.gz.partaa
+/media/omnisky/11D1C4300244251B1/xlm/ChildVedio/shiyan/blim_official_pool/videochat/assets/data/ActivityNet/features.tar.gz.partab
+You need to install flash_attn
+Loading vision tower: umt-hd-large
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.13it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.27it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.39it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.93it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.63it/s]
+Some weights of VideoChatFlashQwenForCausalLM were not initialized from the model checkpoint at /media/omnisky/11D1C4300244251B1/xlm/ChildVedio/shiyan/blim_official_pool/videochat/assets/model and are newly initialized: ['model.mm_projector.tvg_mlp.0.bias', 'model.mm_projector.tvg_mlp.0.weight', 'model.mm_projector.tvg_mlp.2.bias', 'model.mm_projector.tvg_mlp.2.weight', 'visual_head.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Shard 0: 2/2 completed
+{'n': 4917, 'R@1': 73.13402481187717, 'R@5': 89.1193817368314, 'R@10': 92.61744966442953, 'MdR': 1.0, 'MnR': 4.618466544641041}
